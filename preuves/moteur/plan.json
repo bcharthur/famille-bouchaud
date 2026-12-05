@@ -1,0 +1,3124 @@
+{
+  "generated": "2026-12-05T22:49:33+00:00",
+  "queries": [
+    {
+      "terms": [
+        "PROUST",
+        "Benassay"
+      ],
+      "target": "filiation:proustmic:simone"
+    },
+    {
+      "terms": [
+        "BOUCHAULT",
+        "Nesdes"
+      ],
+      "target": "filiation:mic1640:jacques"
+    },
+    {
+      "terms": [
+        "BOUCHAULT",
+        "Sanxay"
+      ],
+      "target": "filiation:charles:mic1640"
+    },
+    {
+      "terms": [
+        "BOUCHAULT",
+        "Curzay-sur-Vonne"
+      ],
+      "target": "mariage:charles:marier"
+    },
+    {
+      "terms": [
+        "BOUCHAUD",
+        "Sanxay"
+      ],
+      "target": "filiation:fr1706:charles"
+    },
+    {
+      "terms": [
+        "Bouchault",
+        "Sanxay"
+      ],
+      "target": "piste historique / contexte"
+    },
+    {
+      "terms": [
+        "Bouschault",
+        "Benassay"
+      ],
+      "target": "piste historique / contexte"
+    },
+    {
+      "terms": [
+        "Bouchault",
+        "Nesdes"
+      ],
+      "target": "piste historique / contexte"
+    },
+    {
+      "terms": [
+        "Bouchaud",
+        "Ménigoute"
+      ],
+      "target": "piste historique / contexte"
+    },
+    {
+      "terms": [
+        "Bouchaud",
+        "Fomperron"
+      ],
+      "target": "piste historique / contexte"
+    }
+  ],
+  "manual": [
+    {
+      "claim": "naissance:michel",
+      "event": "naissance",
+      "name": [
+        "Michel Hilaire BOUCHAUD"
+      ],
+      "date": "1943-03-31",
+      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+    },
+    {
+      "claim": "deces:michel",
+      "event": "deces",
+      "name": [
+        "Michel Hilaire BOUCHAUD"
+      ],
+      "date": "2025-12-19",
+      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
+    },
+    {
+      "claim": "naissance:gilberte",
+      "event": "naissance",
+      "name": [
+        "Gilberte Celina ROUGEAU"
+      ],
+      "date": "1943-09-20",
+      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROUGEAU&prenom=Gilberte+Celina",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+    },
+    {
+      "claim": "deces:gilberte",
+      "event": "deces",
+      "name": [
+        "Gilberte Celina ROUGEAU"
+      ],
+      "date": "2025-11-19",
+      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROUGEAU&prenom=Gilberte+Celina",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
+    },
+    {
+      "claim": "naissance:amb1903",
+      "event": "naissance",
+      "name": [
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1903-05-12",
+      "place": "Ménigoute ; Fomperron",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+    },
+    {
+      "claim": "deces:amb1903",
+      "event": "deces",
+      "name": [
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1977-10-12",
+      "place": "Ménigoute ; Fomperron",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1977"
+    },
+    {
+      "claim": "naissance:marguerite",
+      "event": "naissance",
+      "name": [
+        "Marguerite Ernestine MANSON"
+      ],
+      "date": "1908-01-28",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marguerite+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marguerite+Ernestine+MANSON+Fomperron+%3B+M%C3%A9nigoute+1908"
+    },
+    {
+      "claim": "deces:marguerite",
+      "event": "deces",
+      "name": [
+        "Marguerite Ernestine MANSON"
+      ],
+      "date": "14/07/2001 ou 2002",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marguerite+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marguerite+Ernestine+MANSON+Fomperron+%3B+M%C3%A9nigoute+2001"
+    },
+    {
+      "claim": "naissance:amb1868",
+      "event": "naissance",
+      "name": [
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1868-02-27",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1868"
+    },
+    {
+      "claim": "deces:amb1868",
+      "event": "deces",
+      "name": [
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1944-05-28",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1944"
+    },
+    {
+      "claim": "naissance:bigot",
+      "event": "naissance",
+      "name": [
+        "Germaine / Germanie Angèle BIGOT"
+      ],
+      "date": "1878-03-16",
+      "place": "Fénery ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=Germaine&prenom=",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Germaine+%2F+Germanie+Ang%C3%A8le+BIGOT+F%C3%A9nery+%3B+M%C3%A9nigoute+1878"
+    },
+    {
+      "claim": "deces:bigot",
+      "event": "deces",
+      "name": [
+        "Germaine / Germanie Angèle BIGOT"
+      ],
+      "date": "avant 28/05/1944",
+      "place": "Fénery ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=Germaine&prenom=",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Germaine+%2F+Germanie+Ang%C3%A8le+BIGOT+F%C3%A9nery+%3B+M%C3%A9nigoute+1944"
+    },
+    {
+      "claim": "naissance:jp1832",
+      "event": "naissance",
+      "name": [
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1832-03-19",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean-Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean-Pierre+BOUCHAUD+%2F+BOUCHAULT+M%C3%A9nigoute+1832"
+    },
+    {
+      "claim": "deces:jp1832",
+      "event": "deces",
+      "name": [
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1903-03-25",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean-Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean-Pierre+BOUCHAUD+%2F+BOUCHAULT+M%C3%A9nigoute+1903"
+    },
+    {
+      "claim": "naissance:allard",
+      "event": "naissance",
+      "name": [
+        "Françoise ALLARD"
+      ],
+      "date": "1839",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+    },
+    {
+      "claim": "deces:allard",
+      "event": "deces",
+      "name": [
+        "Françoise ALLARD"
+      ],
+      "date": "1932",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1932"
+    },
+    {
+      "claim": "naissance:jean1779",
+      "event": "naissance",
+      "name": [
+        "Jean BOUCHAUD"
+      ],
+      "date": "vers 1779",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+    },
+    {
+      "claim": "deces:jean1779",
+      "event": "deces",
+      "name": [
+        "Jean BOUCHAUD"
+      ],
+      "date": "1856-10-10",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1856"
+    },
+    {
+      "claim": "naissance:artault",
+      "event": "naissance",
+      "name": [
+        "Radegonde Victoire ARTAULT"
+      ],
+      "date": "1789",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+    },
+    {
+      "claim": "deces:artault",
+      "event": "deces",
+      "name": [
+        "Radegonde Victoire ARTAULT"
+      ],
+      "date": "1862",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1862"
+    },
+    {
+      "claim": "naissance:jean1742",
+      "event": "naissance",
+      "name": [
+        "Jean BOUCHAUD"
+      ],
+      "date": "vers 1742/1743",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+    },
+    {
+      "claim": "deces:jean1742",
+      "event": "deces",
+      "name": [
+        "Jean BOUCHAUD"
+      ],
+      "date": "1815-09-21",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1815"
+    },
+    {
+      "claim": "naissance:sinvet",
+      "event": "naissance",
+      "name": [
+        "Jeanne SINVET / SAINVET / CESVET"
+      ],
+      "date": "vers 1757",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+    },
+    {
+      "claim": "deces:sinvet",
+      "event": "deces",
+      "name": [
+        "Jeanne SINVET / SAINVET / CESVET"
+      ],
+      "date": "1828",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1828"
+    },
+    {
+      "claim": "naissance:fr1706",
+      "event": "naissance",
+      "name": [
+        "François BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1706-04-19 (bapt.)",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD+%2F+BOUCHAULT+Sanxay+1706"
+    },
+    {
+      "claim": "deces:fr1706",
+      "event": "deces",
+      "name": [
+        "François BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1777-10-26",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD+%2F+BOUCHAULT+Sanxay+1777"
+    },
+    {
+      "claim": "naissance:rouleau",
+      "event": "naissance",
+      "name": [
+        "Louise-Anne ROULEAU"
+      ],
+      "date": "1719",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULEAU&prenom=Louise-Anne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU++1719"
+    },
+    {
+      "claim": "deces:rouleau",
+      "event": "deces",
+      "name": [
+        "Louise-Anne ROULEAU"
+      ],
+      "date": "1766",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULEAU&prenom=Louise-Anne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU++1766"
+    },
+    {
+      "claim": "naissance:charles",
+      "event": "naissance",
+      "name": [
+        "Charles BOUCHAULT"
+      ],
+      "date": "vers 1675",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Sanxay+1675"
+    },
+    {
+      "claim": "deces:charles",
+      "event": "deces",
+      "name": [
+        "Charles BOUCHAULT"
+      ],
+      "date": "1751-05-11",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Sanxay+1751"
+    },
+    {
+      "claim": "naissance:marier",
+      "event": "naissance",
+      "name": [
+        "Marie ROULLEAU"
+      ],
+      "date": "1685",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULLEAU&prenom=Marie",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU++1685"
+    },
+    {
+      "claim": "deces:marier",
+      "event": "deces",
+      "name": [
+        "Marie ROULLEAU"
+      ],
+      "date": "1756",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULLEAU&prenom=Marie",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU++1756"
+    },
+    {
+      "claim": "naissance:mic1640",
+      "event": "naissance",
+      "name": [
+        "Michel BOUCHAULT"
+      ],
+      "date": "vers 1640",
+      "place": "Nesdes / Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+    },
+    {
+      "claim": "naissance:clement",
+      "event": "naissance",
+      "name": [
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1875",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Cl%C3%A9ment+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Cl%C3%A9ment+Hilaire+MANSON++1875"
+    },
+    {
+      "claim": "naissance:bizard",
+      "event": "naissance",
+      "name": [
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Marie+Eug%C3%A9nie+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Eug%C3%A9nie+Ernestine+BIZARD++1872"
+    },
+    {
+      "claim": "deces:bizard",
+      "event": "deces",
+      "name": [
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1957",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Marie+Eug%C3%A9nie+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Eug%C3%A9nie+Ernestine+BIZARD++1957"
+    },
+    {
+      "claim": "naissance:louis1851",
+      "event": "naissance",
+      "name": [
+        "Louis Hilaire MANSON"
+      ],
+      "date": "1851",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON++1851"
+    },
+    {
+      "claim": "deces:louis1851",
+      "event": "deces",
+      "name": [
+        "Louis Hilaire MANSON"
+      ],
+      "date": "1916",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON++1916"
+    },
+    {
+      "claim": "naissance:moreau",
+      "event": "naissance",
+      "name": [
+        "Marie Adeline Ludivine MOREAU"
+      ],
+      "date": "1855",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MOREAU&prenom=Marie+Adeline+Ludivine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Adeline+Ludivine+MOREAU++1855"
+    },
+    {
+      "claim": "naissance:reneB",
+      "event": "naissance",
+      "name": [
+        "René BIZARD"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Ren%C3%A9",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+BIZARD++1840"
+    },
+    {
+      "claim": "deces:reneB",
+      "event": "deces",
+      "name": [
+        "René BIZARD"
+      ],
+      "date": "1911",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Ren%C3%A9",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+BIZARD++1911"
+    },
+    {
+      "claim": "naissance:rossard",
+      "event": "naissance",
+      "name": [
+        "Marie Victorine ROSSARD"
+      ],
+      "date": "1844",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROSSARD&prenom=Marie+Victorine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Victorine+ROSSARD++1844"
+    },
+    {
+      "claim": "naissance:bigot1840",
+      "event": "naissance",
+      "name": [
+        "René Louis BIGOT"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1840"
+    },
+    {
+      "claim": "deces:bigot1840",
+      "event": "deces",
+      "name": [
+        "René Louis BIGOT"
+      ],
+      "date": "1920",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1920"
+    },
+    {
+      "claim": "naissance:desnoux",
+      "event": "naissance",
+      "name": [
+        "Marie-Françoise DESNOUX"
+      ],
+      "date": "1848",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUX&prenom=Marie-Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Fran%C3%A7oise+DESNOUX++1848"
+    },
+    {
+      "claim": "deces:desnoux",
+      "event": "deces",
+      "name": [
+        "Marie-Françoise DESNOUX"
+      ],
+      "date": "1932",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUX&prenom=Marie-Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Fran%C3%A7oise+DESNOUX++1932"
+    },
+    {
+      "claim": "naissance:bigot1803",
+      "event": "naissance",
+      "name": [
+        "René Louis BIGOT"
+      ],
+      "date": "1803",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1803"
+    },
+    {
+      "claim": "deces:bigot1803",
+      "event": "deces",
+      "name": [
+        "René Louis BIGOT"
+      ],
+      "date": "1875",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1875"
+    },
+    {
+      "claim": "naissance:rambault",
+      "event": "naissance",
+      "name": [
+        "Marie-Magdeleine RAMBAULT"
+      ],
+      "date": "1814",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=RAMBAULT&prenom=Marie-Magdeleine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Magdeleine+RAMBAULT++1814"
+    },
+    {
+      "claim": "deces:rambault",
+      "event": "deces",
+      "name": [
+        "Marie-Magdeleine RAMBAULT"
+      ],
+      "date": "1891",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=RAMBAULT&prenom=Marie-Magdeleine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Magdeleine+RAMBAULT++1891"
+    },
+    {
+      "claim": "naissance:desnoues",
+      "event": "naissance",
+      "name": [
+        "Louis DESNOUES"
+      ],
+      "date": "1796",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUES&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+DESNOUES++1796"
+    },
+    {
+      "claim": "deces:desnoues",
+      "event": "deces",
+      "name": [
+        "Louis DESNOUES"
+      ],
+      "date": "1866",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUES&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+DESNOUES++1866"
+    },
+    {
+      "claim": "naissance:neau",
+      "event": "naissance",
+      "name": [
+        "Françoise Marie NEAU"
+      ],
+      "date": "1805",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=NEAU&prenom=Fran%C3%A7oise+Marie",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+Marie+NEAU++1805"
+    },
+    {
+      "claim": "deces:neau",
+      "event": "deces",
+      "name": [
+        "Françoise Marie NEAU"
+      ],
+      "date": "1863",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=NEAU&prenom=Fran%C3%A7oise+Marie",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+Marie+NEAU++1863"
+    },
+    {
+      "claim": "naissance:allard1811",
+      "event": "naissance",
+      "name": [
+        "François ALLARD"
+      ],
+      "date": "1811",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ALLARD++1811"
+    },
+    {
+      "claim": "deces:allard1811",
+      "event": "deces",
+      "name": [
+        "François ALLARD"
+      ],
+      "date": "1849",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ALLARD++1849"
+    },
+    {
+      "claim": "naissance:coutant",
+      "event": "naissance",
+      "name": [
+        "Thérèse Françoise COUTANT"
+      ],
+      "date": "1812",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Th%C3%A9r%C3%A8se+Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9r%C3%A8se+Fran%C3%A7oise+COUTANT++1812"
+    },
+    {
+      "claim": "deces:coutant",
+      "event": "deces",
+      "name": [
+        "Thérèse Françoise COUTANT"
+      ],
+      "date": "1883",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Th%C3%A9r%C3%A8se+Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9r%C3%A8se+Fran%C3%A7oise+COUTANT++1883"
+    },
+    {
+      "claim": "naissance:manson1827",
+      "event": "naissance",
+      "name": [
+        "Louis MANSON"
+      ],
+      "date": "1827",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+MANSON++1827"
+    },
+    {
+      "claim": "deces:manson1827",
+      "event": "deces",
+      "name": [
+        "Louis MANSON"
+      ],
+      "date": "1910",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+MANSON++1910"
+    },
+    {
+      "claim": "naissance:vallet",
+      "event": "naissance",
+      "name": [
+        "Marie F. VALLET"
+      ],
+      "date": "1823",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=VALLET&prenom=Marie+F.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+F.+VALLET++1823"
+    },
+    {
+      "claim": "naissance:moreau1816",
+      "event": "naissance",
+      "name": [
+        "François MOREAU"
+      ],
+      "date": "1816",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MOREAU&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+MOREAU++1816"
+    },
+    {
+      "claim": "deces:moreau1816",
+      "event": "deces",
+      "name": [
+        "François MOREAU"
+      ],
+      "date": "1899",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MOREAU&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+MOREAU++1899"
+    },
+    {
+      "claim": "naissance:ouvrard",
+      "event": "naissance",
+      "name": [
+        "Louise OUVRARD"
+      ],
+      "date": "1821",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=OUVRARD&prenom=Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise+OUVRARD++1821"
+    },
+    {
+      "claim": "deces:ouvrard",
+      "event": "deces",
+      "name": [
+        "Louise OUVRARD"
+      ],
+      "date": "1897",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=OUVRARD&prenom=Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise+OUVRARD++1897"
+    },
+    {
+      "claim": "naissance:bizard1811",
+      "event": "naissance",
+      "name": [
+        "Pierre BIZARD"
+      ],
+      "date": "1811",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Pierre+BIZARD++1811"
+    },
+    {
+      "claim": "deces:bizard1811",
+      "event": "deces",
+      "name": [
+        "Pierre BIZARD"
+      ],
+      "date": "1874",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Pierre+BIZARD++1874"
+    },
+    {
+      "claim": "naissance:dautais",
+      "event": "naissance",
+      "name": [
+        "Marie-L. DAUTAIS"
+      ],
+      "date": "1807",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DAUTAIS&prenom=Marie-L.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-L.+DAUTAIS++1807"
+    },
+    {
+      "claim": "deces:dautais",
+      "event": "deces",
+      "name": [
+        "Marie-L. DAUTAIS"
+      ],
+      "date": "1879",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DAUTAIS&prenom=Marie-L.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-L.+DAUTAIS++1879"
+    },
+    {
+      "claim": "naissance:rossard1799",
+      "event": "naissance",
+      "name": [
+        "Louis ROSSARD"
+      ],
+      "date": "1799",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROSSARD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+ROSSARD++1799"
+    },
+    {
+      "claim": "deces:rossard1799",
+      "event": "deces",
+      "name": [
+        "Louis ROSSARD"
+      ],
+      "date": "1848",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROSSARD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+ROSSARD++1848"
+    },
+    {
+      "claim": "naissance:patureau",
+      "event": "naissance",
+      "name": [
+        "Marie-J. PATUREAU"
+      ],
+      "date": "1810",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PATUREAU&prenom=Marie-J.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-J.+PATUREAU++1810"
+    },
+    {
+      "claim": "naissance:artault1762",
+      "event": "naissance",
+      "name": [
+        "Jean ARTAULT"
+      ],
+      "date": "1762",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ARTAULT++1762"
+    },
+    {
+      "claim": "deces:artault1762",
+      "event": "deces",
+      "name": [
+        "Jean ARTAULT"
+      ],
+      "date": "1845",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ARTAULT++1845"
+    },
+    {
+      "claim": "naissance:bouet",
+      "event": "naissance",
+      "name": [
+        "Marie-Louise BOUET"
+      ],
+      "date": "1769",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+BOUET++1769"
+    },
+    {
+      "claim": "deces:bouet",
+      "event": "deces",
+      "name": [
+        "Marie-Louise BOUET"
+      ],
+      "date": "1826",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+BOUET++1826"
+    },
+    {
+      "claim": "naissance:artault1735",
+      "event": "naissance",
+      "name": [
+        "François ARTAULT"
+      ],
+      "date": "vers 1735",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ARTAULT++1735"
+    },
+    {
+      "claim": "deces:artault1735",
+      "event": "deces",
+      "name": [
+        "François ARTAULT"
+      ],
+      "date": "1803",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ARTAULT++1803"
+    },
+    {
+      "claim": "naissance:descoux",
+      "event": "naissance",
+      "name": [
+        "Magdeleine DESCOUX"
+      ],
+      "date": "1732",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESCOUX&prenom=Magdeleine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Magdeleine+DESCOUX++1732"
+    },
+    {
+      "claim": "deces:descoux",
+      "event": "deces",
+      "name": [
+        "Magdeleine DESCOUX"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESCOUX&prenom=Magdeleine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Magdeleine+DESCOUX++1781"
+    },
+    {
+      "claim": "naissance:bouet1712",
+      "event": "naissance",
+      "name": [
+        "Jean BOUET"
+      ],
+      "date": "vers 1712",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUET++1712"
+    },
+    {
+      "claim": "deces:bouet1712",
+      "event": "deces",
+      "name": [
+        "Jean BOUET"
+      ],
+      "date": "1788",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUET++1788"
+    },
+    {
+      "claim": "naissance:portron",
+      "event": "naissance",
+      "name": [
+        "Marie-L. PORTRON"
+      ],
+      "date": "vers 1734",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PORTRON&prenom=Marie-L.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-L.+PORTRON++1734"
+    },
+    {
+      "claim": "deces:portron",
+      "event": "deces",
+      "name": [
+        "Marie-L. PORTRON"
+      ],
+      "date": "1788",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PORTRON&prenom=Marie-L.",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-L.+PORTRON++1788"
+    },
+    {
+      "claim": "naissance:allard1776",
+      "event": "naissance",
+      "name": [
+        "Jean ALLARD"
+      ],
+      "date": "vers 1776",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ALLARD++1776"
+    },
+    {
+      "claim": "deces:allard1776",
+      "event": "deces",
+      "name": [
+        "Jean ALLARD"
+      ],
+      "date": "1854",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ALLARD++1854"
+    },
+    {
+      "claim": "naissance:berthome",
+      "event": "naissance",
+      "name": [
+        "Françoise BERTHOME"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BERTHOME&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+BERTHOME++1781"
+    },
+    {
+      "claim": "deces:berthome",
+      "event": "deces",
+      "name": [
+        "Françoise BERTHOME"
+      ],
+      "date": "1860",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BERTHOME&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+BERTHOME++1860"
+    },
+    {
+      "claim": "naissance:coutant1781",
+      "event": "naissance",
+      "name": [
+        "Jean COUTANT"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+COUTANT++1781"
+    },
+    {
+      "claim": "deces:coutant1781",
+      "event": "deces",
+      "name": [
+        "Jean COUTANT"
+      ],
+      "date": "1829",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+COUTANT++1829"
+    },
+    {
+      "claim": "naissance:brunet",
+      "event": "naissance",
+      "name": [
+        "Jeanne BRUNET"
+      ],
+      "date": "1791",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BRUNET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BRUNET++1791"
+    },
+    {
+      "claim": "naissance:brunet1738",
+      "event": "naissance",
+      "name": [
+        "Jean BRUNET"
+      ],
+      "date": "vers 1738",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BRUNET&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BRUNET++1738"
+    },
+    {
+      "claim": "deces:brunet1738",
+      "event": "deces",
+      "name": [
+        "Jean BRUNET"
+      ],
+      "date": "1825",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BRUNET&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BRUNET++1825"
+    },
+    {
+      "claim": "naissance:augustin",
+      "event": "naissance",
+      "name": [
+        "Augustin BOUCHAUD"
+      ],
+      "date": "1860",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Augustin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Augustin+BOUCHAUD++1860"
+    },
+    {
+      "claim": "deces:augustin",
+      "event": "deces",
+      "name": [
+        "Augustin BOUCHAUD"
+      ],
+      "date": "1861",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Augustin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Augustin+BOUCHAUD++1861"
+    },
+    {
+      "claim": "naissance:fr1862",
+      "event": "naissance",
+      "name": [
+        "François BOUCHAUD"
+      ],
+      "date": "1862",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD++1862"
+    },
+    {
+      "claim": "deces:fr1862",
+      "event": "deces",
+      "name": [
+        "François BOUCHAUD"
+      ],
+      "date": "1918",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD++1918"
+    },
+    {
+      "claim": "naissance:alexandrine",
+      "event": "naissance",
+      "name": [
+        "Alexandrine Prudence BOUCHAUD"
+      ],
+      "date": "1864",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandrine+Prudence",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandrine+Prudence+BOUCHAUD++1864"
+    },
+    {
+      "claim": "naissance:alex1866",
+      "event": "naissance",
+      "name": [
+        "Alexandre BOUCHAUD"
+      ],
+      "date": "1866",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandre+BOUCHAUD++1866"
+    },
+    {
+      "claim": "deces:alex1866",
+      "event": "deces",
+      "name": [
+        "Alexandre BOUCHAUD"
+      ],
+      "date": "1951",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandre+BOUCHAUD++1951"
+    },
+    {
+      "claim": "naissance:theophile",
+      "event": "naissance",
+      "name": [
+        "Théophile BOUCHAUD"
+      ],
+      "date": "1870",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Th%C3%A9ophile",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9ophile+BOUCHAUD++1870"
+    },
+    {
+      "claim": "naissance:antonin",
+      "event": "naissance",
+      "name": [
+        "Antonin BOUCHAUD"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Antonin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Antonin+BOUCHAUD++1872"
+    },
+    {
+      "claim": "deces:antonin",
+      "event": "deces",
+      "name": [
+        "Antonin BOUCHAUD"
+      ],
+      "date": "1956",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Antonin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Antonin+BOUCHAUD++1956"
+    },
+    {
+      "claim": "naissance:celine",
+      "event": "naissance",
+      "name": [
+        "Céline BOUCHAUD"
+      ],
+      "date": "1874",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=C%C3%A9line",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=C%C3%A9line+BOUCHAUD++1874"
+    },
+    {
+      "claim": "deces:celine",
+      "event": "deces",
+      "name": [
+        "Céline BOUCHAUD"
+      ],
+      "date": "1958",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=C%C3%A9line",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=C%C3%A9line+BOUCHAUD++1958"
+    },
+    {
+      "claim": "naissance:mlmanson",
+      "event": "naissance",
+      "name": [
+        "Marie-Louise MANSON"
+      ],
+      "date": "1910",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+MANSON++1910"
+    },
+    {
+      "claim": "deces:mlmanson",
+      "event": "deces",
+      "name": [
+        "Marie-Louise MANSON"
+      ],
+      "date": "1988",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+MANSON++1988"
+    },
+    {
+      "claim": "naissance:moise",
+      "event": "naissance",
+      "name": [
+        "Moïse Georges MANSON"
+      ],
+      "date": "1912",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Mo%C3%AFse+Georges",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Mo%C3%AFse+Georges+MANSON++1912"
+    },
+    {
+      "claim": "deces:moise",
+      "event": "deces",
+      "name": [
+        "Moïse Georges MANSON"
+      ],
+      "date": "1986",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Mo%C3%AFse+Georges",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Mo%C3%AFse+Georges+MANSON++1986"
+    },
+    {
+      "claim": "naissance:louis1913",
+      "event": "naissance",
+      "name": [
+        "Louis Hilaire MANSON"
+      ],
+      "date": "1913-08-10",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON+Fomperron+%3B+M%C3%A9nigoute+1913"
+    },
+    {
+      "claim": "deces:louis1913",
+      "event": "deces",
+      "name": [
+        "Louis Hilaire MANSON"
+      ],
+      "date": "1987-08-17",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON+Fomperron+%3B+M%C3%A9nigoute+1987"
+    },
+    {
+      "claim": "naissance:charron",
+      "event": "naissance",
+      "name": [
+        "Marthe Augustine CHARRON"
+      ],
+      "date": "1877",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=CHARRON&prenom=Marthe+Augustine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marthe+Augustine+CHARRON++1877"
+    },
+    {
+      "claim": "deces:charron",
+      "event": "deces",
+      "name": [
+        "Marthe Augustine CHARRON"
+      ],
+      "date": "1900",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=CHARRON&prenom=Marthe+Augustine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marthe+Augustine+CHARRON++1900"
+    },
+    {
+      "claim": "naissance:aime",
+      "event": "naissance",
+      "name": [
+        "Aimé Clément MANSON"
+      ],
+      "date": "1898-12-10",
+      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+    },
+    {
+      "claim": "deces:aime",
+      "event": "deces",
+      "name": [
+        "Aimé Clément MANSON"
+      ],
+      "date": "1918-07-21",
+      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1918"
+    },
+    {
+      "claim": "naissance:louis1750",
+      "event": "naissance",
+      "name": [
+        "Louis BOUCHAUD"
+      ],
+      "date": "1750",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+    },
+    {
+      "claim": "deces:louis1750",
+      "event": "deces",
+      "name": [
+        "Louis BOUCHAUD"
+      ],
+      "date": "1824",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1824"
+    },
+    {
+      "claim": "naissance:louise1671",
+      "event": "naissance",
+      "name": [
+        "Louise BOUCHAULT"
+      ],
+      "date": "vers 1671",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise+BOUCHAULT+Nesdes+1671"
+    },
+    {
+      "claim": "naissance:jeanne1677",
+      "event": "naissance",
+      "name": [
+        "Jeanne BOUCHAULT"
+      ],
+      "date": "vers 1677",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BOUCHAULT+Nesdes+1677"
+    },
+    {
+      "claim": "naissance:fr1691",
+      "event": "naissance",
+      "name": [
+        "François BOUCHAULT"
+      ],
+      "date": "vers 1691",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAULT++1691"
+    },
+    {
+      "claim": "naissance:simone",
+      "event": "naissance",
+      "name": [
+        "Simone BOUSCHAULT"
+      ],
+      "date": "avant 1610 (estim.)",
+      "place": "Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUSCHAULT&prenom=Simone",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Simone+BOUSCHAULT+Benassay+1610"
+    },
+    {
+      "claim": "naissance:proustmic",
+      "event": "naissance",
+      "name": [
+        "Michel PROUST"
+      ],
+      "date": "1630-03-13 (bapt.)",
+      "place": "Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PROUST&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+PROUST+Benassay+1630"
+    },
+    {
+      "claim": "deces:proustmic",
+      "event": "deces",
+      "name": [
+        "Michel PROUST"
+      ],
+      "date": "1694",
+      "place": "Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PROUST&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+PROUST+Benassay+1694"
+    },
+    {
+      "claim": "mariage:michel:gilberte",
+      "event": "mariage",
+      "name": [
+        "Michel Hilaire BOUCHAUD",
+        "Gilberte Celina ROUGEAU"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD++"
+    },
+    {
+      "claim": "mariage:amb1903:marguerite",
+      "event": "mariage",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Marguerite Ernestine MANSON"
+      ],
+      "date": "1926-10-29",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1926"
+    },
+    {
+      "claim": "mariage:amb1868:bigot",
+      "event": "mariage",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Germaine / Germanie Angèle BIGOT"
+      ],
+      "date": "1902-04-15",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1902"
+    },
+    {
+      "claim": "mariage:jp1832:allard",
+      "event": "mariage",
+      "name": [
+        "Jean-Pierre BOUCHAUD / BOUCHAULT",
+        "Françoise ALLARD"
+      ],
+      "date": "1859-05-17",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean-Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean-Pierre+BOUCHAUD+%2F+BOUCHAULT+M%C3%A9nigoute+1859"
+    },
+    {
+      "claim": "mariage:jean1779:artault",
+      "event": "mariage",
+      "name": [
+        "Jean BOUCHAUD",
+        "Radegonde Victoire ARTAULT"
+      ],
+      "date": "1809-11-07",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1809"
+    },
+    {
+      "claim": "mariage:jean1742:sinvet",
+      "event": "mariage",
+      "name": [
+        "Jean BOUCHAUD",
+        "Jeanne SINVET / SAINVET / CESVET"
+      ],
+      "date": "1774-11-15",
+      "place": "Saint-Germier",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+Saint-Germier+1774"
+    },
+    {
+      "claim": "mariage:fr1706:rouleau",
+      "event": "mariage",
+      "name": [
+        "François BOUCHAUD / BOUCHAULT",
+        "Louise-Anne ROULEAU"
+      ],
+      "date": "1738-09-30",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD+%2F+BOUCHAULT+Sanxay+1738"
+    },
+    {
+      "claim": "mariage:charles:marier",
+      "event": "mariage",
+      "name": [
+        "Charles BOUCHAULT",
+        "Marie ROULLEAU"
+      ],
+      "date": "vers 1704",
+      "place": "Curzay-sur-Vonne",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Curzay-sur-Vonne+1704"
+    },
+    {
+      "claim": "mariage:mic1640:raffin",
+      "event": "mariage",
+      "name": [
+        "Michel BOUCHAULT",
+        "Louise RAFFIN"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT++"
+    },
+    {
+      "claim": "mariage:jacques:delaistre",
+      "event": "mariage",
+      "name": [
+        "Jacques BOUCHAULT",
+        "Renée DELAISTRE"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Jacques",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jacques+BOUCHAULT++"
+    },
+    {
+      "claim": "mariage:clement:bizard",
+      "event": "mariage",
+      "name": [
+        "Clément Hilaire MANSON",
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Cl%C3%A9ment+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Cl%C3%A9ment+Hilaire+MANSON++"
+    },
+    {
+      "claim": "mariage:clement:charron",
+      "event": "mariage",
+      "name": [
+        "Clément Hilaire MANSON",
+        "Marthe Augustine CHARRON"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Cl%C3%A9ment+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Cl%C3%A9ment+Hilaire+MANSON++"
+    },
+    {
+      "claim": "mariage:simone:gratien",
+      "event": "mariage",
+      "name": [
+        "Simone BOUSCHAULT",
+        "Gratien PROUST"
+      ],
+      "date": "",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUSCHAULT&prenom=Simone",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Simone+BOUSCHAULT++"
+    },
+    {
+      "claim": "filiation:michel:amb1903",
+      "event": "filiation",
+      "name": [
+        "Michel Hilaire BOUCHAUD",
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1943-03-31",
+      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+    },
+    {
+      "claim": "filiation:michel:marguerite",
+      "event": "filiation",
+      "name": [
+        "Michel Hilaire BOUCHAUD",
+        "Marguerite Ernestine MANSON"
+      ],
+      "date": "1943-03-31",
+      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+    },
+    {
+      "claim": "filiation:amb1903:amb1868",
+      "event": "filiation",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Ambroise BOUCHAUD"
+      ],
+      "date": "1903-05-12",
+      "place": "Ménigoute ; Fomperron",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+    },
+    {
+      "claim": "filiation:amb1903:bigot",
+      "event": "filiation",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Germaine / Germanie Angèle BIGOT"
+      ],
+      "date": "1903-05-12",
+      "place": "Ménigoute ; Fomperron",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+    },
+    {
+      "claim": "filiation:amb1868:jp1832",
+      "event": "filiation",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1868-02-27",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1868"
+    },
+    {
+      "claim": "filiation:amb1868:allard",
+      "event": "filiation",
+      "name": [
+        "Ambroise BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1868-02-27",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+1868"
+    },
+    {
+      "claim": "filiation:jp1832:jean1779",
+      "event": "filiation",
+      "name": [
+        "Jean-Pierre BOUCHAUD / BOUCHAULT",
+        "Jean BOUCHAUD"
+      ],
+      "date": "1832-03-19",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean-Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean-Pierre+BOUCHAUD+%2F+BOUCHAULT+M%C3%A9nigoute+1832"
+    },
+    {
+      "claim": "filiation:jp1832:artault",
+      "event": "filiation",
+      "name": [
+        "Jean-Pierre BOUCHAUD / BOUCHAULT",
+        "Radegonde Victoire ARTAULT"
+      ],
+      "date": "1832-03-19",
+      "place": "Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean-Pierre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean-Pierre+BOUCHAUD+%2F+BOUCHAULT+M%C3%A9nigoute+1832"
+    },
+    {
+      "claim": "filiation:jean1779:jean1742",
+      "event": "filiation",
+      "name": [
+        "Jean BOUCHAUD",
+        "Jean BOUCHAUD"
+      ],
+      "date": "vers 1779",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+    },
+    {
+      "claim": "filiation:jean1779:sinvet",
+      "event": "filiation",
+      "name": [
+        "Jean BOUCHAUD",
+        "Jeanne SINVET / SAINVET / CESVET"
+      ],
+      "date": "vers 1779",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+    },
+    {
+      "claim": "filiation:jean1742:fr1706",
+      "event": "filiation",
+      "name": [
+        "Jean BOUCHAUD",
+        "François BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "vers 1742/1743",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+    },
+    {
+      "claim": "filiation:jean1742:rouleau",
+      "event": "filiation",
+      "name": [
+        "Jean BOUCHAUD",
+        "Louise-Anne ROULEAU"
+      ],
+      "date": "vers 1742/1743",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+    },
+    {
+      "claim": "filiation:fr1706:charles",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAUD / BOUCHAULT",
+        "Charles BOUCHAULT"
+      ],
+      "date": "1706-04-19 (bapt.)",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD+%2F+BOUCHAULT+Sanxay+1706"
+    },
+    {
+      "claim": "filiation:fr1706:marier",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAUD / BOUCHAULT",
+        "Marie ROULLEAU"
+      ],
+      "date": "1706-04-19 (bapt.)",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD+%2F+BOUCHAULT+Sanxay+1706"
+    },
+    {
+      "claim": "filiation:charles:mic1640",
+      "event": "filiation",
+      "name": [
+        "Charles BOUCHAULT",
+        "Michel BOUCHAULT"
+      ],
+      "date": "vers 1675",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Sanxay+1675"
+    },
+    {
+      "claim": "filiation:charles:raffin",
+      "event": "filiation",
+      "name": [
+        "Charles BOUCHAULT",
+        "Louise RAFFIN"
+      ],
+      "date": "vers 1675",
+      "place": "Sanxay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Sanxay+1675"
+    },
+    {
+      "claim": "filiation:mic1640:jacques",
+      "event": "filiation",
+      "name": [
+        "Michel BOUCHAULT",
+        "Jacques BOUCHAULT"
+      ],
+      "date": "vers 1640",
+      "place": "Nesdes / Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+    },
+    {
+      "claim": "filiation:mic1640:delaistre",
+      "event": "filiation",
+      "name": [
+        "Michel BOUCHAULT",
+        "Renée DELAISTRE"
+      ],
+      "date": "vers 1640",
+      "place": "Nesdes / Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+    },
+    {
+      "claim": "filiation:marguerite:clement",
+      "event": "filiation",
+      "name": [
+        "Marguerite Ernestine MANSON",
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1908-01-28",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marguerite+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marguerite+Ernestine+MANSON+Fomperron+%3B+M%C3%A9nigoute+1908"
+    },
+    {
+      "claim": "filiation:marguerite:bizard",
+      "event": "filiation",
+      "name": [
+        "Marguerite Ernestine MANSON",
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1908-01-28",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marguerite+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marguerite+Ernestine+MANSON+Fomperron+%3B+M%C3%A9nigoute+1908"
+    },
+    {
+      "claim": "filiation:clement:louis1851",
+      "event": "filiation",
+      "name": [
+        "Clément Hilaire MANSON",
+        "Louis Hilaire MANSON"
+      ],
+      "date": "1875",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Cl%C3%A9ment+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Cl%C3%A9ment+Hilaire+MANSON++1875"
+    },
+    {
+      "claim": "filiation:clement:moreau",
+      "event": "filiation",
+      "name": [
+        "Clément Hilaire MANSON",
+        "Marie Adeline Ludivine MOREAU"
+      ],
+      "date": "1875",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Cl%C3%A9ment+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Cl%C3%A9ment+Hilaire+MANSON++1875"
+    },
+    {
+      "claim": "filiation:bizard:reneB",
+      "event": "filiation",
+      "name": [
+        "Marie Eugénie Ernestine BIZARD",
+        "René BIZARD"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Marie+Eug%C3%A9nie+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Eug%C3%A9nie+Ernestine+BIZARD++1872"
+    },
+    {
+      "claim": "filiation:bizard:rossard",
+      "event": "filiation",
+      "name": [
+        "Marie Eugénie Ernestine BIZARD",
+        "Marie Victorine ROSSARD"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Marie+Eug%C3%A9nie+Ernestine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Eug%C3%A9nie+Ernestine+BIZARD++1872"
+    },
+    {
+      "claim": "filiation:bigot:bigot1840",
+      "event": "filiation",
+      "name": [
+        "Germaine / Germanie Angèle BIGOT",
+        "René Louis BIGOT"
+      ],
+      "date": "1878-03-16",
+      "place": "Fénery ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=Germaine&prenom=",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Germaine+%2F+Germanie+Ang%C3%A8le+BIGOT+F%C3%A9nery+%3B+M%C3%A9nigoute+1878"
+    },
+    {
+      "claim": "filiation:bigot:desnoux",
+      "event": "filiation",
+      "name": [
+        "Germaine / Germanie Angèle BIGOT",
+        "Marie-Françoise DESNOUX"
+      ],
+      "date": "1878-03-16",
+      "place": "Fénery ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=Germaine&prenom=",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Germaine+%2F+Germanie+Ang%C3%A8le+BIGOT+F%C3%A9nery+%3B+M%C3%A9nigoute+1878"
+    },
+    {
+      "claim": "filiation:bigot1840:bigot1803",
+      "event": "filiation",
+      "name": [
+        "René Louis BIGOT",
+        "René Louis BIGOT"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1840"
+    },
+    {
+      "claim": "filiation:bigot1840:rambault",
+      "event": "filiation",
+      "name": [
+        "René Louis BIGOT",
+        "Marie-Magdeleine RAMBAULT"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIGOT&prenom=Ren%C3%A9+Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+Louis+BIGOT++1840"
+    },
+    {
+      "claim": "filiation:desnoux:desnoues",
+      "event": "filiation",
+      "name": [
+        "Marie-Françoise DESNOUX",
+        "Louis DESNOUES"
+      ],
+      "date": "1848",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUX&prenom=Marie-Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Fran%C3%A7oise+DESNOUX++1848"
+    },
+    {
+      "claim": "filiation:desnoux:neau",
+      "event": "filiation",
+      "name": [
+        "Marie-Françoise DESNOUX",
+        "Françoise Marie NEAU"
+      ],
+      "date": "1848",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=DESNOUX&prenom=Marie-Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Fran%C3%A7oise+DESNOUX++1848"
+    },
+    {
+      "claim": "filiation:allard:allard1811",
+      "event": "filiation",
+      "name": [
+        "Françoise ALLARD",
+        "François ALLARD"
+      ],
+      "date": "1839",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+    },
+    {
+      "claim": "filiation:allard:coutant",
+      "event": "filiation",
+      "name": [
+        "Françoise ALLARD",
+        "Thérèse Françoise COUTANT"
+      ],
+      "date": "1839",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+    },
+    {
+      "claim": "filiation:louis1851:manson1827",
+      "event": "filiation",
+      "name": [
+        "Louis Hilaire MANSON",
+        "Louis MANSON"
+      ],
+      "date": "1851",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON++1851"
+    },
+    {
+      "claim": "filiation:louis1851:vallet",
+      "event": "filiation",
+      "name": [
+        "Louis Hilaire MANSON",
+        "Marie F. VALLET"
+      ],
+      "date": "1851",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON++1851"
+    },
+    {
+      "claim": "filiation:moreau:moreau1816",
+      "event": "filiation",
+      "name": [
+        "Marie Adeline Ludivine MOREAU",
+        "François MOREAU"
+      ],
+      "date": "1855",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MOREAU&prenom=Marie+Adeline+Ludivine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Adeline+Ludivine+MOREAU++1855"
+    },
+    {
+      "claim": "filiation:moreau:ouvrard",
+      "event": "filiation",
+      "name": [
+        "Marie Adeline Ludivine MOREAU",
+        "Louise OUVRARD"
+      ],
+      "date": "1855",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MOREAU&prenom=Marie+Adeline+Ludivine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Adeline+Ludivine+MOREAU++1855"
+    },
+    {
+      "claim": "filiation:reneB:bizard1811",
+      "event": "filiation",
+      "name": [
+        "René BIZARD",
+        "Pierre BIZARD"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Ren%C3%A9",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+BIZARD++1840"
+    },
+    {
+      "claim": "filiation:reneB:dautais",
+      "event": "filiation",
+      "name": [
+        "René BIZARD",
+        "Marie-L. DAUTAIS"
+      ],
+      "date": "1840",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BIZARD&prenom=Ren%C3%A9",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ren%C3%A9+BIZARD++1840"
+    },
+    {
+      "claim": "filiation:rossard:rossard1799",
+      "event": "filiation",
+      "name": [
+        "Marie Victorine ROSSARD",
+        "Louis ROSSARD"
+      ],
+      "date": "1844",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROSSARD&prenom=Marie+Victorine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Victorine+ROSSARD++1844"
+    },
+    {
+      "claim": "filiation:rossard:patureau",
+      "event": "filiation",
+      "name": [
+        "Marie Victorine ROSSARD",
+        "Marie-J. PATUREAU"
+      ],
+      "date": "1844",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROSSARD&prenom=Marie+Victorine",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+Victorine+ROSSARD++1844"
+    },
+    {
+      "claim": "filiation:artault:artault1762",
+      "event": "filiation",
+      "name": [
+        "Radegonde Victoire ARTAULT",
+        "Jean ARTAULT"
+      ],
+      "date": "1789",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+    },
+    {
+      "claim": "filiation:artault:bouet",
+      "event": "filiation",
+      "name": [
+        "Radegonde Victoire ARTAULT",
+        "Marie-Louise BOUET"
+      ],
+      "date": "1789",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+    },
+    {
+      "claim": "filiation:sinvet:sinvetp",
+      "event": "filiation",
+      "name": [
+        "Jeanne SINVET / SAINVET / CESVET",
+        "Pierre SINVET"
+      ],
+      "date": "vers 1757",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+    },
+    {
+      "claim": "filiation:sinvet:suire",
+      "event": "filiation",
+      "name": [
+        "Jeanne SINVET / SAINVET / CESVET",
+        "Marie-A. SUIRE"
+      ],
+      "date": "vers 1757",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+    },
+    {
+      "claim": "filiation:artault1762:artault1735",
+      "event": "filiation",
+      "name": [
+        "Jean ARTAULT",
+        "François ARTAULT"
+      ],
+      "date": "1762",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ARTAULT++1762"
+    },
+    {
+      "claim": "filiation:artault1762:descoux",
+      "event": "filiation",
+      "name": [
+        "Jean ARTAULT",
+        "Magdeleine DESCOUX"
+      ],
+      "date": "1762",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ARTAULT++1762"
+    },
+    {
+      "claim": "filiation:bouet:bouet1712",
+      "event": "filiation",
+      "name": [
+        "Marie-Louise BOUET",
+        "Jean BOUET"
+      ],
+      "date": "1769",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+BOUET++1769"
+    },
+    {
+      "claim": "filiation:bouet:portron",
+      "event": "filiation",
+      "name": [
+        "Marie-Louise BOUET",
+        "Marie-L. PORTRON"
+      ],
+      "date": "1769",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUET&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+BOUET++1769"
+    },
+    {
+      "claim": "filiation:allard1811:allard1776",
+      "event": "filiation",
+      "name": [
+        "François ALLARD",
+        "Jean ALLARD"
+      ],
+      "date": "1811",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ALLARD++1811"
+    },
+    {
+      "claim": "filiation:allard1811:berthome",
+      "event": "filiation",
+      "name": [
+        "François ALLARD",
+        "Françoise BERTHOME"
+      ],
+      "date": "1811",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+ALLARD++1811"
+    },
+    {
+      "claim": "filiation:coutant:coutant1781",
+      "event": "filiation",
+      "name": [
+        "Thérèse Françoise COUTANT",
+        "Jean COUTANT"
+      ],
+      "date": "1812",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Th%C3%A9r%C3%A8se+Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9r%C3%A8se+Fran%C3%A7oise+COUTANT++1812"
+    },
+    {
+      "claim": "filiation:coutant:brunet",
+      "event": "filiation",
+      "name": [
+        "Thérèse Françoise COUTANT",
+        "Jeanne BRUNET"
+      ],
+      "date": "1812",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Th%C3%A9r%C3%A8se+Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9r%C3%A8se+Fran%C3%A7oise+COUTANT++1812"
+    },
+    {
+      "claim": "filiation:allard1776:allardold",
+      "event": "filiation",
+      "name": [
+        "Jean ALLARD",
+        "Jean ALLARD"
+      ],
+      "date": "vers 1776",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ALLARD++1776"
+    },
+    {
+      "claim": "filiation:allard1776:fouchie",
+      "event": "filiation",
+      "name": [
+        "Jean ALLARD",
+        "Suzanne FOUCHIE…"
+      ],
+      "date": "vers 1776",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+ALLARD++1776"
+    },
+    {
+      "claim": "filiation:berthome:berthomeold",
+      "event": "filiation",
+      "name": [
+        "Françoise BERTHOME",
+        "Charles BERTHOME…"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BERTHOME&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+BERTHOME++1781"
+    },
+    {
+      "claim": "filiation:berthome:babou",
+      "event": "filiation",
+      "name": [
+        "Françoise BERTHOME",
+        "Jeanne BABOU"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BERTHOME&prenom=Fran%C3%A7oise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+BERTHOME++1781"
+    },
+    {
+      "claim": "filiation:coutant1781:coutantold",
+      "event": "filiation",
+      "name": [
+        "Jean COUTANT",
+        "François COUTANT"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+COUTANT++1781"
+    },
+    {
+      "claim": "filiation:coutant1781:gelin",
+      "event": "filiation",
+      "name": [
+        "Jean COUTANT",
+        "Louise GELIN"
+      ],
+      "date": "1781",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=COUTANT&prenom=Jean",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+COUTANT++1781"
+    },
+    {
+      "claim": "filiation:brunet:brunet1738",
+      "event": "filiation",
+      "name": [
+        "Jeanne BRUNET",
+        "Jean BRUNET"
+      ],
+      "date": "1791",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BRUNET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BRUNET++1791"
+    },
+    {
+      "claim": "filiation:brunet:chauvin",
+      "event": "filiation",
+      "name": [
+        "Jeanne BRUNET",
+        "Françoise CHAUVIN"
+      ],
+      "date": "1791",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BRUNET&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BRUNET++1791"
+    },
+    {
+      "claim": "filiation:augustin:jp1832",
+      "event": "filiation",
+      "name": [
+        "Augustin BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1860",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Augustin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Augustin+BOUCHAUD++1860"
+    },
+    {
+      "claim": "filiation:augustin:allard",
+      "event": "filiation",
+      "name": [
+        "Augustin BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1860",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Augustin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Augustin+BOUCHAUD++1860"
+    },
+    {
+      "claim": "filiation:fr1862:jp1832",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1862",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD++1862"
+    },
+    {
+      "claim": "filiation:fr1862:allard",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1862",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAUD++1862"
+    },
+    {
+      "claim": "filiation:alexandrine:jp1832",
+      "event": "filiation",
+      "name": [
+        "Alexandrine Prudence BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1864",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandrine+Prudence",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandrine+Prudence+BOUCHAUD++1864"
+    },
+    {
+      "claim": "filiation:alexandrine:allard",
+      "event": "filiation",
+      "name": [
+        "Alexandrine Prudence BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1864",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandrine+Prudence",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandrine+Prudence+BOUCHAUD++1864"
+    },
+    {
+      "claim": "filiation:alex1866:jp1832",
+      "event": "filiation",
+      "name": [
+        "Alexandre BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1866",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandre+BOUCHAUD++1866"
+    },
+    {
+      "claim": "filiation:alex1866:allard",
+      "event": "filiation",
+      "name": [
+        "Alexandre BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1866",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Alexandre",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Alexandre+BOUCHAUD++1866"
+    },
+    {
+      "claim": "filiation:theophile:jp1832",
+      "event": "filiation",
+      "name": [
+        "Théophile BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1870",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Th%C3%A9ophile",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9ophile+BOUCHAUD++1870"
+    },
+    {
+      "claim": "filiation:theophile:allard",
+      "event": "filiation",
+      "name": [
+        "Théophile BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1870",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Th%C3%A9ophile",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Th%C3%A9ophile+BOUCHAUD++1870"
+    },
+    {
+      "claim": "filiation:antonin:jp1832",
+      "event": "filiation",
+      "name": [
+        "Antonin BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Antonin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Antonin+BOUCHAUD++1872"
+    },
+    {
+      "claim": "filiation:antonin:allard",
+      "event": "filiation",
+      "name": [
+        "Antonin BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1872",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Antonin",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Antonin+BOUCHAUD++1872"
+    },
+    {
+      "claim": "filiation:celine:jp1832",
+      "event": "filiation",
+      "name": [
+        "Céline BOUCHAUD",
+        "Jean-Pierre BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1874",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=C%C3%A9line",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=C%C3%A9line+BOUCHAUD++1874"
+    },
+    {
+      "claim": "filiation:celine:allard",
+      "event": "filiation",
+      "name": [
+        "Céline BOUCHAUD",
+        "Françoise ALLARD"
+      ],
+      "date": "1874",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=C%C3%A9line",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=C%C3%A9line+BOUCHAUD++1874"
+    },
+    {
+      "claim": "filiation:mlmanson:clement",
+      "event": "filiation",
+      "name": [
+        "Marie-Louise MANSON",
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1910",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+MANSON++1910"
+    },
+    {
+      "claim": "filiation:mlmanson:bizard",
+      "event": "filiation",
+      "name": [
+        "Marie-Louise MANSON",
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1910",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marie-Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie-Louise+MANSON++1910"
+    },
+    {
+      "claim": "filiation:moise:clement",
+      "event": "filiation",
+      "name": [
+        "Moïse Georges MANSON",
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1912",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Mo%C3%AFse+Georges",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Mo%C3%AFse+Georges+MANSON++1912"
+    },
+    {
+      "claim": "filiation:moise:bizard",
+      "event": "filiation",
+      "name": [
+        "Moïse Georges MANSON",
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1912",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Mo%C3%AFse+Georges",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Mo%C3%AFse+Georges+MANSON++1912"
+    },
+    {
+      "claim": "filiation:louis1913:clement",
+      "event": "filiation",
+      "name": [
+        "Louis Hilaire MANSON",
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1913-08-10",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON+Fomperron+%3B+M%C3%A9nigoute+1913"
+    },
+    {
+      "claim": "filiation:louis1913:bizard",
+      "event": "filiation",
+      "name": [
+        "Louis Hilaire MANSON",
+        "Marie Eugénie Ernestine BIZARD"
+      ],
+      "date": "1913-08-10",
+      "place": "Fomperron ; Ménigoute",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Louis+Hilaire",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+Hilaire+MANSON+Fomperron+%3B+M%C3%A9nigoute+1913"
+    },
+    {
+      "claim": "filiation:aime:clement",
+      "event": "filiation",
+      "name": [
+        "Aimé Clément MANSON",
+        "Clément Hilaire MANSON"
+      ],
+      "date": "1898-12-10",
+      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+    },
+    {
+      "claim": "filiation:aime:charron",
+      "event": "filiation",
+      "name": [
+        "Aimé Clément MANSON",
+        "Marthe Augustine CHARRON"
+      ],
+      "date": "1898-12-10",
+      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+    },
+    {
+      "claim": "filiation:louis1750:fr1706",
+      "event": "filiation",
+      "name": [
+        "Louis BOUCHAUD",
+        "François BOUCHAUD / BOUCHAULT"
+      ],
+      "date": "1750",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+    },
+    {
+      "claim": "filiation:louis1750:rouleau",
+      "event": "filiation",
+      "name": [
+        "Louis BOUCHAUD",
+        "Louise-Anne ROULEAU"
+      ],
+      "date": "1750",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+    },
+    {
+      "claim": "filiation:louise1671:mic1640",
+      "event": "filiation",
+      "name": [
+        "Louise BOUCHAULT",
+        "Michel BOUCHAULT"
+      ],
+      "date": "vers 1671",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise+BOUCHAULT+Nesdes+1671"
+    },
+    {
+      "claim": "filiation:louise1671:raffin",
+      "event": "filiation",
+      "name": [
+        "Louise BOUCHAULT",
+        "Louise RAFFIN"
+      ],
+      "date": "vers 1671",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Louise",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise+BOUCHAULT+Nesdes+1671"
+    },
+    {
+      "claim": "filiation:jeanne1677:mic1640",
+      "event": "filiation",
+      "name": [
+        "Jeanne BOUCHAULT",
+        "Michel BOUCHAULT"
+      ],
+      "date": "vers 1677",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BOUCHAULT+Nesdes+1677"
+    },
+    {
+      "claim": "filiation:jeanne1677:raffin",
+      "event": "filiation",
+      "name": [
+        "Jeanne BOUCHAULT",
+        "Louise RAFFIN"
+      ],
+      "date": "vers 1677",
+      "place": "Nesdes",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Jeanne",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+BOUCHAULT+Nesdes+1677"
+    },
+    {
+      "claim": "filiation:fr1691:mic1640",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAULT",
+        "Michel BOUCHAULT"
+      ],
+      "date": "vers 1691",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAULT++1691"
+    },
+    {
+      "claim": "filiation:fr1691:raffin",
+      "event": "filiation",
+      "name": [
+        "François BOUCHAULT",
+        "Louise RAFFIN"
+      ],
+      "date": "vers 1691",
+      "place": "",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Fran%C3%A7ois",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7ois+BOUCHAULT++1691"
+    },
+    {
+      "claim": "filiation:proustmic:simone",
+      "event": "filiation",
+      "name": [
+        "Michel PROUST",
+        "Simone BOUSCHAULT"
+      ],
+      "date": "1630-03-13 (bapt.)",
+      "place": "Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PROUST&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+PROUST+Benassay+1630"
+    },
+    {
+      "claim": "filiation:proustmic:gratien",
+      "event": "filiation",
+      "name": [
+        "Michel PROUST",
+        "Gratien PROUST"
+      ],
+      "date": "1630-03-13 (bapt.)",
+      "place": "Benassay",
+      "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=PROUST&prenom=Michel",
+      "archives": "https://archives-deux-sevres-vienne.fr/",
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+PROUST+Benassay+1630"
+    }
+  ],
+  "seeds": [
+    {
+      "id": "ledain1902",
+      "title": "Bélisaire Ledain, Dictionnaire topographique des Deux-Sèvres (1902), reproduction Gallica",
+      "url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+      "kind": "contexte",
+      "group": "ledain1902",
+      "download": true,
+      "expected": [
+        ".pdf"
+      ],
+      "meta": {
+        "rights": "Domaine public ; source Gallica/BnF, réutilisation non commerciale avec mention de source.",
+        "finding": "p. imprimée 40 : Terra dau Bochau 1237 ; arch. V. H³ 869. Toponyme, pas filiation.",
+        "find_terms": [
+          "Terra dau Bochau",
+          "Bouchault",
+          "Bouschaull"
+        ]
+      }
+    },
+    {
+      "id": "armorial1696",
+      "title": "Armorial du Poitou, planche 699, source Gallica/BnF",
+      "url": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1114757/f30/full/!1800,1800/0/native.jpg",
+      "kind": "contexte",
+      "group": "armorial-poitou",
+      "download": true,
+      "api": true,
+      "expected": [
+        ".jpg",
+        ".png"
+      ],
+      "meta": {
+        "source": "Gallica/BnF",
+        "finding": "Aucun rattachement familial établi."
+      }
+    },
+    {
+      "id": "pcharge",
+      "title": "Arbre Chargelegue — Ambroise (1868)",
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=1&p=ambroise&type=fiche",
+      "kind": "releve",
+      "group": "geneanet-chargelegue",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    },
+    {
+      "id": "krepla",
+      "title": "Relevé de Jean Bouchault (1743)",
+      "url": "https://gw.geneanet.org/akrepla?lang=fr&n=bouchault&p=jean",
+      "kind": "releve",
+      "group": "geneanet-krepla",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    },
+    {
+      "id": "krepla-francois",
+      "title": "Relevé de François Bouchaud (1706)",
+      "url": "https://gw.geneanet.org/akrepla?lang=fr&n=bouchaud&p=francois",
+      "kind": "releve",
+      "group": "geneanet-krepla",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    },
+    {
+      "id": "robert",
+      "title": "Michel Proust, baptême 1630 ; Simone Bouschault, piste non raccordée",
+      "url": "https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel",
+      "kind": "releve",
+      "group": "geneanet-sabourault",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    },
+    {
+      "id": "manson-index",
+      "title": "Index du décès de Marguerite Manson",
+      "url": "https://geneafrance.net/france/deces/?deces=23171278",
+      "kind": "index",
+      "group": "insee-deces",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    },
+    {
+      "id": "mil23",
+      "title": "Matricule 936, R 759, Niort, vue 516/588",
+      "url": "https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137",
+      "kind": "original",
+      "group": "ad79-r759-936",
+      "download": false,
+      "meta": {
+        "reason": "Visionneuse, utiliser téléchargement public autorisé ou import manuel. Aucun contournement."
+      }
+    },
+    {
+      "id": "succ44",
+      "title": "3 Q 19/482, vue 32, entrée 384",
+      "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
+      "kind": "original",
+      "group": "ad79-3q19-482-384",
+      "download": false
+    },
+    {
+      "id": "mil88",
+      "title": "Matricule 661, classe 1888, cote R 646-2",
+      "url": "https://www.geneanet.org/registres/view/1141645/254?individu_filter=31668531",
+      "kind": "original",
+      "group": "ad79-r6462-661",
+      "download": false
+    },
+    {
+      "id": "archives",
+      "title": "Archives départementales des Deux-Sèvres et de la Vienne",
+      "url": "https://archives-deux-sevres-vienne.fr/",
+      "kind": "metadata",
+      "group": "ad79-ad86",
+      "download": false
+    },
+    {
+      "id": "notaires",
+      "title": "Relevés de contrats de mariage et notaires",
+      "url": "https://relevesdu79.fr/php/afficher.php",
+      "kind": "metadata",
+      "group": "releves79",
+      "download": false
+    },
+    {
+      "id": "genea86",
+      "title": "Relevés de mariages de la Vienne",
+      "url": "https://www.genea86.org/cgp_recherche_unions.php",
+      "kind": "metadata",
+      "group": "genea86",
+      "download": false
+    },
+    {
+      "id": "shd-manson",
+      "title": "SHD, dossiers administratifs de résistants, GR 16 P, lettre M, p. 184",
+      "url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+      "kind": "index",
+      "group": "shd-gr16p",
+      "download": true,
+      "expected": [
+        ".pdf"
+      ],
+      "meta": {
+        "pages": [
+          184
+        ],
+        "source": "Service historique de la Défense / Centre historique des archives, Vincennes",
+        "finding": "Pierre Hilaire MANSON, 02/01/1921 Fomperron, cote GR 16 P 390143, FFI homologué. Parenté non établie."
+      }
+    },
+    {
+      "id": "prisonniers62",
+      "title": "Liste officielle n°62 des prisonniers français du 11 janvier 1941, p. 44",
+      "url": "https://stalags.org/_donotlist/lopg/62.pdf",
+      "kind": "original",
+      "group": "liste-prisonniers-1941-62",
+      "download": true,
+      "expected": [
+        ".pdf"
+      ],
+      "meta": {
+        "pages": [
+          44
+        ],
+        "source": "Centre national d’information sur les prisonniers de guerre ; source Gallica/BnF à confirmer sur le document",
+        "finding": "Louis Manson né 10 août 1913 à Fomperron. Liste publique, accès selon robots et conditions de réutilisation."
+      }
+    },
+    {
+      "id": "moise",
+      "title": "Moïse Georges MANSON — index décès",
+      "url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+      "kind": "index",
+      "group": "insee-deces",
+      "download": true,
+      "expected": [
+        ".html"
+      ],
+      "meta": {
+        "finding": "23 avril 1912 Fomperron ; 11 août 1986 Poitiers."
+      }
+    },
+    {
+      "id": "pierre-manson",
+      "title": "Pierre Hilaire MANSON — index Mémoire des Hommes",
+      "url": "https://geneafrance.net/france/mplf/?mplf=275025",
+      "kind": "index",
+      "group": "memoire-des-hommes",
+      "download": true,
+      "expected": [
+        ".html"
+      ]
+    }
+  ]
+}

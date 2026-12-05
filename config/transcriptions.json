@@ -1,0 +1,14 @@
+[
+  {
+    "path": "preuves/originaux/221601.png",
+    "text": "Ambroise Bouchaud, né le 12 mai 1903 à Ménigoute, profession cultivateur, fils de Ambroise [Bouchaud, patronyme implicite] et de Bigot Germanie Angèle, domiciliés à Ménigoute.",
+    "note": "Lecture visuelle de la capture par assistant. Le patronyme du père est implicite, entre crochets. À valider par Arthur.",
+    "sha256": "14fb69d60475b283b198fc25b3a99023ccf5791ad580c1b47f23f2b90912847c"
+  },
+  {
+    "path": "preuves/originaux/221631.png",
+    "text": "Bouchaud Ambroise, cultivateur, 76 ans, Ménigoute, décès le 28 mai 1944, veuf de Bigot Germaine Angèle.",
+    "note": "Lecture visuelle de la ligne 384 ; lieu-dit non transcrit car lecture incertaine.",
+    "sha256": "99800d37350041f17916b4260c24b807aa6645017f4c7de8cd85689be58d5605"
+  }
+]

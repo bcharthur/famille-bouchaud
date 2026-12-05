@@ -26,3 +26,7 @@ Ne pas publier le dépôt. Le HTML est conçu pour la consultation locale.
 
 ## Dossier de preuves (V2)
 Ouvrir `preuves/index.html`, ou utiliser le nouvel onglet du portail. Le catalogue et les références sont versionnés. Importer `Famille_Bouchaud_Preuves_V2.zip` à la racine pour les images et PDF ; voir `docs/preuves.md`.
+
+
+## Moteur Python de recherche et de preuves
+Voir [docs/moteur.md](docs/moteur.md). Installer `requirements.txt`, puis `python -m genealogie doctor` et `python -m genealogie run --offline`. Le rapport interactif est `preuves/moteur/index.html`.
