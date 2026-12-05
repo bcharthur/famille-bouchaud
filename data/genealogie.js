@@ -1,5 +1,5 @@
 window.GENEALOGIE = {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-05",
   "root": "arthur",
   "statuses": {
@@ -113,9 +113,10 @@ window.GENEALOGIE = {
         "fam",
         "marg",
         "inseeM",
-        "marindex"
+        "marindex",
+        "preuveP19"
       ],
-      "note": "Année du décès contradictoire : 2001 index précédemment relevé, 2002 Geneanet et souvenir du père.",
+      "note": "Année du décès contradictoire : 2001 index précédemment relevé, 2002 Geneanet et souvenir du père. Contrôle GénéaFrance confirme 2001 comme année indexée (P19) ; 2002 reste dans l’arbre. Acte original nécessaire.",
       "gen": 4,
       "living": false
     },
@@ -166,7 +167,8 @@ window.GENEALOGIE = {
       "src": [
         "pcharge",
         "etienne",
-        "mil88"
+        "mil88",
+        "preuveP09"
       ],
       "note": "Filiation de son fils selon arbre ; fiche militaire ancienne peu lisible.",
       "gen": 6,
@@ -182,7 +184,8 @@ window.GENEALOGIE = {
       "place": "Ménigoute",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP09"
       ],
       "note": "",
       "gen": 6,
@@ -198,9 +201,11 @@ window.GENEALOGIE = {
       "place": "Ménigoute",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP09",
+        "preuveP10"
       ],
-      "note": "Participation aux guerres napoléoniennes inconnue.",
+      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10).",
       "gen": 7,
       "living": false
     },
@@ -213,7 +218,9 @@ window.GENEALOGIE = {
       "place": "Ménigoute",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP09",
+        "preuveP10"
       ],
       "note": "",
       "gen": 7,
@@ -228,9 +235,14 @@ window.GENEALOGIE = {
       "place": "Ménigoute",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP10",
+        "preuveP11",
+        "preuveP12",
+        "preuveP13",
+        "preuveP16"
       ],
-      "note": "A vécu pendant la Révolution selon dates de l’arbre.",
+      "note": "A vécu pendant la Révolution selon dates de l’arbre. Relevé Krepla : baptême 12/02/1743 à Nesdes, parents François et Anne Louise Roulleau ; décès 22 septembre selon fiche, acte référencé au 23, ancienne date 21 : vérifier (P11–P13).",
       "gen": 8,
       "living": false
     },
@@ -243,7 +255,10 @@ window.GENEALOGIE = {
       "place": "Saint-Germier ; Ménigoute",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP10",
+        "preuveP12",
+        "preuveP13"
       ],
       "note": "Aucun lien établi avec la branche maternelle actuelle.",
       "gen": 8,
@@ -258,9 +273,14 @@ window.GENEALOGIE = {
       "place": "Sanxay",
       "src": [
         "pcharge",
-        "robert"
+        "robert",
+        "preuveP11",
+        "preuveP12",
+        "preuveP14",
+        "preuveP15",
+        "preuveP16"
       ],
-      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705.",
+      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé.",
       "gen": 9,
       "living": false
     },
@@ -273,7 +293,10 @@ window.GENEALOGIE = {
       "place": "Sanxay",
       "src": [
         "pcharge",
-        "robert"
+        "robert",
+        "preuveP11",
+        "preuveP12",
+        "preuveP15"
       ],
       "note": "",
       "gen": 9,
@@ -288,9 +311,13 @@ window.GENEALOGIE = {
       "place": "Sanxay",
       "src": [
         "pcharge",
-        "robert"
+        "robert",
+        "preuveP14",
+        "preuveP15",
+        "preuveP17",
+        "preuveP18"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17.",
       "gen": 10,
       "living": false
     },
@@ -302,7 +329,9 @@ window.GENEALOGIE = {
       "job": "",
       "place": "Curzay-sur-Vonne ; Sanxay",
       "src": [
-        "robert"
+        "robert",
+        "preuveP14",
+        "preuveP15"
       ],
       "note": "",
       "gen": 10,
@@ -316,9 +345,11 @@ window.GENEALOGIE = {
       "job": "",
       "place": "Nesdes / Benassay (pistes)",
       "src": [
-        "robert"
+        "robert",
+        "preuveP17",
+        "preuveP18"
       ],
-      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler.",
+      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler. Etienne2 propose 1645, décès 31/01/1710 à Sanxay (Petit Forson), union vers 1670. Source GEDCOM, non acte ; hypothèse maintenue. P18.",
       "gen": 11,
       "living": false
     },
@@ -330,7 +361,9 @@ window.GENEALOGIE = {
       "job": "",
       "place": "",
       "src": [
-        "robert"
+        "robert",
+        "preuveP17",
+        "preuveP18"
       ],
       "note": "",
       "gen": 11,
@@ -344,7 +377,8 @@ window.GENEALOGIE = {
       "job": "",
       "place": "",
       "src": [
-        "robert"
+        "robert",
+        "preuveP18"
       ],
       "note": "Parents de Michel proposés avec point d’interrogation.",
       "gen": 12,
@@ -358,7 +392,8 @@ window.GENEALOGIE = {
       "job": "",
       "place": "",
       "src": [
-        "robert"
+        "robert",
+        "preuveP18"
       ],
       "note": "Filiation conjecturale.",
       "gen": 12,
@@ -708,7 +743,8 @@ window.GENEALOGIE = {
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "preuveP12"
       ],
       "note": "",
       "gen": null,
@@ -722,7 +758,8 @@ window.GENEALOGIE = {
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "preuveP12"
       ],
       "note": "Prénom tronqué.",
       "gen": null,
@@ -1090,7 +1127,8 @@ window.GENEALOGIE = {
       "src": [
         "marg",
         "louiswar",
-        "louismil"
+        "louismil",
+        "preuveP21"
       ],
       "note": "Prisonnier de guerre, Stalag XX-A, liste 1941 ; identité et parenté à confirmer par acte.",
       "gen": null,
@@ -1134,7 +1172,8 @@ window.GENEALOGIE = {
       "job": "",
       "place": "Vasles / Sanxay (piste)",
       "src": [
-        "pcharge"
+        "pcharge",
+        "preuveP16"
       ],
       "note": "Branche collatérale proposée, pas ancêtre direct.",
       "gen": null,
@@ -1428,9 +1467,10 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP09"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "jp1832",
@@ -1438,9 +1478,10 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP09"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "jean1779",
@@ -1448,9 +1489,10 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP10"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "jean1779",
@@ -1458,27 +1500,32 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "preuveP10"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "jean1742",
       "parent": "fr1706",
       "status": "collaboratif",
       "src": [
-        "pcharge"
+        "pcharge",
+        "preuveP11",
+        "preuveP12"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "jean1742",
       "parent": "rouleau",
       "status": "collaboratif",
       "src": [
-        "pcharge"
+        "pcharge",
+        "preuveP11",
+        "preuveP12"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "fr1706",
@@ -1486,9 +1533,11 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "robert"
+        "robert",
+        "preuveP14",
+        "preuveP15"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "fr1706",
@@ -1496,27 +1545,33 @@ window.GENEALOGIE = {
       "status": "collaboratif",
       "src": [
         "pcharge",
-        "robert"
+        "robert",
+        "preuveP14",
+        "preuveP15"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "charles",
       "parent": "mic1640",
       "status": "hypothese",
       "src": [
-        "robert"
+        "robert",
+        "preuveP17",
+        "preuveP18"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "charles",
       "parent": "raffin",
       "status": "hypothese",
       "src": [
-        "robert"
+        "robert",
+        "preuveP17",
+        "preuveP18"
       ],
-      "note": ""
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
     },
     {
       "child": "mic1640",
@@ -2479,15 +2534,17 @@ window.GENEALOGIE = {
       "id": "mil23",
       "t": "Fiche matricule d’Ambroise (1903)",
       "type": "original",
-      "ref": "Classe 1923, matricule 936",
-      "url": "",
+      "ref": "AD79, R 759, Niort, classe 1923, vue 516/588, matricule 936",
+      "url": "https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137",
       "files": [
         "militaire/ambroise-1903.png",
         "militaire/ambroise-1903-etat-civil.png",
         "militaire/ambroise-1903-services.png",
         "militaire/ambroise-1903-detail-bas.png",
         "militaire/ambroise-1903-detail-etat.png",
-        "militaire/ambroise-1903-detail-haut.png"
+        "militaire/ambroise-1903-detail-haut.png",
+        "originaux/221601.png",
+        "originaux/221746.png"
       ],
       "note": "Fils d’Ambroise et de Bigot Germanie Angèle ; cultivateur ; mention 5 frères ; arrivé au corps le 2 mars 1940."
     },
@@ -2495,11 +2552,13 @@ window.GENEALOGIE = {
       "id": "succ44",
       "t": "Succession d’Ambroise (1868)",
       "type": "original",
-      "ref": "AD79, 3 Q 19/482, entrée 384, folio 33",
-      "url": "https://www.geneanet.org/registres/view/1146567/5",
+      "ref": "AD79, 3 Q 19/482, vue 32, entrée 384, folio 33",
+      "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
       "files": [
         "fiscal/3_q_19_482_32.jpg",
-        "fiscal/ambroise-1944-detail.png"
+        "fiscal/ambroise-1944-detail.png",
+        "originaux/221631.png",
+        "originaux/221723.png"
       ],
       "note": "Cultivateur, 76 ans, Ménigoute, 28 mai 1944, veuf de Bigot Germaine Angèle. Le numéro de vue cité anciennement et celui du fichier ne sont pas équivalents."
     },
@@ -2847,6 +2906,160 @@ window.GENEALOGIE = {
         "recherches/indices-html.txt"
       ],
       "note": "Indices masqués aléatoirement : aucune donnée secrète déchiffrée."
+    },
+    {
+      "id": "preuveP09",
+      "t": "Jean-Pierre : mariage et parents",
+      "type": "relevé collaboratif",
+      "ref": "Geneanet · Régis Chauvineau (etienne2) · fiche individuelle",
+      "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&p=jean+pierre",
+      "files": [
+        "dossiers/P09.pdf"
+      ],
+      "note": "Né le 19 mars 1832 à Ménigoute, cultivateur ; mariage avec Françoise Allard le 17 mai 1859. Parents : Jean Bouchaud et Radegonde Victoire Artault ; décès le 25 mars 1903. Limites : Fiche collaborative ; acte de mariage original non détenu."
+    },
+    {
+      "id": "preuveP10",
+      "t": "Jean (1779) : mariage et parents",
+      "type": "relevé collaboratif",
+      "ref": "Geneanet · Régis Chauvineau · fiche individuelle",
+      "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&oc=5&p=jean",
+      "files": [
+        "dossiers/P10.pdf"
+      ],
+      "note": "Naissance proposée le 26 octobre 1779 à Saint-Germier ; laboureur. Mariage avec Radegonde Victoire Artault le 7 novembre 1809 ; parents Jean Bouchaud et Jeanne Sainvet/Cesvet. Limites : Date de naissance nouvelle, à vérifier sur le baptême. Acte original non détenu."
+    },
+    {
+      "id": "preuveP11",
+      "t": "Jean : baptême de 1743",
+      "type": "relevé collaboratif",
+      "ref": "AD86 · Nesdes · BMS 1718–1760 · vue 56/122 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
+      "files": [
+        "dossiers/P11.pdf"
+      ],
+      "note": "Jean Bouchault, fils de François Bouchault et Anne Louise Roulleau. Le généalogiste indique avoir une copie du baptême. Limites : Scan original non consulté ; cette date remplace une estimation seulement après vérification."
+    },
+    {
+      "id": "preuveP12",
+      "t": "Jean Bouchault × Jeanne Cesvet",
+      "type": "relevé collaboratif",
+      "ref": "AD79 · Saint-Germier · BMS 1770–1792 · vue 39/195 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
+      "files": [
+        "dossiers/P12.pdf"
+      ],
+      "note": "Parents de l’époux : François Bouchault et Louise Rouleau ; de l’épouse : Pierre Cesvet et Marie Anne Suire. Témoins indiqués : père de l’époux, oncle Pierre Bouchault, frères François Pierre et Jacques, père de l’épouse, oncle Pierre Bernard et cousin Pierre Rouleau. Limites : Relevé de l’auteur, pas lecture personnelle de l’original ; ne pas résoudre l’ambiguïté « François Pierre » sans le scan."
+    },
+    {
+      "id": "preuveP13",
+      "t": "Jean : décès en septembre 1815",
+      "type": "relevé collaboratif",
+      "ref": "AD79 · Ménigoute · D 1803–1816 · vue 165/176 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
+      "files": [
+        "dossiers/P13.pdf"
+      ],
+      "note": "La fiche donne un décès le 22 septembre 1815 ; la référence de l’acte indique le 23 septembre. Jeanne Saivet est signalée vivante. Limites : Ancienne date 21 septembre dans notre arbre : ne pas trancher avant l’acte ; distinguer décès et déclaration."
+    },
+    {
+      "id": "preuveP14",
+      "t": "François : baptême du 19 avril 1706",
+      "type": "relevé collaboratif",
+      "ref": "AD86 · Sanxay · BMS 1706–1714 · vue 5/108 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
+      "files": [
+        "dossiers/P14.pdf"
+      ],
+      "note": "François Bouchaud, fils de Charles Bouchaud et Marie Roulleau. Autre référence Sabourault : BMS 1706–1712 vue 4/65. Limites : Le prénom François est celui relevé par Krepla ; François Charles apparaît dans un autre arbre. Scan original non détenu."
+    },
+    {
+      "id": "preuveP15",
+      "t": "François Bouchaud × Louise Anne Roulleau",
+      "type": "relevé collaboratif",
+      "ref": "AD86 · Sanxay · BMS 1737–1744 · vue 18/83 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
+      "files": [
+        "dossiers/P15.pdf"
+      ],
+      "note": "Parents de François : Charles Bouchaud et Marie Roulleau. Parents de Louise Anne : André Roulleau et Anne Pasquier. Limites : Autre référence antérieure : vue 20/83. Vérifier la pagination et l’acte original."
+    },
+    {
+      "id": "preuveP16",
+      "t": "François : sépulture en 1777",
+      "type": "relevé collaboratif",
+      "ref": "AD86 · Sanxay · BMS 1776–1782 · vue 10/101 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
+      "files": [
+        "dossiers/P16.pdf"
+      ],
+      "note": "Sépulture de François Bouchaud ; présence signalée de François, Jean, Pierre et Louis Bouchaud. Limites : Le relevé laisse incertain le lien exact des présents. Original non consulté."
+    },
+    {
+      "id": "preuveP17",
+      "t": "Charles : sépulture du 11 mai 1751",
+      "type": "relevé collaboratif",
+      "ref": "AD86 · Sanxay · BMS 1748–1760 · vue 43/136 · relevé Krepla",
+      "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles",
+      "files": [
+        "dossiers/P17.pdf"
+      ],
+      "note": "Charles Bouchaud, métayer ; âge estimé 76 ans, soit naissance vers 1675. Limites : Le relevé ne cite ni parents ni conjoint ; l’auteur indique ne pas avoir les actes de naissance et mariage. Autre référence BMS 1745–1751 vue 102/103."
+    },
+    {
+      "id": "preuveP18",
+      "t": "Michel Bouchault : décès proposé en 1710",
+      "type": "relevé collaboratif",
+      "ref": "Geneanet · Régis Chauvineau · fiche individuelle",
+      "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&p=michel",
+      "files": [
+        "dossiers/P18.pdf"
+      ],
+      "note": "Décès proposé le 31 janvier 1710 à Sanxay ; note « Petit Forson ». Naissance donnée en 1645 (anciennement estimée vers 1640) ; union vers 1670 avec Louise Raffin. Limites : Sources de type imports GEDCOM, non actes. Le lien Michel–Charles reste hypothétique ; celui avec Jacques et Renée Delaistre aussi."
+    },
+    {
+      "id": "preuveP19",
+      "t": "Marguerite : divergence de l’année du décès",
+      "type": "index",
+      "ref": "GénéaFrance · index du fichier des décès",
+      "url": "https://geneafrance.net/france/deces/?deces=23171278",
+      "files": [
+        "dossiers/P19.pdf"
+      ],
+      "note": "Naissance : 28 janvier 1908 à Fomperron. Décès indexé : 14 juillet 2001 à Ménigoute. Limites : L’arbre Chargelegue et la mémoire familiale donnent 2002. Deux sites réutilisant l’INSEE ne sont pas deux preuves indépendantes. Copie intégrale à obtenir."
+    },
+    {
+      "id": "preuveP21",
+      "t": "Louis Hilaire Manson : registre matricule",
+      "type": "index",
+      "ref": "AD79 · R 913 · Niort · vue 378",
+      "url": "https://www.geneanet.org/registres/view/1679580/378?individu_filter=43194782",
+      "files": [
+        "dossiers/P21.pdf"
+      ],
+      "note": "Index nominatif Louis Hilaire Manson vérifié. Limites : Le document original doit être lu pour établir ses parents et son parcours ; la liste de prisonniers est une source distincte."
+    },
+    {
+      "id": "preuveP22",
+      "t": "Firmin Bouchaud : nouvelle fiche militaire",
+      "type": "index",
+      "ref": "AD79 · R 635-1 · Parthenay · vue 36",
+      "url": "https://www.geneanet.org/registres/view/1141586/36?individu_filter=40747715",
+      "files": [
+        "dossiers/P22.pdf"
+      ],
+      "note": "Nom Firmin Bouchaud dans l’index du registre. Limites : Homonyme possible : aucun rattachement familial établi. Vérifier identité et classe sur le scan."
+    },
+    {
+      "id": "preuveP23",
+      "t": "Genea86 : couverture de Sanxay",
+      "type": "référence",
+      "ref": "Genea86 · liste des registres de la Vienne",
+      "url": "https://www.genea86.org/vienne_lregistres.php?lettre=S",
+      "files": [
+        "dossiers/P23.pdf"
+      ],
+      "note": "Mariages paroissiaux relevés dès 1671 ; contrats de mariage dès 1654. Notaires : Jean Coyreau, René Roger et Vadier. Limites : Un catalogue de fonds n’est pas une preuve de parenté ; consulter les actes nominatifs."
     }
   ],
   "events": [
@@ -3219,6 +3432,20 @@ window.GENEALOGIE = {
       "t": "Blason du Bouchaud",
       "place": "BnF",
       "detail": "Registre texte, index 926 vs folio 699, nom exact du titulaire."
+    },
+    {
+      "id": "T25",
+      "date": "1710-01-31",
+      "t": "Sépulture Michel Bouchault (piste)",
+      "place": "Sanxay, Petit Forson",
+      "detail": "Trouver l’original ; vérifier identité, âge et éventuels témoins. P18."
+    },
+    {
+      "id": "T26",
+      "date": "1743-02-12",
+      "t": "Baptême Jean Bouchault",
+      "place": "Nesdes",
+      "detail": "BMS 1718–1760, vue 56/122, P11."
     }
   ],
   "pistes": [
