@@ -99,7 +99,8 @@
       ],
       "note": "Matricule 936. 5 frères mentionnés ; père de 3 enfants mentionné dans la fiche (lecture à contrôler).",
       "gen": 4,
-      "living": false
+      "living": false,
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=2&p=ambroise&type=fiche"
     },
     {
       "id": "marguerite",
@@ -134,7 +135,8 @@
       ],
       "note": "Date de naissance et parents à contrôler sur acte de 1868 ; décès et veuvage documentés.",
       "gen": 5,
-      "living": false
+      "living": false,
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=1&p=ambroise&type=tree"
     },
     {
       "id": "bigot",
@@ -151,7 +153,8 @@
       ],
       "note": "1878 et Fénery selon arbre ; ancienne estimation 1883 non retenue. Date précise de décès inconnue.",
       "gen": 5,
-      "living": false
+      "living": false,
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bigot&p=germaine+angele&type=fiche"
     },
     {
       "id": "jp1832",
@@ -167,7 +170,8 @@
       ],
       "note": "Filiation de son fils selon arbre ; fiche militaire ancienne peu lisible.",
       "gen": 6,
-      "living": false
+      "living": false,
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=jean+pierre&type=fiche"
     },
     {
       "id": "allard",
@@ -182,7 +186,8 @@
       ],
       "note": "",
       "gen": 6,
-      "living": false
+      "living": false,
+      "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=allard&p=francoise&type=fiche"
     },
     {
       "id": "jean1779",
@@ -2467,7 +2472,7 @@
       "type": "oral",
       "ref": "Conversation des 4–5 décembre 2026",
       "url": "",
-      "files": "",
+      "files": [],
       "note": "Arthur et son père : filiation récente, métiers, lieux de vie. Pas un acte."
     },
     {
@@ -2479,7 +2484,10 @@
       "files": [
         "militaire/ambroise-1903.png",
         "militaire/ambroise-1903-etat-civil.png",
-        "militaire/ambroise-1903-services.png"
+        "militaire/ambroise-1903-services.png",
+        "militaire/ambroise-1903-detail-bas.png",
+        "militaire/ambroise-1903-detail-etat.png",
+        "militaire/ambroise-1903-detail-haut.png"
       ],
       "note": "Fils d’Ambroise et de Bigot Germanie Angèle ; cultivateur ; mention 5 frères ; arrivé au corps le 2 mars 1940."
     },
@@ -2819,7 +2827,10 @@
       "ref": "15 PDF et fichiers de suivi ; historique, partiellement dépassé",
       "url": "",
       "files": [
-        "recherches/Dossier_genealogique_Bouchaud.zip"
+        "recherches/Dossier_genealogique_Bouchaud.zip",
+        "recherches/dossier-2026-12-04/01_synthese/Rapport_genealogique_Bouchaud.pdf",
+        "recherches/dossier-2026-12-04/04_suivi/sources.csv",
+        "recherches/dossier-2026-12-04/04_suivi/pieces_a_obtenir.csv"
       ],
       "note": "Comptes rendus et non fac-similés ; les nouvelles pièces prévalent."
     },
