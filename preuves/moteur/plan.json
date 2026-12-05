@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T22:49:33+00:00",
+  "generated": "2026-12-05T22:59:48+00:00",
   "queries": [
     {
       "terms": [
@@ -24,20 +24,6 @@
     },
     {
       "terms": [
-        "BOUCHAULT",
-        "Curzay-sur-Vonne"
-      ],
-      "target": "mariage:charles:marier"
-    },
-    {
-      "terms": [
-        "BOUCHAUD",
-        "Sanxay"
-      ],
-      "target": "filiation:fr1706:charles"
-    },
-    {
-      "terms": [
         "Bouchault",
         "Sanxay"
       ],
@@ -56,20 +42,6 @@
         "Nesdes"
       ],
       "target": "piste historique / contexte"
-    },
-    {
-      "terms": [
-        "Bouchaud",
-        "Ménigoute"
-      ],
-      "target": "piste historique / contexte"
-    },
-    {
-      "terms": [
-        "Bouchaud",
-        "Fomperron"
-      ],
-      "target": "piste historique / contexte"
     }
   ],
   "manual": [
@@ -80,10 +52,10 @@
         "Michel Hilaire BOUCHAUD"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
     },
     {
       "claim": "deces:michel",
@@ -92,10 +64,10 @@
         "Michel Hilaire BOUCHAUD"
       ],
       "date": "2025-12-19",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
     },
     {
       "claim": "naissance:gilberte",
@@ -104,10 +76,10 @@
         "Gilberte Celina ROUGEAU"
       ],
       "date": "1943-09-20",
-      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "place": "Saint-Germier ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROUGEAU&prenom=Gilberte+Celina",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
     },
     {
       "claim": "deces:gilberte",
@@ -116,10 +88,10 @@
         "Gilberte Celina ROUGEAU"
       ],
       "date": "2025-11-19",
-      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "place": "Saint-Germier ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROUGEAU&prenom=Gilberte+Celina",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Gilberte+Celina+ROUGEAU+Saint-Germier+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+2025"
     },
     {
       "claim": "naissance:amb1903",
@@ -128,10 +100,10 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+Fomperron+1903"
     },
     {
       "claim": "deces:amb1903",
@@ -140,10 +112,10 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1977-10-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1977"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+Fomperron+1977"
     },
     {
       "claim": "naissance:marguerite",
@@ -163,7 +135,7 @@
       "name": [
         "Marguerite Ernestine MANSON"
       ],
-      "date": "14/07/2001 ou 2002",
+      "date": "2001 ou 2002-07-14",
       "place": "Fomperron ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Marguerite+Ernestine",
       "archives": "https://archives-deux-sevres-vienne.fr/",
@@ -211,7 +183,7 @@
       "name": [
         "Germaine / Germanie Angèle BIGOT"
       ],
-      "date": "avant 28/05/1944",
+      "date": "avant 1944-05-28",
       "place": "Fénery ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=Germaine&prenom=",
       "archives": "https://archives-deux-sevres-vienne.fr/",
@@ -248,10 +220,10 @@
         "Françoise ALLARD"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD+M%C3%A9nigoute+1839"
     },
     {
       "claim": "deces:allard",
@@ -260,10 +232,10 @@
         "Françoise ALLARD"
       ],
       "date": "1932",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1932"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD+M%C3%A9nigoute+1932"
     },
     {
       "claim": "naissance:jean1779",
@@ -272,10 +244,10 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1779"
     },
     {
       "claim": "deces:jean1779",
@@ -284,10 +256,10 @@
         "Jean BOUCHAUD"
       ],
       "date": "1856-10-10",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1856"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1856"
     },
     {
       "claim": "naissance:artault",
@@ -296,10 +268,10 @@
         "Radegonde Victoire ARTAULT"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT+M%C3%A9nigoute+1789"
     },
     {
       "claim": "deces:artault",
@@ -308,10 +280,10 @@
         "Radegonde Victoire ARTAULT"
       ],
       "date": "1862",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1862"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT+M%C3%A9nigoute+1862"
     },
     {
       "claim": "naissance:jean1742",
@@ -320,10 +292,10 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1742"
     },
     {
       "claim": "deces:jean1742",
@@ -332,10 +304,10 @@
         "Jean BOUCHAUD"
       ],
       "date": "1815-09-21",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1815"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1815"
     },
     {
       "claim": "naissance:sinvet",
@@ -344,10 +316,10 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET+Saint-Germier+%3B+M%C3%A9nigoute+1757"
     },
     {
       "claim": "deces:sinvet",
@@ -356,10 +328,10 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "1828",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1828"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET+Saint-Germier+%3B+M%C3%A9nigoute+1828"
     },
     {
       "claim": "naissance:fr1706",
@@ -367,7 +339,7 @@
       "name": [
         "François BOUCHAUD / BOUCHAULT"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
       "archives": "https://archives-deux-sevres-vienne.fr/",
@@ -392,10 +364,10 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1719",
-      "place": "",
+      "place": "Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULEAU&prenom=Louise-Anne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU++1719"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU+Sanxay+1719"
     },
     {
       "claim": "deces:rouleau",
@@ -404,10 +376,10 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1766",
-      "place": "",
+      "place": "Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULEAU&prenom=Louise-Anne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU++1766"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louise-Anne+ROULEAU+Sanxay+1766"
     },
     {
       "claim": "naissance:charles",
@@ -440,10 +412,10 @@
         "Marie ROULLEAU"
       ],
       "date": "1685",
-      "place": "",
+      "place": "Curzay-sur-Vonne ; Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULLEAU&prenom=Marie",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU++1685"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU+Curzay-sur-Vonne+%3B+Sanxay+1685"
     },
     {
       "claim": "deces:marier",
@@ -452,10 +424,10 @@
         "Marie ROULLEAU"
       ],
       "date": "1756",
-      "place": "",
+      "place": "Curzay-sur-Vonne ; Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ROULLEAU&prenom=Marie",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU++1756"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Marie+ROULLEAU+Curzay-sur-Vonne+%3B+Sanxay+1756"
     },
     {
       "claim": "naissance:mic1640",
@@ -464,10 +436,10 @@
         "Michel BOUCHAULT"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+%28pistes%29+1640"
     },
     {
       "claim": "naissance:clement",
@@ -1436,10 +1408,10 @@
         "Aimé Clément MANSON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+%28Marne%29+1898"
     },
     {
       "claim": "deces:aime",
@@ -1448,10 +1420,10 @@
         "Aimé Clément MANSON"
       ],
       "date": "1918-07-21",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1918"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+%28Marne%29+1918"
     },
     {
       "claim": "naissance:louis1750",
@@ -1460,10 +1432,10 @@
         "Louis BOUCHAUD"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD+Vasles+%2F+Sanxay+%28piste%29+1750"
     },
     {
       "claim": "deces:louis1750",
@@ -1472,10 +1444,10 @@
         "Louis BOUCHAUD"
       ],
       "date": "1824",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1824"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD+Vasles+%2F+Sanxay+%28piste%29+1824"
     },
     {
       "claim": "naissance:louise1671",
@@ -1648,10 +1620,10 @@
         "Marie ROULLEAU"
       ],
       "date": "vers 1704",
-      "place": "Curzay-sur-Vonne",
+      "place": "Curzay-sur-Vonne (présumé)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Charles",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Curzay-sur-Vonne+1704"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Charles+BOUCHAULT+Curzay-sur-Vonne+%28pr%C3%A9sum%C3%A9%29+1704"
     },
     {
       "claim": "mariage:mic1640:raffin",
@@ -1726,10 +1698,10 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
     },
     {
       "claim": "filiation:michel:marguerite",
@@ -1739,10 +1711,10 @@
         "Marguerite Ernestine MANSON"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Michel+Hilaire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+Hilaire+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+index%C3%A9+Saint-Maixent-l%E2%80%99%C3%89cole+1943"
     },
     {
       "claim": "filiation:amb1903:amb1868",
@@ -1752,10 +1724,10 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+Fomperron+1903"
     },
     {
       "claim": "filiation:amb1903:bigot",
@@ -1765,10 +1737,10 @@
         "Germaine / Germanie Angèle BIGOT"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Ambroise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+Fomperron+1903"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Ambroise+BOUCHAUD+M%C3%A9nigoute+%3B+d%C3%A9c%C3%A8s+Fomperron+1903"
     },
     {
       "claim": "filiation:amb1868:jp1832",
@@ -1830,10 +1802,10 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1779"
     },
     {
       "claim": "filiation:jean1779:sinvet",
@@ -1843,10 +1815,10 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1779"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1779"
     },
     {
       "claim": "filiation:jean1742:fr1706",
@@ -1856,10 +1828,10 @@
         "François BOUCHAUD / BOUCHAULT"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1742"
     },
     {
       "claim": "filiation:jean1742:rouleau",
@@ -1869,10 +1841,10 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Jean",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD++1742"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jean+BOUCHAUD+M%C3%A9nigoute+1742"
     },
     {
       "claim": "filiation:fr1706:charles",
@@ -1881,7 +1853,7 @@
         "François BOUCHAUD / BOUCHAULT",
         "Charles BOUCHAULT"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
       "archives": "https://archives-deux-sevres-vienne.fr/",
@@ -1894,7 +1866,7 @@
         "François BOUCHAUD / BOUCHAULT",
         "Marie ROULLEAU"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Fran%C3%A7ois",
       "archives": "https://archives-deux-sevres-vienne.fr/",
@@ -1934,10 +1906,10 @@
         "Jacques BOUCHAULT"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+%28pistes%29+1640"
     },
     {
       "claim": "filiation:mic1640:delaistre",
@@ -1947,10 +1919,10 @@
         "Renée DELAISTRE"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAULT&prenom=Michel",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+1640"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Michel+BOUCHAULT+Nesdes+%2F+Benassay+%28pistes%29+1640"
     },
     {
       "claim": "filiation:marguerite:clement",
@@ -2116,10 +2088,10 @@
         "François ALLARD"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD+M%C3%A9nigoute+1839"
     },
     {
       "claim": "filiation:allard:coutant",
@@ -2129,10 +2101,10 @@
         "Thérèse Françoise COUTANT"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ALLARD&prenom=Fran%C3%A7oise",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD++1839"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Fran%C3%A7oise+ALLARD+M%C3%A9nigoute+1839"
     },
     {
       "claim": "filiation:louis1851:manson1827",
@@ -2246,10 +2218,10 @@
         "Jean ARTAULT"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT+M%C3%A9nigoute+1789"
     },
     {
       "claim": "filiation:artault:bouet",
@@ -2259,10 +2231,10 @@
         "Marie-Louise BOUET"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=ARTAULT&prenom=Radegonde+Victoire",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT++1789"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Radegonde+Victoire+ARTAULT+M%C3%A9nigoute+1789"
     },
     {
       "claim": "filiation:sinvet:sinvetp",
@@ -2272,10 +2244,10 @@
         "Pierre SINVET"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET+Saint-Germier+%3B+M%C3%A9nigoute+1757"
     },
     {
       "claim": "filiation:sinvet:suire",
@@ -2285,10 +2257,10 @@
         "Marie-A. SUIRE"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=SINVET&prenom=Jeanne",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET++1757"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Jeanne+SINVET+%2F+SAINVET+%2F+CESVET+Saint-Germier+%3B+M%C3%A9nigoute+1757"
     },
     {
       "claim": "filiation:artault1762:artault1735",
@@ -2766,10 +2738,10 @@
         "Clément Hilaire MANSON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+%28Marne%29+1898"
     },
     {
       "claim": "filiation:aime:charron",
@@ -2779,10 +2751,10 @@
         "Marthe Augustine CHARRON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=MANSON&prenom=Aim%C3%A9+Cl%C3%A9ment",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+1898"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Aim%C3%A9+Cl%C3%A9ment+MANSON+Vasles+%3B+Saint-Martin-d%E2%80%99Ablois+%28Marne%29+1898"
     },
     {
       "claim": "filiation:louis1750:fr1706",
@@ -2792,10 +2764,10 @@
         "François BOUCHAUD / BOUCHAULT"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD+Vasles+%2F+Sanxay+%28piste%29+1750"
     },
     {
       "claim": "filiation:louis1750:rouleau",
@@ -2805,10 +2777,10 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "geneanet": "https://www.geneanet.org/fonds/individus/?go=1&nom=BOUCHAUD&prenom=Louis",
       "archives": "https://archives-deux-sevres-vienne.fr/",
-      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD++1750"
+      "francearchives": "https://francearchives.gouv.fr/fr/search?q=Louis+BOUCHAUD+Vasles+%2F+Sanxay+%28piste%29+1750"
     },
     {
       "claim": "filiation:louise1671:mic1640",

@@ -1,0 +1,159 @@
+{
+  "2bf0d35ebc4f399058bc": {
+    "id": "2bf0d35ebc4f399058bc",
+    "path": "preuves/moteur/documents/2bf0d35ebc4f399058bc.pdf",
+    "url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "final_url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "kind": "contexte",
+    "group": "ledain1902",
+    "title": "Bélisaire Ledain, Dictionnaire topographique des Deux-Sèvres (1902), reproduction Gallica",
+    "sha256": "94b654b3c9d7e979d8a388fee6a332d0ce7b49712c260643e69d9ccc07b906f5",
+    "bytes": 29418272,
+    "retrieved": "2026-12-05T22:59:51+00:00",
+    "meta": {
+      "rights": "Domaine public ; source Gallica/BnF, réutilisation non commerciale avec mention de source.",
+      "finding": "p. imprimée 40 : Terra dau Bochau 1237 ; arch. V. H³ 869. Toponyme, pas filiation.",
+      "find_terms": [
+        "Terra dau Bochau",
+        "Bouchault",
+        "Bouschaull"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {}
+  },
+  "724da29af157dd5e3649": {
+    "id": "724da29af157dd5e3649",
+    "path": "preuves/moteur/documents/724da29af157dd5e3649.pdf",
+    "url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+    "final_url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+    "kind": "index",
+    "group": "shd-gr16p",
+    "title": "SHD, dossiers administratifs de résistants, GR 16 P, lettre M, p. 184",
+    "sha256": "66c92597f8f348114e3f2c5255857a28f87a2221f64af6559f4b558883cfe3a1",
+    "bytes": 8179801,
+    "retrieved": "2026-12-05T23:00:02+00:00",
+    "meta": {
+      "pages": [
+        184
+      ],
+      "source": "Service historique de la Défense / Centre historique des archives, Vincennes",
+      "finding": "Pierre Hilaire MANSON, 02/01/1921 Fomperron, cote GR 16 P 390143, FFI homologué. Parenté non établie."
+    },
+    "request_method": "GET",
+    "request_params": {}
+  },
+  "7b2eb490cb7a0af3bfb5": {
+    "id": "7b2eb490cb7a0af3bfb5",
+    "path": "preuves/moteur/documents/7b2eb490cb7a0af3bfb5.html",
+    "url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+    "final_url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+    "kind": "index",
+    "group": "insee-deces",
+    "title": "Moïse Georges MANSON — index décès",
+    "sha256": "5aff7ac8a20cf0d71d67bf983d0dd2a3c05090829ed12c930a4befc09cb89cef",
+    "bytes": 310975,
+    "retrieved": "2026-12-05T23:00:13+00:00",
+    "meta": {
+      "finding": "23 avril 1912 Fomperron ; 11 août 1986 Poitiers."
+    },
+    "request_method": "GET",
+    "request_params": {}
+  },
+  "469237116c94d0c159d9": {
+    "id": "469237116c94d0c159d9",
+    "path": "preuves/moteur/documents/469237116c94d0c159d9.html",
+    "url": "https://www.genea86.org/cgp_recherche_unions.php",
+    "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=RAFFIN",
+    "kind": "releve",
+    "group": "genea86",
+    "title": "Recherche mariage BOUCHAULT × RAFFIN",
+    "sha256": "f9df925ef01d4214fcc508b97881dde14b859efeb9f05585c4b47d707eb41e22",
+    "bytes": 32975,
+    "retrieved": "2026-12-05T23:00:17+00:00",
+    "meta": {
+      "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+      "query": [
+        "BOUCHAULT",
+        "RAFFIN"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {
+      "homme": "BOUCHAULT",
+      "femme": "RAFFIN"
+    }
+  },
+  "167ac6c2281daded3924": {
+    "id": "167ac6c2281daded3924",
+    "path": "preuves/moteur/documents/167ac6c2281daded3924.html",
+    "url": "https://www.genea86.org/cgp_recherche_unions.php",
+    "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=ROULLEAU",
+    "kind": "releve",
+    "group": "genea86",
+    "title": "Recherche mariage BOUCHAULT × ROULLEAU",
+    "sha256": "71cee585147ccf9af94739f34bab8d18a55ba96e8e101036f11b71ed8549f61b",
+    "bytes": 32977,
+    "retrieved": "2026-12-05T23:00:19+00:00",
+    "meta": {
+      "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+      "query": [
+        "BOUCHAULT",
+        "ROULLEAU"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {
+      "homme": "BOUCHAULT",
+      "femme": "ROULLEAU"
+    }
+  },
+  "bf5b1afef00300aa79d1": {
+    "id": "bf5b1afef00300aa79d1",
+    "path": "preuves/moteur/documents/bf5b1afef00300aa79d1.html",
+    "url": "https://www.genea86.org/cgp_recherche_unions.php",
+    "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=CESVET",
+    "kind": "releve",
+    "group": "genea86",
+    "title": "Recherche mariage BOUCHAULT × CESVET",
+    "sha256": "150c48b7d86875810aff837bef39e14b3757352c44dfce9a310cf274382fc285",
+    "bytes": 32975,
+    "retrieved": "2026-12-05T23:00:20+00:00",
+    "meta": {
+      "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+      "query": [
+        "BOUCHAULT",
+        "CESVET"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {
+      "homme": "BOUCHAULT",
+      "femme": "CESVET"
+    }
+  },
+  "5435462be81b9729facb": {
+    "id": "5435462be81b9729facb",
+    "path": "preuves/moteur/documents/5435462be81b9729facb.html",
+    "url": "https://www.genea86.org/cgp_recherche_unions.php",
+    "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAUD&femme=DELAISTRE",
+    "kind": "releve",
+    "group": "genea86",
+    "title": "Recherche mariage BOUCHAUD × DELAISTRE",
+    "sha256": "5eb7bed59fbcbc44a696a25645a1b8d0ebd038216482d22b9ba4546b98911c73",
+    "bytes": 32977,
+    "retrieved": "2026-12-05T23:00:22+00:00",
+    "meta": {
+      "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+      "query": [
+        "BOUCHAUD",
+        "DELAISTRE"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {
+      "homme": "BOUCHAUD",
+      "femme": "DELAISTRE"
+    }
+  }
+}

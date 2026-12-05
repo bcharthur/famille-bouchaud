@@ -12,7 +12,7 @@
   "units": [
     {
       "page": 1,
-      "text": "Arbre Fiche Chronologie Impressions & Listes  Parentés Plus\n© Marguerite Ernestine MANSON\n+_ Née le 28 janvier 1908 (mardi) - Fomperron, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE\n+ Décédée le 14 juillet 2002 (dimanche) - Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, à l'âge de 94 ans\nParent...\n+ Clément Hilaire MANSON 1875-\n+ _ Marie Eugénie Ernestine BIZARD 1872-1957\nUnions) et enfants) | —\n+ Mariée le 29 octobre 1926 (vendredi), Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, avec Ambroise BOUCHAUD 1903-1977 dont\n+ _ Personne masquée\nFrères et SOUS...\n= Q Marguerite Ernestine MANSON 1908-2002\n+ Q Marie-Louise MANSON 1910-1988\n+_d'Moïse Georges MANSON 1912-1986\n+ G' Louis Hilaire MANSON 1913-1987\nDemi-frères et demi-SŒQUrS |\nDu côté de Clément Hilaire MANSON 1875-\n+ _ avec Marthe Augustine CHARRON 1877-1900\n°_ Aimé Clément MANSON 1898-\nSQUICES  —————————\n+ Naissance: Archives en ligne - 1AD 79 -\n+ _ Union: En marge de l'acte de naissance - 1AD 79\n+ Décès: Perso -\nArbre généalogique (jusqu'aux grands-parents) | —\n> Arbre d'ascendance > Arbre de descendance > Arbres imprimables\nLouis Hiaire Marie Adeline René Marie Victorine\nMANSON 1851- Ludivine BIZARD ROSSARD\n1016 MOREAU 1855- 1840-1911 1844-\n= Marie Eugénie\nCiérrent Hilaire Ernestine BIZARD\n1872-1957\nMarguerite\nErnestine MANSON\n1908-2002",
+      "text": "Arbre Fiche Chronologie Impressions & Listes  Parentés Plus\n© Marguerite Ernestine MANSON\n+_ Née le 28 janvier 1908 (mardi) - Fomperron, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE\n+ Décédée le 14 juillet 2002 (dimanche) - Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, à l'âge de 94 ans\nParent...\n+ Clément Hilaire MANSON 1875-\n+ _ Marie Eugénie Ernestine BIZARD 1872-1957\nUnions) et enfants) | —\n+ Mariée le 29 octobre 1926 (vendredi), Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, avec Ambroise BOUCHAUD 1903-1977 dont\n+ _ Personne masquée\nFrères et SQUrS |\n= Q Marguerite Ernestine MANSON 1908-2002\n+ Q Marie-Louise MANSON 1910-1988\n+_d'Moïse Georges MANSON 1912-1986\n+ G' Louis Hilaire MANSON 1913-1987\nDemi-frères et demi-SŒQUrS |\nDu côté de Clément Hilaire MANSON 1875-\n+ _ avec Marthe Augustine CHARRON 1877-1900\n°_ Aimé Clément MANSON 1898-\nSQUICES  —————————\n+ Naissance: Archives en ligne - 1AD 79 -\n+ _ Union: En marge de l'acte de naissance - 1AD 79\n+ Décès: Perso -\nArbre généalogique (jusqu'aux grands-parents) | —\n> Arbre d'ascendance > Arbre de descendance > Arbres imprimables\nLouis Hiaire Marie Adeline René Marie Victorine\nMANSON 1851- Ludivine BIZARD ROSSARD\n1016 MOREAU 1855- 1840-1911 1844-\n= Marie Eugénie\nCiérrent Hilaire Ernestine BIZARD\n1872-1957\nMarguerite\nErnestine MANSON\n1908-2002",
       "method": "ocr",
       "boxes": [
         {
@@ -837,7 +837,7 @@
         },
         {
           "word": "Frères",
-          "conf": 15.0,
+          "conf": 29.0,
           "box": [
             0.008823529411764706,
             0.329923273657289,
@@ -847,7 +847,7 @@
         },
         {
           "word": "et",
-          "conf": 65.0,
+          "conf": 66.0,
           "box": [
             0.05352941176470588,
             0.33248081841432225,
@@ -856,13 +856,23 @@
           ]
         },
         {
-          "word": "SOUS...",
+          "word": "SQUrS",
           "conf": 0.0,
           "box": [
             0.06941176470588235,
             0.33418584825234443,
-            0.9441176470588235,
+            0.11058823529411765,
             0.3452685421994885
+          ]
+        },
+        {
+          "word": "|",
+          "conf": 2.0,
+          "box": [
+            0.11588235294117646,
+            0.32651321398124467,
+            0.12117647058823529,
+            0.3537936913895993
           ]
         },
         {
@@ -2026,7 +2036,7 @@
           ]
         }
       ],
-      "confidence": 76.4,
+      "confidence": 76.1,
       "extra": {}
     }
   ],

@@ -1,0 +1,29 @@
+{
+  "source": {
+    "id": "2bf0d35ebc4f399058bc",
+    "path": "preuves/moteur/documents/2bf0d35ebc4f399058bc.pdf",
+    "url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "final_url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "kind": "contexte",
+    "group": "ledain1902",
+    "title": "Bélisaire Ledain, Dictionnaire topographique des Deux-Sèvres (1902), reproduction Gallica",
+    "sha256": "94b654b3c9d7e979d8a388fee6a332d0ce7b49712c260643e69d9ccc07b906f5",
+    "bytes": 29418272,
+    "retrieved": "2026-12-05T22:59:51+00:00",
+    "meta": {
+      "rights": "Domaine public ; source Gallica/BnF, réutilisation non commerciale avec mention de source.",
+      "finding": "p. imprimée 40 : Terra dau Bochau 1237 ; arch. V. H³ 869. Toponyme, pas filiation.",
+      "find_terms": [
+        "Terra dau Bochau",
+        "Bouchault",
+        "Bouschaull"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {}
+  },
+  "units": [],
+  "errors": [
+    "Aucun terme détecté dans le texte embarqué ; OCR exhaustif non effectué"
+  ]
+}

@@ -1,13 +1,170 @@
 {
-  "generated": "2026-12-05T22:49:33+00:00",
-  "mode": "offline",
+  "generated": "2026-12-05T23:01:10+00:00",
+  "mode": "online",
   "counts": {
-    "sans_resultat": 216,
+    "sans_resultat": 213,
     "recoupement_a_verifier": 1,
     "candidat_fort": 1,
-    "a_verifier": 10
+    "a_verifier": 13
   },
   "documents": [
+    {
+      "id": "2bf0d35ebc4f399058bc",
+      "path": "preuves/moteur/documents/2bf0d35ebc4f399058bc.pdf",
+      "url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+      "final_url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+      "kind": "contexte",
+      "group": "ledain1902",
+      "title": "Bélisaire Ledain, Dictionnaire topographique des Deux-Sèvres (1902), reproduction Gallica",
+      "sha256": "94b654b3c9d7e979d8a388fee6a332d0ce7b49712c260643e69d9ccc07b906f5",
+      "bytes": 29418272,
+      "retrieved": "2026-12-05T22:59:51+00:00",
+      "meta": {
+        "rights": "Domaine public ; source Gallica/BnF, réutilisation non commerciale avec mention de source.",
+        "finding": "p. imprimée 40 : Terra dau Bochau 1237 ; arch. V. H³ 869. Toponyme, pas filiation.",
+        "find_terms": [
+          "Terra dau Bochau",
+          "Bouchault",
+          "Bouschaull"
+        ]
+      },
+      "request_method": "GET",
+      "request_params": {}
+    },
+    {
+      "id": "724da29af157dd5e3649",
+      "path": "preuves/moteur/documents/724da29af157dd5e3649.pdf",
+      "url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+      "final_url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+      "kind": "index",
+      "group": "shd-gr16p",
+      "title": "SHD, dossiers administratifs de résistants, GR 16 P, lettre M, p. 184",
+      "sha256": "66c92597f8f348114e3f2c5255857a28f87a2221f64af6559f4b558883cfe3a1",
+      "bytes": 8179801,
+      "retrieved": "2026-12-05T23:00:02+00:00",
+      "meta": {
+        "pages": [
+          184
+        ],
+        "source": "Service historique de la Défense / Centre historique des archives, Vincennes",
+        "finding": "Pierre Hilaire MANSON, 02/01/1921 Fomperron, cote GR 16 P 390143, FFI homologué. Parenté non établie."
+      },
+      "request_method": "GET",
+      "request_params": {}
+    },
+    {
+      "id": "7b2eb490cb7a0af3bfb5",
+      "path": "preuves/moteur/documents/7b2eb490cb7a0af3bfb5.html",
+      "url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+      "final_url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+      "kind": "index",
+      "group": "insee-deces",
+      "title": "Moïse Georges MANSON — index décès",
+      "sha256": "5aff7ac8a20cf0d71d67bf983d0dd2a3c05090829ed12c930a4befc09cb89cef",
+      "bytes": 310975,
+      "retrieved": "2026-12-05T23:00:13+00:00",
+      "meta": {
+        "finding": "23 avril 1912 Fomperron ; 11 août 1986 Poitiers."
+      },
+      "request_method": "GET",
+      "request_params": {}
+    },
+    {
+      "id": "469237116c94d0c159d9",
+      "path": "preuves/moteur/documents/469237116c94d0c159d9.html",
+      "url": "https://www.genea86.org/cgp_recherche_unions.php",
+      "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=RAFFIN",
+      "kind": "releve",
+      "group": "genea86",
+      "title": "Recherche mariage BOUCHAULT × RAFFIN",
+      "sha256": "f9df925ef01d4214fcc508b97881dde14b859efeb9f05585c4b47d707eb41e22",
+      "bytes": 32975,
+      "retrieved": "2026-12-05T23:00:17+00:00",
+      "meta": {
+        "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+        "query": [
+          "BOUCHAULT",
+          "RAFFIN"
+        ]
+      },
+      "request_method": "GET",
+      "request_params": {
+        "homme": "BOUCHAULT",
+        "femme": "RAFFIN"
+      }
+    },
+    {
+      "id": "167ac6c2281daded3924",
+      "path": "preuves/moteur/documents/167ac6c2281daded3924.html",
+      "url": "https://www.genea86.org/cgp_recherche_unions.php",
+      "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=ROULLEAU",
+      "kind": "releve",
+      "group": "genea86",
+      "title": "Recherche mariage BOUCHAULT × ROULLEAU",
+      "sha256": "71cee585147ccf9af94739f34bab8d18a55ba96e8e101036f11b71ed8549f61b",
+      "bytes": 32977,
+      "retrieved": "2026-12-05T23:00:19+00:00",
+      "meta": {
+        "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+        "query": [
+          "BOUCHAULT",
+          "ROULLEAU"
+        ]
+      },
+      "request_method": "GET",
+      "request_params": {
+        "homme": "BOUCHAULT",
+        "femme": "ROULLEAU"
+      }
+    },
+    {
+      "id": "bf5b1afef00300aa79d1",
+      "path": "preuves/moteur/documents/bf5b1afef00300aa79d1.html",
+      "url": "https://www.genea86.org/cgp_recherche_unions.php",
+      "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAULT&femme=CESVET",
+      "kind": "releve",
+      "group": "genea86",
+      "title": "Recherche mariage BOUCHAULT × CESVET",
+      "sha256": "150c48b7d86875810aff837bef39e14b3757352c44dfce9a310cf274382fc285",
+      "bytes": 32975,
+      "retrieved": "2026-12-05T23:00:20+00:00",
+      "meta": {
+        "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+        "query": [
+          "BOUCHAULT",
+          "CESVET"
+        ]
+      },
+      "request_method": "GET",
+      "request_params": {
+        "homme": "BOUCHAULT",
+        "femme": "CESVET"
+      }
+    },
+    {
+      "id": "5435462be81b9729facb",
+      "path": "preuves/moteur/documents/5435462be81b9729facb.html",
+      "url": "https://www.genea86.org/cgp_recherche_unions.php",
+      "final_url": "https://www.genea86.org/cgp_recherche_unions.php?homme=BOUCHAUD&femme=DELAISTRE",
+      "kind": "releve",
+      "group": "genea86",
+      "title": "Recherche mariage BOUCHAUD × DELAISTRE",
+      "sha256": "5eb7bed59fbcbc44a696a25645a1b8d0ebd038216482d22b9ba4546b98911c73",
+      "bytes": 32977,
+      "retrieved": "2026-12-05T23:00:22+00:00",
+      "meta": {
+        "form_page": "https://www.genea86.org/cgp_recherche_unions.php",
+        "query": [
+          "BOUCHAUD",
+          "DELAISTRE"
+        ]
+      },
+      "request_method": "GET",
+      "request_params": {
+        "homme": "BOUCHAUD",
+        "femme": "DELAISTRE"
+      }
+    },
     {
       "id": "insee-deces-Recherche",
       "path": "preuves/recherches/Recherche.csv",
@@ -340,7 +497,7 @@
         "Michel Hilaire BOUCHAUD"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -357,7 +514,7 @@
         "Michel Hilaire BOUCHAUD"
       ],
       "date": "2025-12-19",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -374,7 +531,7 @@
         "Gilberte Celina ROUGEAU"
       ],
       "date": "1943-09-20",
-      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "place": "Saint-Germier ; décès indexé Saint-Maixent-l’École",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -391,7 +548,7 @@
         "Gilberte Celina ROUGEAU"
       ],
       "date": "2025-11-19",
-      "place": "Saint-Germier ; Saint-Maixent-l’École",
+      "place": "Saint-Germier ; décès indexé Saint-Maixent-l’École",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -408,7 +565,7 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "initial_status": "non_verifie",
       "classification": "recoupement_a_verifier",
       "independent_groups": [
@@ -480,7 +637,7 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1977-10-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "initial_status": "non_verifie",
       "classification": "candidat_fort",
       "independent_groups": [
@@ -556,7 +713,7 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
+          "ocr_confidence": 76.1,
           "annotation": "preuves/moteur/annotations/bb03e8bfb718bcb1b878e62e.pdf"
         }
       ],
@@ -571,12 +728,43 @@
       "names": [
         "Marguerite Ernestine MANSON"
       ],
-      "date": "14/07/2001 ou 2002",
+      "date": "2001 ou 2002-07-14",
       "place": "Fomperron ; Ménigoute",
       "initial_status": "non_verifie",
-      "classification": "sans_resultat",
-      "independent_groups": [],
-      "matches": [],
+      "classification": "a_verifier",
+      "independent_groups": [
+        "geneanet-chargelegue"
+      ],
+      "matches": [
+        {
+          "score": 75,
+          "status": "a_verifier",
+          "reason": "Noms proches et vocabulaire de deces. Date exacte présente. Rôle et transcription à contrôler.",
+          "extract": "Arbre Fiche Chronologie Impressions & Listes  Parentés Plus\n© Marguerite Ernestine MANSON\n+_ Née le 28 janvier 1908 (mardi) - Fomperron, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE\n+ Décédée le 14 juillet 2002 (dimanche) - Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, à l'âge de 94 ans",
+          "dates": [
+            "1908-01-28",
+            "2002-07-14"
+          ],
+          "signals": [
+            "noms",
+            "vocabulaire",
+            "date_exacte",
+            "lieu"
+          ],
+          "id": "bc863b6abb8f19452ef9023c",
+          "claim": "deces:marguerite",
+          "source": "geneanet-chargelegue-marguerite-manson",
+          "source_group": "geneanet-chargelegue",
+          "source_kind": "releve",
+          "source_path": "preuves/geneanet/marguerite-manson.png",
+          "source_url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche",
+          "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
+          "page": 1,
+          "method": "ocr",
+          "ocr_confidence": 76.1,
+          "annotation": "preuves/moteur/annotations/bc863b6abb8f19452ef9023c.pdf"
+        }
+      ],
       "reviews": []
     },
     {
@@ -668,7 +856,7 @@
       "names": [
         "Germaine / Germanie Angèle BIGOT"
       ],
-      "date": "avant 28/05/1944",
+      "date": "avant 1944-05-28",
       "place": "Fénery ; Ménigoute",
       "initial_status": "non_verifie",
       "classification": "a_verifier",
@@ -749,7 +937,7 @@
         "Françoise ALLARD"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -766,7 +954,7 @@
         "Françoise ALLARD"
       ],
       "date": "1932",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -783,7 +971,7 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -800,7 +988,7 @@
         "Jean BOUCHAUD"
       ],
       "date": "1856-10-10",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -817,7 +1005,7 @@
         "Radegonde Victoire ARTAULT"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -834,7 +1022,7 @@
         "Radegonde Victoire ARTAULT"
       ],
       "date": "1862",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -851,7 +1039,7 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -868,7 +1056,7 @@
         "Jean BOUCHAUD"
       ],
       "date": "1815-09-21",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -885,7 +1073,7 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -902,7 +1090,7 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "1828",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -918,7 +1106,7 @@
       "names": [
         "François BOUCHAUD / BOUCHAULT"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
@@ -953,7 +1141,7 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1719",
-      "place": "",
+      "place": "Sanxay",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -970,7 +1158,7 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1766",
-      "place": "",
+      "place": "Sanxay",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -1021,7 +1209,7 @@
         "Marie ROULLEAU"
       ],
       "date": "1685",
-      "place": "",
+      "place": "Curzay-sur-Vonne ; Sanxay",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -1038,7 +1226,7 @@
         "Marie ROULLEAU"
       ],
       "date": "1756",
-      "place": "",
+      "place": "Curzay-sur-Vonne ; Sanxay",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -1055,7 +1243,7 @@
         "Michel BOUCHAULT"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -1103,7 +1291,7 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
+          "ocr_confidence": 76.1,
           "annotation": "preuves/moteur/annotations/e475881055c49239d6ec6c09.pdf"
         }
       ],
@@ -1150,7 +1338,7 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
+          "ocr_confidence": 76.1,
           "annotation": "preuves/moteur/annotations/fa25f8e5c1e9292a675f243a.pdf"
         }
       ],
@@ -1197,7 +1385,7 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
+          "ocr_confidence": 76.1,
           "annotation": "preuves/moteur/annotations/757dc70caea82b5556a3ad87.pdf"
         }
       ],
@@ -2422,9 +2610,42 @@
       "date": "1912",
       "place": "",
       "initial_status": "non_verifie",
-      "classification": "sans_resultat",
-      "independent_groups": [],
-      "matches": [],
+      "classification": "a_verifier",
+      "independent_groups": [
+        "insee-deces"
+      ],
+      "matches": [
+        {
+          "score": 63,
+          "status": "a_verifier",
+          "reason": "Noms proches et vocabulaire de naissance. Date non confirmée. Rôle et transcription à contrôler.",
+          "extract": "- Edith  MARTIN décédée le 11 août 1986 à l'age de 56 ans et née à Bouresse le 27 juin 1930. Acte numéro 1267\n- Valérie RICOCHON (Valérie Alice  RICOCHON) décédée le 11 août 1986 à l'age de 96 ans et née à Azay-le-Brûlé (79) le 14 juillet 1890. Acte numéro\n- Moise  DUPUIS décédé le 11 août 1986 à l'age de 72 ans et né à Luchapt le 8 février 1914. Acte numéro 1271\n- Germaine VERDON (Germaine Jeanne Lucienne  VERDON) décédée le 11 août 1986 à l'age de 74 ans et née à Paris 6e arrondissement le 9 juillet 1912. Acte numéro 1263\n- Moise MANSON (Moise Georges  MANSON) décédé le 11 août 1986 à l'age de 74 ans et né à Fomperron (79) le 23 avril 1912. Acte numéro 1261",
+          "dates": [
+            "1890-07-14",
+            "1912-04-23",
+            "1912-07-09",
+            "1914-02-08",
+            "1930-06-27",
+            "1986-08-11"
+          ],
+          "signals": [
+            "noms",
+            "vocabulaire",
+            "annee"
+          ],
+          "id": "2bc52a960711b38464733623",
+          "claim": "naissance:moise",
+          "source": "7b2eb490cb7a0af3bfb5",
+          "source_group": "insee-deces",
+          "source_kind": "index",
+          "source_path": "preuves/moteur/documents/7b2eb490cb7a0af3bfb5.html",
+          "source_url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+          "sha256": "5aff7ac8a20cf0d71d67bf983d0dd2a3c05090829ed12c930a4befc09cb89cef",
+          "page": 73,
+          "method": "html",
+          "ocr_confidence": null
+        }
+      ],
       "reviews": []
     },
     {
@@ -2439,9 +2660,42 @@
       "date": "1986",
       "place": "",
       "initial_status": "non_verifie",
-      "classification": "sans_resultat",
-      "independent_groups": [],
-      "matches": [],
+      "classification": "a_verifier",
+      "independent_groups": [
+        "insee-deces"
+      ],
+      "matches": [
+        {
+          "score": 63,
+          "status": "a_verifier",
+          "reason": "Noms proches et vocabulaire de deces. Date non confirmée. Rôle et transcription à contrôler.",
+          "extract": "- Edith  MARTIN décédée le 11 août 1986 à l'age de 56 ans et née à Bouresse le 27 juin 1930. Acte numéro 1267\n- Valérie RICOCHON (Valérie Alice  RICOCHON) décédée le 11 août 1986 à l'age de 96 ans et née à Azay-le-Brûlé (79) le 14 juillet 1890. Acte numéro\n- Moise  DUPUIS décédé le 11 août 1986 à l'age de 72 ans et né à Luchapt le 8 février 1914. Acte numéro 1271\n- Germaine VERDON (Germaine Jeanne Lucienne  VERDON) décédée le 11 août 1986 à l'age de 74 ans et née à Paris 6e arrondissement le 9 juillet 1912. Acte numéro 1263\n- Moise MANSON (Moise Georges  MANSON) décédé le 11 août 1986 à l'age de 74 ans et né à Fomperron (79) le 23 avril 1912. Acte numéro 1261",
+          "dates": [
+            "1890-07-14",
+            "1912-04-23",
+            "1912-07-09",
+            "1914-02-08",
+            "1930-06-27",
+            "1986-08-11"
+          ],
+          "signals": [
+            "noms",
+            "vocabulaire",
+            "annee"
+          ],
+          "id": "81aa7e4aaf5304deb4c6029c",
+          "claim": "deces:moise",
+          "source": "7b2eb490cb7a0af3bfb5",
+          "source_group": "insee-deces",
+          "source_kind": "index",
+          "source_path": "preuves/moteur/documents/7b2eb490cb7a0af3bfb5.html",
+          "source_url": "https://www.acte-deces.fr/acte-de-deces-poitiers-1986",
+          "sha256": "5aff7ac8a20cf0d71d67bf983d0dd2a3c05090829ed12c930a4befc09cb89cef",
+          "page": 73,
+          "method": "html",
+          "ocr_confidence": null
+        }
+      ],
       "reviews": []
     },
     {
@@ -2516,7 +2770,7 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
+          "ocr_confidence": 76.1,
           "annotation": "preuves/moteur/annotations/7e8ff269b453b17d64bcc689.pdf"
         }
       ],
@@ -2549,7 +2803,7 @@
         "Aimé Clément MANSON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -2566,7 +2820,7 @@
         "Aimé Clément MANSON"
       ],
       "date": "1918-07-21",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -2583,7 +2837,7 @@
         "Louis BOUCHAUD"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -2600,7 +2854,7 @@
         "Louis BOUCHAUD"
       ],
       "date": "1824",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "initial_status": "non_verifie",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -2751,7 +3005,7 @@
           "score": 75,
           "status": "a_verifier",
           "reason": "Noms proches et vocabulaire de mariage. Date exacte présente. Rôle et transcription à contrôler.",
-          "extract": "Unions) et enfants) | —\n+ Mariée le 29 octobre 1926 (vendredi), Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, avec Ambroise BOUCHAUD 1903-1977 dont\n+ _ Personne masquée\nFrères et SOUS...\n= Q Marguerite Ernestine MANSON 1908-2002",
+          "extract": "Unions) et enfants) | —\n+ Mariée le 29 octobre 1926 (vendredi), Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE, avec Ambroise BOUCHAUD 1903-1977 dont\n+ _ Personne masquée\nFrères et SQUrS |\n= Q Marguerite Ernestine MANSON 1908-2002",
           "dates": [
             "1926-10-29"
           ],
@@ -2761,7 +3015,7 @@
             "date_exacte",
             "lieu"
           ],
-          "id": "1eca47b4280ef53eeceb6126",
+          "id": "83fd3375cab977635b1f2af5",
           "claim": "mariage:amb1903:marguerite",
           "source": "geneanet-chargelegue-marguerite-manson",
           "source_group": "geneanet-chargelegue",
@@ -2771,8 +3025,8 @@
           "sha256": "63c00c16e9d18dd5dacb46a7582f552b42a8cfa87729257e5265ccb668d0ee8f",
           "page": 1,
           "method": "ocr",
-          "ocr_confidence": 76.4,
-          "annotation": "preuves/moteur/annotations/1eca47b4280ef53eeceb6126.pdf"
+          "ocr_confidence": 76.1,
+          "annotation": "preuves/moteur/annotations/83fd3375cab977635b1f2af5.pdf"
         }
       ],
       "reviews": []
@@ -2884,7 +3138,7 @@
         "Marie ROULLEAU"
       ],
       "date": "vers 1704",
-      "place": "Curzay-sur-Vonne",
+      "place": "Curzay-sur-Vonne (présumé)",
       "initial_status": "hypothese",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -2998,7 +3252,7 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "initial_status": "corrobore",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3017,7 +3271,7 @@
         "Marguerite Ernestine MANSON"
       ],
       "date": "1943-03-31",
-      "place": "Ménigoute ; Saint-Maixent-l’École",
+      "place": "Ménigoute ; décès indexé Saint-Maixent-l’École",
       "initial_status": "corrobore",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3036,7 +3290,7 @@
         "Ambroise BOUCHAUD"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "initial_status": "documente",
       "classification": "a_verifier",
       "independent_groups": [
@@ -3084,7 +3338,7 @@
         "Germaine / Germanie Angèle BIGOT"
       ],
       "date": "1903-05-12",
-      "place": "Ménigoute ; Fomperron",
+      "place": "Ménigoute ; décès Fomperron",
       "initial_status": "documente",
       "classification": "a_verifier",
       "independent_groups": [
@@ -3208,7 +3462,7 @@
         "Jean BOUCHAUD"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3227,7 +3481,7 @@
         "Jeanne SINVET / SAINVET / CESVET"
       ],
       "date": "vers 1779",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3246,7 +3500,7 @@
         "François BOUCHAUD / BOUCHAULT"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3265,7 +3519,7 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "vers 1742/1743",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3283,7 +3537,7 @@
         "François BOUCHAUD / BOUCHAULT",
         "Charles BOUCHAULT"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
@@ -3302,7 +3556,7 @@
         "François BOUCHAUD / BOUCHAULT",
         "Marie ROULLEAU"
       ],
-      "date": "1706-04-19 (bapt.)",
+      "date": "1706-04-19",
       "place": "Sanxay",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
@@ -3360,7 +3614,7 @@
         "Jacques BOUCHAULT"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "initial_status": "hypothese",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3379,7 +3633,7 @@
         "Renée DELAISTRE"
       ],
       "date": "vers 1640",
-      "place": "Nesdes / Benassay",
+      "place": "Nesdes / Benassay (pistes)",
       "initial_status": "hypothese",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3626,7 +3880,7 @@
         "François ALLARD"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3645,7 +3899,7 @@
         "Thérèse Françoise COUTANT"
       ],
       "date": "1839",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3816,7 +4070,7 @@
         "Jean ARTAULT"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3835,7 +4089,7 @@
         "Marie-Louise BOUET"
       ],
       "date": "1789",
-      "place": "",
+      "place": "Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3854,7 +4108,7 @@
         "Pierre SINVET"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -3873,7 +4127,7 @@
         "Marie-A. SUIRE"
       ],
       "date": "vers 1757",
-      "place": "",
+      "place": "Saint-Germier ; Ménigoute",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -4576,7 +4830,7 @@
         "Clément Hilaire MANSON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "initial_status": "hypothese",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -4595,7 +4849,7 @@
         "Marthe Augustine CHARRON"
       ],
       "date": "1898-12-10",
-      "place": "Vasles ; Saint-Martin-d’Ablois",
+      "place": "Vasles ; Saint-Martin-d’Ablois (Marne)",
       "initial_status": "hypothese",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -4614,7 +4868,7 @@
         "François BOUCHAUD / BOUCHAULT"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -4633,7 +4887,7 @@
         "Louise-Anne ROULEAU"
       ],
       "date": "1750",
-      "place": "",
+      "place": "Vasles / Sanxay (piste)",
       "initial_status": "collaboratif",
       "classification": "sans_resultat",
       "independent_groups": [],
@@ -4793,9 +5047,89 @@
       "reviews": []
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1114757/f30/full/!1800,1800/0/native.jpg",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T22:59:52+00:00"
+    },
+    {
+      "source": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=1&p=ambroise&type=fiche",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T22:59:53+00:00"
+    },
+    {
+      "source": "https://gw.geneanet.org/akrepla?lang=fr&n=bouchault&p=jean",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T22:59:54+00:00"
+    },
+    {
+      "source": "https://gw.geneanet.org/akrepla?lang=fr&n=bouchaud&p=francois",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T22:59:55+00:00"
+    },
+    {
+      "source": "https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T22:59:57+00:00"
+    },
+    {
+      "source": "https://geneafrance.net/france/deces/?deces=23171278",
+      "error": "robots.txt interdit cette URL",
+      "time": "2026-12-05T22:59:59+00:00"
+    },
+    {
+      "source": "https://stalags.org/_donotlist/lopg/62.pdf",
+      "error": "HTTPSConnectionPool(host='stalags.org', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='stalags.org', port=443) at 0x7393245a6f00>, 'Connection to stalags.org timed out. (connect timeout=8)'))",
+      "time": "2026-12-05T23:00:11+00:00"
+    },
+    {
+      "source": "https://geneafrance.net/france/mplf/?mplf=275025",
+      "error": "robots.txt interdit cette URL",
+      "time": "2026-12-05T23:00:13+00:00"
+    },
+    {
+      "source": "https://relevesdu79.fr/php/afficher.php",
+      "error": "Formulaire public non identifiable sans ambiguïté ; consulter le portail manuellement",
+      "time": "2026-12-05T23:00:25+00:00"
+    },
+    {
+      "source": "gallica all \"PROUST\" and gallica all \"Benassay\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:27+00:00"
+    },
+    {
+      "source": "gallica all \"BOUCHAULT\" and gallica all \"Nesdes\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:28+00:00"
+    },
+    {
+      "source": "gallica all \"BOUCHAULT\" and gallica all \"Sanxay\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:30+00:00"
+    },
+    {
+      "source": "gallica all \"Bouchault\" and gallica all \"Sanxay\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:31+00:00"
+    },
+    {
+      "source": "gallica all \"Bouschault\" and gallica all \"Benassay\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:33+00:00"
+    },
+    {
+      "source": "gallica all \"Bouchault\" and gallica all \"Nesdes\"",
+      "error": "HTTP 403: accès refusé ou limite, aucun contournement",
+      "time": "2026-12-05T23:00:34+00:00"
+    },
+    {
+      "source": "preuves/moteur/documents/2bf0d35ebc4f399058bc.pdf",
+      "error": "Aucun terme détecté dans le texte embarqué ; OCR exhaustif non effectué"
+    }
+  ],
   "discoveries": [],
-  "annotations": 6,
+  "annotations": 7,
   "limitations": [
     "OCR manuscrit non fiable, vérification humaine obligatoire.",
     "Les relevés, les index et les rapports ne sont pas des actes originaux.",

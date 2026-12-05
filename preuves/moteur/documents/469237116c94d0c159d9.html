@@ -1,0 +1,527 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang='fr' xml:lang='fr' xmlns="http://www.w3.org/1999/xhtml"><!-- #BeginTemplate "/Templates/modele.dwt" --><!-- DW6 -->
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="Title" content="genea86">
+<meta name="Keywords" content="CGP, Genea86, Herage, Hérage, Genealogie, Généalogie, Cercle, Genealogique, Généalogique, Genealogy, Vienne, Poitevin, Poitou, Charente, Charentes, accueil, histoire, Dépouillement, Dépouillements, Depouillement, Depouillements, Organisation, Mission, Missions, Bureau, Antenne, Ile, France, Parisienne, Francilienne, Permanence, Permanences, Communes, Arrondissements, Arrondissement, Montmorillon, Chatellerault, Châtellerault, Loudun, Civray, Communale, Communales, Archive, Archives, Départementale, Départementales, Departementale, Departementales, Canton, Cantons, Aide, Association, Batailles, Rep&egrave;re, Rep&egrave;res, Historique, Historiques, Fusions, Arrondissement">
+<meta name="Description" content="Le site du Cercle Généalogique Poitevin vous permet  de chercher les renseignements généalogiques sur le département de la Vienne et, pour les adhérents, de trouver les éléments permettant de poursuivre leur généalogie">
+<meta name="Subject" content="la généalogie dans le département de la Vienne">
+<meta name="Author" content="Cercle Généalogique Poitevin">
+<meta name="Copyright" CONTENT="Cercle Généalogique Poitevin">
+<meta name="Revisit-After" content="14 days">
+<META NAME="Identifier-url" CONTENT="https://www.genea86.org">
+<meta name="Robot" content="index, follow">
+<!-- #BeginEditable "doctitle" --> 
+<title>genea86: Recherche d'un mariage</title>
+<!-- #EndEditable --> 
+
+<!-- #BeginEditable "rubrique" --> 
+<script language="JavaScript" type="application/javascript"> 
+var rubrique = 'cercle'; 
+</script>
+<!-- #EndEditable --> 
+<script language="JavaScript" type="application/javascript">
+
+var tab_onglets = ["accueil", "cercle", "antenne", "histoire", "vienne", "outils", "adherents"];
+
+</script>
+<script language="JavaScript" src="js/herage.js" type="application/javascript"></script>
+
+<link rel="SHORTCUT ICON" href="https://www.genea86.org/favicon.ico">
+<link rel="icon" href="https://www.genea86.org/favicon.ico" type="image/ico">
+<link rel="stylesheet" href="style/style.css" type="text/css">
+
+</head>
+<body topmargin="0" leftmargin="0" marginheight="0" marginwidth="0" bgcolor="#ffffff" onload="preload_onglets()">
+<div id="Annonce" style="position:absolute; width:80%; height:14px; z-index:20; left: 244px; top: 0px; visibility: visible;"> 
+      <script language="javascript" src="util_msg_accueil.php" type="application/javascript"></script>
+</div>
+
+<div id="ltitre" style="position:absolute; width:344px; height:32px; z-index:2; left: 259px; top: 15px; visibility: visible"> 
+  <span class="titrecgp">Cercle Généalogique Poitevin</span> </div>
+<a name="haut"></a> 
+<!-- ligne 1 -->
+<DIV id=bandeau border=0 style="position:absolute; border:0px; left:0px; top:0px; height:96px; width:100vw; ">
+<img src="images/cgp_b_haut1.gif" width="159" height="96" border="0" usemap="#coin" style="position:absolute; left:0px; top:0px;" /> <!-- Capsule CGP -->
+   <map name="coin">
+   <area shape="rect" coords="116,8,150,31" href="accueil_contact.htm" target="_top" alt="Les adresses du cercle" onMouseOver="affichelayer('layermail')" onMouseOut="cachelayer('layermail')">
+   <area shape="circle" coords="47,44,45" href="index.php" target="_top" alt="La page d'accueil" title="La page d'accueil">
+   </map>
+
+   
+<img src="images/cgp_b_spacer.gif" width="539" height="15" border="0" style="position:absolute; left:160px; top:52px;" />
+<img src="images/cgp_b_haut2.gif" width="92" height="52" border="0" style="position:absolute; left:159px; top:0px;"> <!-- angle et parenthèse ouvrante -->
+<img src="images/cgp_b_fond1_haut.gif" width="360" height="52" border="0" style="position:absolute; left:251px; top:0px;">  <!-- les 2 barres parallele autour de CGP -->
+<img src="images/cgp_b_haut5.gif" width="8" height="52" border="0" style="position:absolute; left:611px; top:0px;" /> <!-- parenthese fermante -->
+<img src="images/cgp_b_fond2_haut.gif" width="60" height="52" border="0" style="position:absolute; left:619px; top:0px;">
+<!-- ligne 2 -->
+<img src="images/cgp_b_haut4.gif" width="43" height="15" border="0" style="position:absolute; left:159px; top:52px;" />
+<img src="images/cgp_b_spacer.gif" width="49" height="15" border="0" style="position:absolute; left:237px; top:53px;" />
+<!-- ligne 3 -->
+<img src="images/cgp_b_fond_nav.gif" width="631" height="29" border="0" style="position:absolute; left:159px; top:67px;" />  <!-- ligne dessous les onglets  -->
+</DIV>
+
+<div style="position:absolute; top:0px; left:679px; width:100%; height:96px; background-image:url('images/cgp_b_fond_fin.gif'); background-size:contain; " >
+<img src="images/cgp_b_spacer.gif" border=0  />
+ <!-- pour terminer la trace -->
+</div>
+</div> <!-- fin du bandeau du haut -->
+
+<!--------------------------- STOP COPYING THE HTML HERE --------------------------->
+<div style="position:absolute; height:28px; z-index:1; left: 159px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('accueil')" onMouseOver="affiche('accueil')" id="sousmenu1"><a href="accueil.htm" target="_top"><img name="maccueil" border="0" src="images/maccueil_o_n.gif" width="73" height="28"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 232px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('cercle')" onMouseOver="affiche('cercle')" id="sousmenu2"><a href="cgp.htm" target="_top"><img name="mcercle" border="0" src="images/mcercle_o_n.gif" width="73" height="29"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 305px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('antenne')" onMouseOver="affiche('antenne')" id="sousmenu3"><a href="antenne.htm" target="_top"><img name="mantenne" border="0" src="images/mantenne_o_n.gif" width="73" height="29"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 378px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('histoire')" onMouseOver="affiche('histoire')" id="sousmenu4"><a href="histoire.htm" target="_top"><img name="mhistoire" border="0" src="images/mhistoire_o_n.gif" width="73" height="29"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 451px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('vienne')" onMouseOver="affiche('vienne')" id="sousmenu5"><a href="vienne.htm"  target="_top"><img name="mvienne" border="0" src="images/mvienne_o_n.gif" width="73" height="29"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 524px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('outils')" onMouseOver="affiche('outils')" id="sousmenu6"><a href="outils.htm" target="_top"><img name="moutils" border="0" src="images/moutils_o_n.gif" width="73" height="29"></a></div>
+<div style="position:absolute; height:28px; z-index:1; left: 597px; top: 67px; visibility: visible; width: 73px" onMouseOut="cache('adherents')" onMouseOver="affiche('adherents')" id="sousmenu7" ><a href="adherent.php" target="_top"><img name="madherents" border="0" src="images/madherents_o_n.gif" width="73" height="29"></a></div>
+
+<div id="layermail" style="position:absolute; width:549px; height:28px; z-index:13; left: 144px; top: 2px; visibility: hidden" OnMouseOver="affichelayer('layermail')" OnMouseOut="cachelayer('layermail')"> 
+  <table cellspacing="0" cellpadding="0" border="0" width="477">
+    <tr> 
+      <td class="smenuext"> <table cellspacing="1" cellpadding="2" border="0" width="558">
+          <tr> 
+            <td width="552" height="87" bgcolor="#0099CC" class="ext" ><table width="100%" border="2" cellspacing="2" cellpadding="3">
+          <tr > 
+            <th width="69" nowrap class="blanc">Adresses</th>
+            <th width="451" nowrap class="blanc">Objets</th>
+          </tr>
+          <tr class="int_paire"> 
+            <td><script language="JavaScript" type="application/javascript"> mail_cgpherage()</script></td>
+            <td>pour contacter le cercle.</td>
+          </tr>
+          <tr class="int_impaire"> 
+            <td><script language="JavaScript" type="application/javascript">mail_cgpparis()</script></td>
+            <td>pour contacter l'Antenne Francilienne du cercle.</td>
+          </tr>
+          <tr class="int_paire">
+            <td><script language="JavaScript" type="application/javascript">mail_cgpreclamation()</script></td>
+            <td>pour tout probl&egrave;me administratif avec le cercle (Hérage, Adhésion,
+              ..)</td>
+          </tr>
+          <tr class="int_impaire"> 
+            <td><script language="JavaScript" type="application/javascript">mail_webmasterherage()</script></td>
+            <td>pour tout probl&egrave;me ou question technique dans l'utilisation
+              du site.</td>
+          </tr>
+          <tr class="int_paire"> 
+            <td><script language="JavaScript" type="application/javascript">mail_rgpddelegue()</script></td>
+            <td>pour contacter le délégué au RGPD de l'association.</td>
+          </tr>
+          <tr class="int_impaire"> 
+            <td><script language="JavaScript" type="application/javascript">mail_forum()</script></td>
+            <td>pour adresser un message au forum de l'association.<br>
+              (Attention, il vous faut &ecirc;tre <a href="cgp_liste.htm" target="_top">inscrit</a> préalablement).</td>
+          </tr>
+       
+    <tr><th colspan="3" class="blanc" >L'adresse postale du cercle</th></tr>
+	<tr class="int_paire"><td colspan="2">
+  <blockquote>
+    <strong>Cercle Généalogique Poitevin<br>
+     9 ter impasse des Jésuites<br>
+      86000 Poitiers </strong>  </blockquote>
+</td></tr></Table>
+         </td> </tr>
+        </table></td>
+      <td width="72" background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="8" height="8" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smaccueil" style="position: absolute; z-index:6; left: 159px; top: 95px; visibility: hidden; width: 195px; height: 117px"  
+     OnMouseOver="affiche('accueil')" OnMouseOut="cache('accueil')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="accueil_accueil.htm" class="smenu" target="_top">Accueil</a><br>
+              <a href="accueil_adhesion.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              L'adhésion au CGP</a><br>
+              <a href="accueil_contact.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Contacts</a><br>
+              <a href="accueil_historique.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              L'historique des modifications</a><br>
+              <a href="accueil_plan.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Le plan du site</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smhistoire" style="position: absolute; z-index:7; left: 378px; top: 95px; visibility: hidden; width: 211px; height: 194px"  
+     OnMouseOver="affiche('histoire')" OnMouseOut="cache('histoire')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="histoire_poitou.htm" class="smenu" target="_top">L'histoire 
+              du Poitou</a><br>
+              <a href="histoire_poitou_carte_0.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Carte Antique</a><br>
+              <a href="histoire_poitou_carte_10.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Carte du X&deg; si&egrave;cle</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="histoire_climat.htm" class="smenu" target="_top">Le 
+              Climat au cours des si&egrave;cles</a><br>
+              <a href="histoire_climat1.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Avant le 16&deg; si&egrave;cle</a><br>
+              <a href="histoire_climat2.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              16&deg; si&egrave;cle</a><br>
+              <a href="histoire_climat2b.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              17&deg; si&egrave;cle</a><br>
+              <a href="histoire_climat3.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              18&deg; si&egrave;cle</a><br>
+              <a href="histoire_climat4.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              19&deg; si&egrave;cle</a><br>
+              <a href="histoire_climat5.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              20&deg; si&egrave;cle</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="histoire_vienne.htm" class="smenu" target="_top">L'histoire 
+              de la Vienne</a><br>
+              <a href="histoire_vienne_anciennes.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Anciennes cartes</a><br>
+              <a href="histoire_vienne_cartes.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Cartes historiques</a><br>
+              <a href="histoire_vienne_histoirecommunes.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Communes fusionnées (avant INSEE)</a><br>
+              <a href="histoire_vienne_histoireinsee.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Communes fusionnées (apr&egrave;s INSEE)</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="histoire_reperes.htm" class="smenu" target="_top">Quelques 
+              rep&egrave;res historiques </a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="histoire_hc.htm" class="smenu" target="_top">Personnages 
+              cél&egrave;bres </a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smcercle" style="position: absolute; z-index:8; left: 232px; top: 95px; width: 293px; height: 258px; visibility: hidden"  
+     OnMouseOver="affiche('cercle')" OnMouseOut="cache('cercle')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="cgp_fonctionnement.htm" class="smenu" target="_top">Fonctionnement 
+              du Cercle</a><br>
+              <a href="cgp_mission.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Missions</a><br>
+              <a href="cgp_statuts.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Statuts</a><br>
+              <a href="cgp_bureau.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Bureau</a><br>
+              <a href="cgp_bureau_siege.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Si&egrave;ge</a><a href="cgp_bureau.htm" class="smenu" target="_top"></a> 
+            </td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="cgp_service.htm" class="smenu">Les
+                 services du Cercle</a><br>
+              <a href="cgp_herage.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull;La revue Hérage magazine</a><br>
+              <a href="cgp_publications.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Les
+              publications</a><br>              <a href="cgp_localisation_patronymes.php" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Localisation d'un patronyme</a><br>
+              <a href="cgp_recherche_unions.php" target="_top" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+            Recherche d'un mariage</a><br>
+            <a href="cgp_depouillement.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Les
+            dépouillements</a>            </td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="cgp_liste.htm" class="smenu" target="_top">Le forum d'échange de l'association</a><br>
+              <a href="cgp_liste_netiquette.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              La Netiquette</a><br>
+              <a href="cgp_liste_faq.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+            La FAQ (Foire aux Questions)</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smvienne" style="position: absolute; z-index:9; left: 451px; top: 95px; visibility: hidden; width: 200px; height: 173px"  
+     OnMouseOver="affiche('vienne')" OnMouseOut="cache('vienne')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="vienne_division.htm" class="smenu">Les 
+              divisions administratives<br>
+              </a><a href="vienne_arrondissements.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les arrondissements</a><br>
+              <a href="vienne_lcantons.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les cantons</a><br>
+              <a href="vienne_lcommunes.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les communes</a><br>
+              <a href="vienne_lparoisses.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les Paroisses</a><br>
+              <a href="vienne_llocalites.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les Localités</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"><a href="vienne_ad2.htm" class="smenu" target="_top"> 
+              Archives Départementales</a><br>
+              <a href="vienne_ad_plan.php" class="smenu" target="_top"> &nbsp;&nbsp;&nbsp;&bull; 
+              Le Plan</a><br>
+              <a href="vienne_ad_series.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les principales séries</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="vienne_ac.htm" class="smenu" target="_top"> 
+              Archives Communales<br>
+              </a><a href="vienne_lregistres.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les registres</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smoutils" style="position: absolute; z-index:10; left: 524px; top: 95px; visibility: hidden; width: 253px; height: 129px"  
+     OnMouseOver="affiche('outils')" OnMouseOut="cache('outils')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="outils_menu.htm" class="smenu" target="_top">&quot;Outils&quot; 
+              de Généalogie</a><br>
+              <a href="outils_logiciel.htm" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Logiciels de Généalogie</a><br>
+              <a href="outils_site.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Sites généralistes</a><br>
+              <a href="outils_cercle.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les Cercles</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="outils_cp.php" class="smenu" target="_top">Cartes 
+              Postales Anciennes</a></td>
+          </tr>
+          <tr>
+            <td class="smenu"> <a href="outils_date_convertisseur.htm" class="smenu" target="_top">Convertisseur de dates</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smantenne" style="position: absolute; z-index:10; left: 305px; top: 95px; visibility: hidden; width: 283px; height: 143px"  
+     OnMouseOver="affiche('antenne')" OnMouseOut="cache('antenne')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="antenne.htm" class="smenu" target="_top">Fonctionnement 
+              de l'Antenne Francilienne</a><br>
+              <a href="antenne_reglement.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              R&egrave;glement Intérieur</a><br>
+              <a href="antenne_animation.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Comité d'animation</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="antenne_reunions.htm" class="smenu">Réunions</a><br>
+              <a href="antenne_reunions.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les prochaines réunions</a><br>
+              <a href="antenne_local.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Le Lieu des Réunions</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="smadherents" style="position: absolute; z-index:11; left: 597px; top: 95px; visibility: hidden; width: 249px; height: 338px"  
+     OnMouseOver="affiche('adherents')" OnMouseOut="cache('adherents')"> 
+  <table cellspacing="0" cellpadding="0" border="0">
+    <tr> 
+      <td class="smenuext"> 
+        <table cellspacing="1" cellpadding="2" border="0">
+          <tr> 
+            <td class="smenu"> <a href="adherent_identification.php" class="smenu" target="_top">Identification</a><br>
+                <a href="adherent_detail.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Mon compte</a><br>
+              <a href="adherent_identification_send.php" class="smenu" target="_top"></a>&nbsp;&nbsp;&nbsp;&bull; <a href="adherent_identification_identification.php" target="_top" class="smenu">Identification Adhérent</a><br>
+            <a href="adherent_identification_send.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Envoi des param&egrave;tres</a><br>
+              <a href="adherent_identification_changepassword.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Changement du mot de passe</a><br>
+              <a href="adherent_identification_annule.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Déconnexion</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="adherent_menu.htm" class="smenu">Les 
+              Adhérents</a><br>
+              <a href="adherent_adherents.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les adhérents du CGP</a><br>
+              <a href="adherent_quartiers.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les Quartiers des adhérents</a><br>
+              <a href="adherent_table_patronymes.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              L'annuaire des patronymes</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="adherent_depouillement.htm" class="smenu" target="_top">Dépouillements disponibles</a><br>              
+              <a href="adherent_informatisation_lreferences.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; Identification
+              des lieux</a><br>
+              <a href="adherent_depouillement_synthese_global.php" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Cartes des dépouillements</a><br>
+              <a href="adherent_releves_vente.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les relevés &agrave; la vente</a><br>
+              <a href="adherent_recherche_actes.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Recherche d'un acte</a><br>
+              <a href="adherent_lparoisses_informatisees.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les paroisses informatisées</a><br>
+              <a href="adherent_localisation_patronymes.php" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+            Localisation d'un patronyme</a></td>
+          </tr>
+          <tr> 
+            <td class="smenu"> <a href="adherent_informatisation.htm" class="smenu">Dépouillements & Informatisation</a><br>
+              <a href="adherent_informatisation_cantons.php" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Le découpage des cantons</a><br>
+              <a href="adherent_depouillement_synthese_global.php?rlv=depouillement" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Carte des communes &agrave; dépouiller</a><br>
+              <a href="adherent_depouillement_synthese_global.php?rlv=informatisation" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              Carte des communes &agrave; informatiser</a><br>
+              <a href="adherent_informatisation_cours.php?etat=A-I" class="smenu">&nbsp;&nbsp;&nbsp;&bull; 
+              L'état des relevés</a><br>
+              <a href="adherent_informatisation_norme.htm" class="smenu" target="_top">&nbsp;&nbsp;&nbsp;&bull; 
+              Les Modèles et Recommmandations</a></td>
+          </tr>
+          <tr>
+            <td class="smenu"><a href="adherent_download.php" class="smenu">Les téléchargements</a></td>
+          </tr>
+        </table>
+      </td>
+      <td background="images/fond_smenud.gif"> <img src="images/spacer.gif" width="5" height="1" alt="" border="0"></td>
+    </tr>
+    <tr> 
+      <td background="images/fond_smenub.gif" colspan="2"> <img src="images/spacer.gif" width="1" height="5" alt="" border="0"></td>
+    </tr>
+  </table>
+</div>
+<div id="partie_data" align="center" style="position:absolute; top:120px; left:0px; width:100%; padding-left:20px;">
+<!-- #BeginEditable "texte" --> 
+ 
+<h1 align="center">Recherche d'un mariage</h1>
+<blockquote  style="text-align:left"> 
+  <p><span class="tp">L</span>a recherche s'effectue sur la base de donn&eacute;es 
+    des 
+    716092    mariages relev&eacute;s et saisis par les adh&eacute;rents du CGP, soit par 
+    le patronyme de l'&eacute;poux, soit par le patronyme de l'&eacute;pouse.<br>
+    <span class="tp">E</span>n indiquant plus de 4 caract&egrave;res, la recherche
+    sera <a href="adherent_generique.htm">g&eacute;n&eacute;rique</a>, par contre,
+    elle sera exacte si vous indiquez moins de 5 caract&egrave;res <a href="adherent_generique.htm"><img src="images/point_interrogation.gif" width="28" height="14" align="absmiddle" border="0"></a>. 
+    <span class="tp">B</span>ien s&ucirc;r, vous pouvez pr&eacute;ciser les premi&egrave;res
+    lettres des deux patronymes (&eacute;poux et &eacute;pouse) ainsi vous optimiserez
+    vos recherches et la rapidit&eacute; de la r&eacute;ponse. La recherche sur le second patronyme
+    est toujours <a href="adherent_generique.htm">g&eacute;n&eacute;rique</a>.<br>
+    <span class="tp">L</span>es paroisses qui sont charg&eacute;es sur le site sont 
+    <a href="cgp_depouillement.php" target="_top">consultables</a> 
+    et les changements r&eacute;cents sont indiqu&eacute;s sur la page <a href="accueil_historique.htm" target="_top">historique</a> 
+  du site.</p>
+  <p>Vous pouvez aussi retrouver les <a href="cgp_recherche_actes_deces_insee.php" target="_top">personnes d&eacute;c&eacute;d&eacute;es apr&egrave;s 1970</a>, &agrave; partir des bases INSEE, pour lesquels les actes, concernant les individus n&eacute;s ou d&eacute;c&eacute;d&eacute;s dans la Vienne, sont mis &agrave; votre <a href="cgp_recherche_actes_deces_insee.php" title="Personnes d&eacute;c&eacute;d&eacute;es apr&egrave;s 1970" target="_top">disposition</a> &agrave; travers un moteur de recherche adapt&eacute;.</p>
+  <p><br>
+    <span class="tp">B</span>onne recherche et bonne chance. 
+  </p>
+  <form method="get">
+    <table border=5 cellspacing=0 align="center" cellpadding="0">
+      <tr> 
+        <td class="int"> 
+          <table border="0" cellspacing="3" cellpadding="5">
+            <tr align="center"> 
+              <th colspan="2" class="titre"><font size="+1">Formulaire de Recherche</font></th>
+            </tr>
+            <tr> 
+              <td align="right" class="int">Nom de l'&eacute;poux</td>
+              <td class="int"> 
+                <input type="text" name="homme" size="20" maxlength="40" tabindex="1" value="BOUCHAULT" >
+              </td>
+            </tr>
+            <tr> 
+              <td align="right" class="int">Nom de l'&eacute;pouse</td>
+              <td class="int"> 
+                <input type="text" name="femme" size="20" maxlength="40" tabindex="2" value="RAFFIN" >
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" align="center" class="int"> 
+                <input type="submit" name="recherche" value="Rech. par Epoux" tabindex="5" >
+                <input type="submit" name="recherche" value="Rech. par Epouse" tabindex="6" >
+              </td>
+            </tr>
+            <tr> 
+              <td colspan="2" align="center" class="int"> 
+                <b>Erreur indetermin&eacute;e</b>              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </form>
+</blockquote>
+<div align="center"><img src="images/mariage.gif" width="104" height="104"></div>
+<!-- pied de page -->
+<div id="pied_de_page">
+<hr />
+<div align="center" style="position:static; width:100%; "><font size="2"><a href="accueil.htm" target="_top" class="menu">[Accueil]</a>&nbsp;-&nbsp;<a href="cgp.htm" target="_top" class="menu">[Le
+           Cercle]</a>&nbsp;-&nbsp;<a href="antenne.htm" target="_top" class="menu">[Antenne]</a> 
+      - <a href="histoire.htm" target="_top" class="menu">[Histoire]</a>&nbsp;-&nbsp;<a href="vienne.htm" target="_top" class="menu">[la
+       Vienne]</a>&nbsp;-&nbsp;<a href="outils.htm" target="_top" class="menu">[Outils]</a>&nbsp;-&nbsp;<a href="adherent.php" target="_top" class="menu">[Adhérents]</a>&nbsp;&nbsp;</font></div>
+
+<div id="fin_de_page" style="width:100%; margin-top:15px;">
+
+
+<div id="colonne_gauche" style="float:left; width:400px; text-align:center;">
+   <font size="1">Copyright &copy; 2002-2026 (Cercle Généalogique Poitevin) </font> </div>
+<div id="colonne_droite" style="float:right; width:400px; text-align:center;">	    
+    <font size="1">Dernière mise à jour le
+    <!-- #BeginEditable "datemaj" --><font size="1"> 
+    
+    <!-- #BeginDate format:En2 -->08-Avr-2026<!-- #EndDate -->
+      </font>
+  <!-- #EndEditable --> 
+     </font></div>
+
+   
+<div id="colonne_centrale" style="text-align:center;">   
+    <font size="1"><script language="javascript" src="util_compteur.php" type="application/javascript"></script></font> </div>
+
+     </div>  <!-- de fin de page -->
+     </div> <!-- de pied de page -->
+     </div> <!-- partie_data -->
+</body>
+<!-- #EndTemplate --></html>
