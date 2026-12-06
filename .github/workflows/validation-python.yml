@@ -41,3 +41,14 @@ jobs:
           if not places:
               raise SystemExit("Aucun identifiant de commune récupéré")
           PY
+      - name: Examiner la disponibilité des inventaires EAD ouverts
+        shell: bash
+        run: |
+          python - <<'PY'
+          import requests
+          url = "https://data-dump.francearchives.gouv.fr/ape-ead-eac/francearchives_ape_ead.zip"
+          with requests.get(url, headers={"Range":"bytes=0-3","User-Agent":"FamilleBouchaudRecherche/2.0 (catalogue open data)"}, stream=True, timeout=(8,20), allow_redirects=False) as r:
+              print("Inventaires EAD :", r.status_code, r.headers.get("Content-Type"), r.headers.get("Content-Range"), r.headers.get("Content-Length"))
+              if r.status_code == 206:
+                  print("Signature :", next(r.iter_content(4),b""))
+          PY
