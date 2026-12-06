@@ -1,0 +1,61 @@
+{
+  "source": "Recherche documentaire du 06/12/2026",
+  "catalogue": {
+    "url": "https://francearchives.gouv.fr/findingaid/c859f4a1361309dc97ae2403154cbd982a8b8170",
+    "reference": "19 J 157",
+    "description": "Table des contrats de mariage de Pierre Joseph Pélisson, an IV–1829",
+    "observed_at": "https://www.viaouest.com/atlas-historique.php?site=79176",
+    "note": "Cote de la table, pas de la minute ; notice institutionnelle bloquée par JavaScript lors de la consultation."
+  },
+  "items": [
+    {
+      "person": "Jean BOUCHAUD",
+      "birth": 1779,
+      "spouse": "Radegonde Victoire ARTAULT",
+      "year": 1809,
+      "date": "1809-10-14",
+      "variants": [
+        "BOUCHAULT",
+        "BOUCHAUD"
+      ],
+      "url": "https://www.relevesdu79.fr/php/affiactv3.php?limite=250749",
+      "notary": "Pierre Joseph Pélisson",
+      "kind": "contrat de mariage",
+      "priority": "direct"
+    },
+    {
+      "person": "Madeleine BOUCHAUD",
+      "birth": 1786,
+      "spouse": "René QUINTARD",
+      "year": 1809,
+      "date": "1809-10-01",
+      "variants": [
+        "BOUCHAULT",
+        "BOUCHAUD"
+      ],
+      "url": "https://www.relevesdu79.fr/php/affiactv3.php?limite=250902",
+      "notary": "Pierre Joseph Pélisson",
+      "kind": "contrat de mariage",
+      "priority": "collateral"
+    },
+    {
+      "person": "Louis BOUCHAUD",
+      "birth": 1788,
+      "spouse": "Jeanne RIGOUMIER",
+      "year": 1813,
+      "date": "1813-04-14",
+      "spouse_variants": [
+        "Jeanne RIGOMMIER",
+        "Jeanne RIGOUMIER"
+      ],
+      "variants": [
+        "BOUCHAULT",
+        "BOUCHAUD"
+      ],
+      "url": "https://www.relevesdu79.fr/php/affiactv3.php?limite=250749",
+      "notary": "Pierre Joseph Pélisson",
+      "kind": "contrat de mariage",
+      "priority": "collateral"
+    }
+  ]
+}
