@@ -65,7 +65,7 @@ flowchart TD
 
 ### Indices du XVIIe siècle
 
-- [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131) : le prénom et l'accord féminin suggèrent une autre personne. La date de décès de Michel reste inconnue.
+- [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131) : les deux exemplaires concordent sur la lecture féminine ; attribution à Michel non retenue. La date de décès de Michel reste inconnue.
 
 - [Mariage de Louise en 1694](#piece-m1694-1123) : signature M. Bouchault, attribution à Michel incertaine.
 - [Mariage de Jeanne en 1697](#piece-m1697-1119) : signature Bouchault, identité incertaine.
@@ -304,7 +304,11 @@ AD86 · Sanxay, Saint-Pierre · BMS 1706–1712 · vue 32/65 · cote 9 E 305 1 4
 - Formulation « est morte » au féminin : l'attribution à Michel BOUCHAUD, père présumé de Charles, est contestée.
 - Un gendre Jean [Bandois ?] est mentionné ; aucun fils Charles ni épouse Louise Raffin nommés.
 
-**Limites :** Capture lue, fichiers à importer. Identification séparée et provisoire ; aucun lien familial avec Michel ou Charles établi. Vérifier le second exemplaire avant de conclure à une exclusion définitive. Date du décès de Michel inconnue.
+Second exemplaire : AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 56/108 · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_e613c0aeb74b06b8a8bcdf5f0489ad29?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F56&vx=2933.18&vy=-1839.84&vr=0&vz=6.09342).
+
+Le second exemplaire (vue 56/108) présente à nouveau le prénom Michèle, le patronyme Baucault (lecture probable), l'âge de soixante et dix et les mots « est morte au petit Forson ». Le même acte ne constitue pas un second décès.
+
+**Limites :** Deux exemplaires concordants lus, fichiers à importer. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
 
 <a id="piece-p1697-1230"></a>
 

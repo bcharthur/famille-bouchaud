@@ -197,5 +197,18 @@
     "views": 65,
     "source": "ad86-s1710-0131",
     "note": "Lecture féminine, attribution à Michel contestée."
+  },
+  {
+    "person": "michele1710-candidat",
+    "kind": "deces",
+    "date": "1710-01-31",
+    "commune": "Sanxay",
+    "department": "86",
+    "register": "BMS 1706–1714",
+    "view": 56,
+    "views": 108,
+    "source": "ad86-s1710-0131",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_e613c0aeb74b06b8a8bcdf5f0489ad29?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F56&vx=2933.18&vy=-1839.84&vr=0&vz=6.09342",
+    "note": "Collection communale 4332 ; lecture féminine concordante."
   }
 ]
