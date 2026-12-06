@@ -2,7 +2,83 @@
 
 Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **13 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
-[Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
+[Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
+
+## Lignée directe BOUCHAUD
+
+Ascendance patronymique d'Arthur, de père en père. Les autres branches restent accessibles dans l'arbre principal et l'ascendance complète. **12 générations recensées, dont les deux plus anciennes sont hypothétiques ; la chaîne n'est pas intégralement démontrée.** Les statuts ci-dessous portent sur chaque lien avec le père de la personne, et non sur sa seule présence dans une archive.
+
+```mermaid
+flowchart TD
+    L1["G1 · Arthur BOUCHAUD"]
+    L2["G2 · Olivier Hilaire BOUCHAUD"]
+    L3["G3 · Michel Hilaire BOUCHAUD<br/>31/03/1943 – 19/12/2025 (dates enregistrées)"]
+    L4["G4 · Ambroise BOUCHAUD<br/>12/05/1903 – 12/10/1977 (décès à confirmer)"]
+    L5["G5 · Ambroise BOUCHAUD<br/>27/02/1868 – 28/05/1944 (décès à confirmer)"]
+    L6["G6 · Jean-Pierre BOUCHAUD / BOUCHAULT<br/>19/03/1832 (présumée) – 25/03/1903 (à confirmer)"]
+    L7["G7 · Jean BOUCHAUD<br/>vers 1779 – 10/10/1856"]
+    L8["G8 · Jean BOUCHAUD<br/>vers 1742/1743 – septembre 1815 (jour à vérifier)"]
+    L9["G9 · François BOUCHAUD / BOUCHAULT<br/>19/04/1706 – 26/10/1777 (sépulture à vérifier)"]
+    L10["G10 · Charles BOUCHAULT<br/>vers 1675 – 11/05/1751 (identité du défunt à recouper)"]
+    L11["G11 · Michel BOUCHAULT<br/>vers 1640 (hypothèse) – inconnue"]
+    L12["G12 · Jacques BOUCHAULT<br/>Dates inconnues"]
+    L1 -->|"Témoignage familial"| L2
+    L2 -->|"Témoignage familial"| L3
+    L3 -->|"Corroborée"| L4
+    L4 -->|"Corroborée"| L5
+    L5 -->|"Corroborée"| L6
+    L6 -.->|"Relevés / arbres, à confirmer"| L7
+    L7 ==>|"Documentée"| L8
+    L8 -.->|"Relevés / arbres, à confirmer"| L9
+    L9 ==>|"Documentée"| L10
+    L10 -.->|"Hypothèse"| L11
+    L11 -.->|"Hypothèse"| L12
+    classDef proven fill:#e1f3e8,stroke:#278057,color:#163d2b
+    classDef tentative fill:#fff3d8,stroke:#bd8a33,color:#52390e
+    class L7,L9 proven
+    class L11,L12 tentative
+```
+
+| Génération | Personne | Naissance – décès | Conjoint / autre parent de l’enfant | Filiation avec son père | Pièces associées |
+|---:|---|---|---|---|---|
+| 1 | **Arthur BOUCHAUD** | Vivant | — | Témoignage familial | — |
+| 2 | **Olivier Hilaire BOUCHAUD** | Vivant | Mère d’Arthur, née SAINVET | Témoignage familial | — |
+| 3 | **Michel Hilaire BOUCHAUD** | 31/03/1943 – 19/12/2025 (dates enregistrées) | Gilberte Celina ROUGEAU | Corroborée | — |
+| 4 | **Ambroise BOUCHAUD** | 12/05/1903 – 12/10/1977 (décès à confirmer) | Marguerite Ernestine MANSON | Corroborée — [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) | [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) |
+| 5 | **Ambroise BOUCHAUD** | 27/02/1868 – 28/05/1944 (décès à confirmer) | Germaine / Germanie Angèle BIGOT | Corroborée — [Matricule 1888](#piece-m1888-661) · [Succession 1903](#piece-s1903-73) | [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) · [Matricule 1888](#piece-m1888-661) · [Table des successions 1944](#piece-s1944-384) · [Succession 1903](#piece-s1903-73) |
+| 6 | **Jean-Pierre BOUCHAUD / BOUCHAULT** | 19/03/1832 (présumée) – 25/03/1903 (à confirmer) | Françoise ALLARD | Relevés / arbres, à confirmer | [Matricule 1888](#piece-m1888-661) · [Table des naissances 1832](#piece-t1832-jp) · [Succession 1903](#piece-s1903-73) |
+| 7 | **Jean BOUCHAUD** | vers 1779 – 10/10/1856 | Radegonde Victoire ARTAULT | Documentée — [Décès 1856](#piece-d1856-21) · [Contrat 1809 (relevé)](#piece-cm1809-14419) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Naissance Marie Anne 1819](#piece-n1819-0215) · [Naissance Radegonde 1821](#piece-n1821-0115) |
+| 8 | **Jean BOUCHAUD** | vers 1742/1743 – septembre 1815 (jour à vérifier) | Jeanne SINVET / SAINVET / CESVET | Relevés / arbres, à confirmer | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) |
+| 9 | **François BOUCHAUD / BOUCHAULT** | 19/04/1706 – 26/10/1777 (sépulture à vérifier) | Louise-Anne ROULEAU | Documentée — [Baptême 1706](#piece-b1706-0420) | [Baptême 1706](#piece-b1706-0420) |
+| 10 | **Charles BOUCHAULT** | vers 1675 – 11/05/1751 (identité du défunt à recouper) | Marie ROULLEAU | Hypothèse | [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511) · [Baptême 1706](#piece-b1706-0420) |
+| 11 | **Michel BOUCHAULT** | vers 1640 (hypothèse) – inconnue | Louise RAFFIN (hypothèse) | Hypothèse | — |
+| 12 | **Jacques BOUCHAULT** | Dates inconnues | Renée DELAISTRE (hypothèse) | Non établie | — |
+
+### Dernières découvertes — François et Charles
+
+- **François BOUCHAUD** : né le 19 avril 1706, baptisé le 20 avril à Saint-Pierre de Sanxay. Le manuscrit nomme ses parents Charles Bouchaud et Marie Rouleau, son épouse. Résidence à Prailles, paroisse possiblement de Nesdes (lecture à confirmer). [Acte original](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/acte-bapteme.png) · [PDF](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/dossier.pdf) · [Baptême 1706](#piece-b1706-0420).
+- **Charles BOUCHAUD / BOUCHAULT** : le défunt de Sanxay, métayer d'environ 76 ans, est décédé le 11 mai 1751. Deux exemplaires concordants (9 E 305 2 1, vue 102/103 et collection communale 4338, vue 43/136) renforcent les lectures La Paragère et Roudier, curé de Sanxay. [Vue 102](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture.png) · [Vue 43](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture-exemplaire-2.png) · [PDF initial](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf) · [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511). Les deux actes ne nomment aucun parent ni conjoint : l'identité avec le père de François reste à consolider.
+
+### État des filiations de père en père
+
+Sur les 11 liens recensés : **2 documentés**, **3 corroborés**, **2 familiaux**, **2 collaboratifs** et **2 hypothétiques**. Une preuve locale de parenté n'établit pas à elle seule une chaîne ininterrompue jusqu'à Arthur.
+
+| Personne | Ce que nous savons / ce qui manque |
+|---|---|
+| Arthur BOUCHAUD | Filiation familiale avec Olivier. |
+| Olivier Hilaire BOUCHAUD | Filiation familiale avec Michel. |
+| Michel Hilaire BOUCHAUD | Ambroise (1903) : témoignage familial et arbre concordants ; acte de naissance à obtenir. |
+| Ambroise BOUCHAUD | Matricule 936 nommant son père ; recensement de 1936 concordant. |
+| Ambroise BOUCHAUD | Matricule 661 et succession de Jean-Pierre. |
+| Jean-Pierre BOUCHAUD / BOUCHAULT | L'entrée du 20 mars 1832 ne nomme aucun parent ; acte intégral ou mariage à retrouver. |
+| Jean BOUCHAUD | Acte de décès nommant Jean et Jeanne ; contrat de mariage concordant. |
+| Jean BOUCHAUD | Baptême du 12/02/1743 à Nesdes signalé (vue 56/122), original non lu. |
+| François BOUCHAUD / BOUCHAULT | Le baptême du 20/04/1706 nomme explicitement Charles et Marie Rouleau. |
+| Charles BOUCHAULT | Les sépultures de 1751 ne nomment pas les parents ; Michel et Louise Raffin restent présumés. |
+| Michel BOUCHAULT | Jacques et Renée Delaistre sont une hypothèse collaborative. |
+| Jacques BOUCHAULT | Aucun parent établi. |
+
+**Priorités documentaires :** acte de naissance de Jean-Pierre du 20 mars 1832 (ou mariage de 1859), baptême de Jean du 12 février 1743 à Nesdes, mariage de Charles avec Marie Rouleau avant avril 1706. Pour dépasser Charles, il faut établir ses parents ; Michel et Jacques ne sont pas encore des ancêtres démontrés.
 
 ## Arbre principal
 
@@ -49,15 +125,15 @@ flowchart TD
     sinvet ==> jean1779
     fr1706 --> jean1742
     rouleau --> jean1742
-    charles --> fr1706
-    marier --> fr1706
+    charles ==> fr1706
+    marier ==> fr1706
     mic1640 -.-> charles
     raffin -.-> charles
     jacques -.-> mic1640
     delaistre -.-> mic1640
     classDef evidence fill:#e1f3e8,stroke:#278057,color:#163d2b
     classDef uncertain fill:#fff3d8,stroke:#bd8a33,color:#52390e
-    class jp1832,amb1868,amb1903,allard,bigot,marguerite,jean1779,jean1742,sinvet,artault evidence
+    class jp1832,amb1868,amb1903,allard,bigot,marguerite,jean1779,jean1742,sinvet,artault,fr1706,charles,marier evidence
     class jacques,mic1640,delaistre,raffin uncertain
 ```
 
@@ -94,7 +170,7 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
             - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) · pièces associées : [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
               - **Jean BOUCHAUD (vers 1742/1743–1815)** — lien avec l’enfant : documenté — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **François BOUCHAUD / BOUCHAULT (1706–1777)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
-                  - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : documenté — [Baptême 1706](#piece-b1706-0420)
+                  - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : documenté — [Baptême 1706](#piece-b1706-0420) · pièce associée : [Sépulture 1751, deux exemplaires](#piece-s1751-0511)
                     - **Michel BOUCHAULT (vers 1640–?)** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
                       - **Jacques BOUCHAULT** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
                       - **Renée DELAISTRE** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
