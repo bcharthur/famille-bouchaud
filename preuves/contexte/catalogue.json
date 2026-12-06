@@ -1,0 +1,46 @@
+[
+  {
+    "id": "2bf0d35ebc4f399058bc",
+    "path": "preuves/contexte/2bf0d35ebc4f399058bc.pdf",
+    "url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "final_url": "https://memoiredelouin.fr/images/stories/01_louin/1902_dico_topo/Dictionnaire_topographique_DS.pdf",
+    "kind": "contexte",
+    "group": "ledain1902",
+    "title": "Bélisaire Ledain, Dictionnaire topographique des Deux-Sèvres (1902), reproduction Gallica",
+    "sha256": "94b654b3c9d7e979d8a388fee6a332d0ce7b49712c260643e69d9ccc07b906f5",
+    "bytes": 29418272,
+    "retrieved": "2026-12-05T22:59:51+00:00",
+    "meta": {
+      "rights": "Domaine public ; source Gallica/BnF, réutilisation non commerciale avec mention de source.",
+      "finding": "p. imprimée 40 : Terra dau Bochau 1237 ; arch. V. H³ 869. Toponyme, pas filiation.",
+      "find_terms": [
+        "Terra dau Bochau",
+        "Bouchault",
+        "Bouschaull"
+      ]
+    },
+    "request_method": "GET",
+    "request_params": {}
+  },
+  {
+    "id": "724da29af157dd5e3649",
+    "path": "preuves/contexte/724da29af157dd5e3649.pdf",
+    "url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+    "final_url": "https://www.museedelaresistanceenligne.org/musee/doc/pdf/ressource_source/SHDGR_16P_M.pdf",
+    "kind": "index",
+    "group": "shd-gr16p",
+    "title": "SHD, dossiers administratifs de résistants, GR 16 P, lettre M, p. 184",
+    "sha256": "66c92597f8f348114e3f2c5255857a28f87a2221f64af6559f4b558883cfe3a1",
+    "bytes": 8179801,
+    "retrieved": "2026-12-05T23:00:02+00:00",
+    "meta": {
+      "pages": [
+        184
+      ],
+      "source": "Service historique de la Défense / Centre historique des archives, Vincennes",
+      "finding": "Pierre Hilaire MANSON, 02/01/1921 Fomperron, cote GR 16 P 390143, FFI homologué. Parenté non établie."
+    },
+    "request_method": "GET",
+    "request_params": {}
+  }
+]
