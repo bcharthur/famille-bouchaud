@@ -51,6 +51,16 @@
   ],
   "syscalls": [
     {
+      "comment": "Permit Chromium's chroot syscall inside its own unprivileged user namespace; kernel capability checks still apply; no outer CAP_SYS_CHROOT granted.",
+      "names": [
+        "chroot"
+      ],
+      "action": "SCMP_ACT_ALLOW",
+      "args": [],
+      "includes": {},
+      "excludes": {}
+    },
+    {
       "comment": "Allow create user namespaces",
       "names": [
         "clone",

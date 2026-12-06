@@ -2,7 +2,8 @@
 
 Le navigateur est un service séparé, sans clé Tavily et sans port de contrôle distant.
 Playwright et l'image officielle sont épinglés à 1.64.1. Chromium est lancé en mode
-headless, sandbox activée, avec le profil seccomp officiel Playwright. Si le sandbox
+headless, sandbox activée, avec le profil seccomp Playwright adapté : chroot autorisé par seccomp pour
+le sandbox interne, sans CAP_SYS_CHROOT ni SYS_ADMIN dans le conteneur. Si le sandbox
 ne démarre pas, le service échoue ; ne pas le désactiver pour visiter des sites externes.
 
 Depuis la branche chatgpt/docker-genealogy :
