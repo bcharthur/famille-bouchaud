@@ -214,10 +214,12 @@ AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103 ·
 
 - Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière.
 - Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
-- Lieu de décès probablement La Paragère, lieu-dit de Sanxay (lecture et identification historique à confirmer).
-- Signature probablement Roudier, curé de Sanxay (lecture corroborée par une transcription collaborative d'un autre acte).
+- Lieu de décès : La Paragère, lecture concordante dans les deux exemplaires.
+- Signature : Roudier, curé de Sanxay, lecture concordante dans les deux exemplaires.
 
-**Limites :** Capture du manuscrit conservée. Lecture « La Paragère » et signature « Roudier » probables ; à confronter au second exemplaire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte, le domicile et la propriété foncière ne sont pas établis.
+Second exemplaire : AD86 · Sanxay, Saint-Pierre · collection communale 4338 · BMS 1748–1760 · vue 43/136.
+
+**Limites :** Les deux exemplaires du même acte sont concordants. Le premier est conservé dans le dépôt ; la seconde capture est lue et reste à importer. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.
 
 <a id="piece-b1706-0420"></a>
 

@@ -341,7 +341,7 @@
         "ad86-b1706-0420",
         "ad86-s1751-0511"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, capture conservée dans le dépôt. Identité avec le père de François à recouper ; ni parents ni épouse nommés. Lecture enrichie du 06/12/2026 : décès probablement à La Paragère (Sanxay), signature probablement Roudier, curé de Sanxay. Ces lectures restent à recouper. Aucun domicile certain, aucune propriété ni circonstance de voyage établis.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, capture conservée dans le dépôt. Identité avec le père de François à recouper ; ni parents ni épouse nommés. Lecture enrichie du 06/12/2026 : décès probablement à La Paragère (Sanxay), signature probablement Roudier, curé de Sanxay. Ces lectures restent à recouper. Aucun domicile certain, aucune propriété ni circonstance de voyage établis. Second exemplaire lu le 06/12/2026 (collection communale 4338, vue 43/136) : date, âge, métier, La Paragère et Roudier concordants. Identité avec le père de François non démontrée par les sépultures.",
       "gen": 10,
       "living": false
     },
@@ -3816,7 +3816,7 @@
       "files": [
         "preuves/BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture.png"
       ],
-      "note": "Capture du manuscrit conservée. Lecture « La Paragère » et signature « Roudier » probables ; à confronter au second exemplaire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte, le domicile et la propriété foncière ne sont pas établis. La Paragère est un lieu-dit répertorié à Sanxay, de même que la Grande et la Petite Paragère. Le rapprochement rend cette lecture plausible, mais la graphie du manuscrit et la localisation historique exacte restent à vérifier. Rien ne démontre un décès en voyage ni une propriété foncière de Charles. Une transcription collaborative de l'acte de Jean Roulleau par Robert Sabourault mentionne Roudier, curé de Sanxay : indice corroborant la lecture du nom du prêtre, non confirmation indépendante du présent manuscrit.",
+      "note": "Les deux exemplaires du même acte sont concordants. Le premier est conservé dans le dépôt ; la seconde capture est lue et reste à importer. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.",
       "document_id": "S1751-0511",
       "transcription": {
         "marginal": "E[n]t[errement] / Charle[s] / Bouchaud (lecture proposée)",
@@ -3828,7 +3828,9 @@
           "Roudier (nom du curé)",
           "Date : 1751 selon la lecture initiale et le registre ; Gemini propose « icy »"
         ],
-        "note": "Transcriptions proposées ; les crochets signalent les incertitudes."
+        "note": "Transcriptions proposées ; les crochets signalent les incertitudes.",
+        "compared_reading": "Le onze may 1751 est décédé à la Paragère et a esté inhumé dans le cimetière Charle Bouchaud, métayer, âgé de soixante et seize ans ou environ. Roudier, curé de Sanxay.",
+        "second_marginal": "Abréviation E. ou Ent. (enterrement), Charle Bouchaud ; développement proposé."
       },
       "context_sources": [
         {
@@ -3845,6 +3847,17 @@
           "title": "Jean Roulleau — arbre Robert Sabourault",
           "url": "https://gw.geneanet.org/rsabourault?lang=fr&n=roulleau&oc=4&p=jean",
           "note": "Transcription collaborative mentionnant Roudier, curé de Sanxay."
+        }
+      ],
+      "additional_exemplars": [
+        {
+          "ref": "AD86 · Sanxay, Saint-Pierre · collection communale 4338 · BMS 1748–1760 · vue 43/136",
+          "view": 43,
+          "views": 136,
+          "status": "a_importer",
+          "expected_image": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture-exemplaire-2.png",
+          "expected_pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/complement-vue-43.pdf",
+          "note": "Second exemplaire du même événement ; ne constitue pas un second décès."
         }
       ]
     }
@@ -4278,7 +4291,7 @@
     {
       "date": "1751-05-11",
       "t": "Décès et sépulture de Charles Bouchaud (identité à recouper)",
-      "detail": "Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière. Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675. Lieu de décès probablement La Paragère, lieu-dit de Sanxay (lecture et identification historique à confirmer). Signature probablement Roudier, curé de Sanxay (lecture corroborée par une transcription collaborative d'un autre acte).",
+      "detail": "Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière. Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675. Lieu de décès : La Paragère, lecture concordante dans les deux exemplaires. Signature : Roudier, curé de Sanxay, lecture concordante dans les deux exemplaires.",
       "persons": [
         "charles"
       ],
@@ -4402,7 +4415,7 @@
       "date": "1751-05-11",
       "t": "Sépulture Charles",
       "place": "Sanxay",
-      "detail": "Premier exemplaire conservé (9 E 305 2 1, vue 102/103). Comparer collection communale 4338, BMS 1748–1760, vue 43/136 pour la lecture La Paragère, la signature Roudier et le rapprochement avec le père de François."
+      "detail": "Deux exemplaires lus : 9 E 305 2 1, vue 102/103 et collection communale 4338, vue 43/136. La Paragère et Roudier concordants ; seconde capture à importer. Identité avec le père de François à recouper par mariage et autres actes."
     },
     {
       "id": "T17",
