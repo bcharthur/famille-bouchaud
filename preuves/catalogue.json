@@ -178,17 +178,21 @@
     "facts": [
       "Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière.",
       "Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.",
-      "Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer)."
+      "Lieu de décès probablement La Paragère, lieu-dit de Sanxay (lecture et identification historique à confirmer).",
+      "Signature probablement Roudier, curé de Sanxay (lecture corroborée par une transcription collaborative d'un autre acte)."
     ],
-    "limit": "Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.",
+    "limit": "Capture du manuscrit conservée. Lecture « La Paragère » et signature « Roudier » probables ; à confronter au second exemplaire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte, le domicile et la propriété foncière ne sont pas établis.",
     "transcription": {
-      "marginal": "Charles Bouchaud",
-      "proposed_reading": "Le onze may 1751 est décédé à la [lieu-dit à confirmer] et a esté inhumé dans le cimetière Charles Bouchaud, métayer, âgé de soixante et seize ans ou environ.",
+      "marginal": "E[n]t[errement] / Charle[s] / Bouchaud (lecture proposée)",
+      "provided_by_user_gemini": "Le onze may icy est decedé ala pasagere et a esté inhumé\ndans le cimetiere charle Bouchaud metayer, agé de soixante\net seize ans ou environ. Roudier curé de [...]",
+      "initial_reading": "Le onze may 1751 est décédé à la [lieu-dit à confirmer] et a esté inhumé dans le cimetière Charles Bouchaud, métayer, âgé de soixante et seize ans ou environ.",
+      "proposed_reading": "Le onze may 1751 est décédé à la [Paragère ?] et a esté inhumé dans le cimetière Charle Bouchaud, métayer, âgé de soixante et seize ans ou environ. [Roudier ?], curé de Sanxay.",
       "uncertain": [
-        "Lieu-dit",
-        "Nom du curé (Roudet ?)"
+        "Graphie du lieu-dit : La Paragère ?",
+        "Roudier (nom du curé)",
+        "Date : 1751 selon la lecture initiale et le registre ; Gemini propose « icy »"
       ],
-      "note": "Lecture proposée ; orthographe partiellement modernisée."
+      "note": "Transcriptions proposées ; les crochets signalent les incertitudes."
     },
     "images": [
       {
@@ -199,7 +203,24 @@
     "local": true,
     "status": "original",
     "finalStatus": "original",
-    "pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/dossier.pdf"
+    "pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/dossier.pdf",
+    "context_sources": [
+      {
+        "title": "Lieux-dits de Sanxay (annuaire)",
+        "url": "https://www.annuaire-mairie.fr/rue-sanxay.html",
+        "note": "La Paragère, Grande Paragère, Petite Paragère ; attestation actuelle, non historique."
+      },
+      {
+        "title": "Annuaire des entreprises de Sanxay",
+        "url": "https://www.annuaire-mairie.fr/entreprise-sanxay.html",
+        "note": "Adresse agricole La Paragère ; ne prouve aucun lien familial."
+      },
+      {
+        "title": "Jean Roulleau — arbre Robert Sabourault",
+        "url": "https://gw.geneanet.org/rsabourault?lang=fr&n=roulleau&oc=4&p=jean",
+        "note": "Transcription collaborative mentionnant Roudier, curé de Sanxay."
+      }
+    ]
   },
   {
     "id": "B1706-0420",

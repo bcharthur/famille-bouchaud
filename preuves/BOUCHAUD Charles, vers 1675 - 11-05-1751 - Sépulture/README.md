@@ -12,7 +12,7 @@ Mention marginale : Charles Bouchaud. Signature : [Roudet ?], curé de Sanxay.
 - Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
 - Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).
 
-**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
+**Limites :** Capture du manuscrit conservée. Lecture « La Paragère » et signature « Roudier » probables ; à confronter au second exemplaire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte, le domicile et la propriété foncière ne sont pas établis.
 
 ## Recherche suivante
 
@@ -25,3 +25,25 @@ Mention marginale : Charles Bouchaud. Signature : [Roudet ?], curé de Sanxay.
 [Image originale](acte-sepulture.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [SHA-256](SHA256SUMS.txt)
 
 ![Acte de sépulture](acte-sepulture.png)
+
+## Transcription enrichie — 6 décembre 2026
+
+### Lecture transmise par Arthur (analyse Gemini, non validée)
+
+Mention marginale : E[n]t[errement] / Charle[s] / Bouchaud.
+
+> Le onze may icy est decedé ala pasagere et a esté inhumé
+> dans le cimetiere charle Bouchaud metayer, agé de soixante
+> et seize ans ou environ. Roudier curé de [...]
+
+### Lecture révisée proposée
+
+> Le onze may 1751 est décédé à la [Paragère ?] et a esté inhumé dans le cimetière Charle Bouchaud, métayer, âgé de soixante et seize ans ou environ. [Roudier ?], curé de Sanxay.
+
+### Recoupements
+
+- La Paragère est un lieu-dit répertorié à Sanxay, de même que la Grande et la Petite Paragère. Le rapprochement rend cette lecture plausible, mais la graphie du manuscrit et la localisation historique exacte restent à vérifier. Rien ne démontre un décès en voyage ni une propriété foncière de Charles. [Liste des lieux-dits](https://www.annuaire-mairie.fr/rue-sanxay.html) ; [annuaire agricole](https://www.annuaire-mairie.fr/entreprise-sanxay.html).
+- Une transcription collaborative de l'acte de Jean Roulleau par Robert Sabourault mentionne Roudier, curé de Sanxay : indice corroborant la lecture du nom du prêtre, non confirmation indépendante du présent manuscrit. [Relevé collaboratif](https://gw.geneanet.org/rsabourault?lang=fr&n=roulleau&oc=4&p=jean).
+- « icy » dans la lecture Gemini et « 1751 » dans la lecture initiale : à comparer sur le second exemplaire. La date de travail reste le 11 mai 1751.
+- Le PDF de consultation conserve la lecture initiale ; la transcription textuelle enrichie est la version de référence. Images et PDF inchangés.
+
