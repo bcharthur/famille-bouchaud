@@ -44,3 +44,9 @@ Le catalogue historique comporte 23 dossiers PDF dont P01, P02 et P03 enregistr�
 ## Confidentialité
 
 Ne jamais rendre le dépôt public ni activer un hébergement public : l'arbre contient des informations de personnes vivantes. Ne pas envoyer de secrets ni de documents non communicables. L'historique Git reste conservé pour permettre la restauration ; le nouveau contenu actif ne comporte plus de moteur. Les recherches sont faites au fil des demandes, sans promesse de tâche en arrière-plan.
+
+## Navigation de l'interface
+
+L'accueil présente l'ascendance complète, sur 4, 8 ou 15 générations. Cliquer sur un ancêtre ouvre sa fiche. La bibliothèque PDF propose une recherche et un filtre par qualité de source, des aperçus des images annotées lorsque disponibles et un lecteur PDF avec téléchargement. Les 23 dossiers existants restent différenciés : 3 originaux catalogués, 1 partiel, autres relevés/index/contexte. Aucun document neuf n'est créé pour remplir la galerie.
+
+Sous Windows : `Start-Process .\index.html` depuis le dépôt. Aucun Docker ni serveur.

@@ -12,3 +12,8 @@
 
 - Lecture du texte numérisé de la liste de prisonniers n° 62 et consultation des notices de sépulture d’Aimé Manson ; recensements de Fomperron localisés.
 - [Résultats et limites](2026-12-06-manson-recensements.md). Aucun nouveau PDF original téléchargé ; aucune filiation promue.
+
+## Consolidation de la version documentaire
+
+- Vue d'ascendance multigénération, bibliothèque PDF filtrable, aperçus et lecteur.
+- Aucun changement des faits, aucune nouvelle pièce originale.
