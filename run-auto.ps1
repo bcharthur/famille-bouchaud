@@ -2,7 +2,8 @@ param(
     [ValidateRange(1,30)][int]$Rounds = 20,
     [ValidateRange(1,120)][int]$Budget = 120,
     [switch]$Offline,
-    [switch]$RetryBlocked
+    [switch]$RetryBlocked,
+    [switch]$Vision
 )
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
@@ -49,6 +50,37 @@ if ($LASTEXITCODE -ne 0) { throw 'Le diagnostic OCR a echoue.' }
 $arguments = @('-m','genealogie.auto','--rounds',"$Rounds",'--budget',"$Budget")
 if ($Offline) { $arguments += '--offline' }
 if ($RetryBlocked) { $arguments += '--retry-blocked' }
+if ($Vision) {
+    $env:OLLAMA_NO_CLOUD = '1'
+    $env:OLLAMA_HOST = '127.0.0.1:11434'
+    $ollama = Get-Command ollama.exe -ErrorAction SilentlyContinue
+    if (!$ollama) {
+        $path = Join-Path $env:LOCALAPPDATA 'Programs\Ollama\ollama.exe'
+        if (!(Test-Path $path) -and !$Offline) {
+            & winget install --id Ollama.Ollama -e --accept-package-agreements --accept-source-agreements
+        }
+        if (!(Test-Path $path)) { throw 'Ollama introuvable.' }
+        $env:Path = "$(Split-Path $path);$env:Path"
+        $ollama = Get-Command ollama.exe
+    }
+    try { Invoke-RestMethod 'http://127.0.0.1:11434/api/tags' -TimeoutSec 3 | Out-Null }
+    catch {
+        Start-Process -FilePath $ollama.Source -ArgumentList 'serve' -WindowStyle Hidden
+        $ready = $false
+        for ($i=0; $i -lt 30; $i++) {
+            Start-Sleep -Seconds 1
+            try { Invoke-RestMethod 'http://127.0.0.1:11434/api/tags' -TimeoutSec 3 | Out-Null; $ready=$true; break } catch {}
+        }
+        if (!$ready) { throw 'Serveur Ollama local inaccessible.' }
+    }
+    $models = (Invoke-RestMethod 'http://127.0.0.1:11434/api/tags').models
+    if (!($models.name -contains 'qwen3-vl:8b-instruct')) {
+        if ($Offline) { throw 'Mode hors ligne : modele Ollama absent.' }
+        & $ollama.Source pull qwen3-vl:8b-instruct
+        if ($LASTEXITCODE -ne 0) { throw 'Telechargement du modele impossible.' }
+    }
+    $arguments += '--vision'
+}
 & $python @arguments
 if ($LASTEXITCODE -ne 0) { throw 'Campagne interrompue ; consulter la console et les rapports.' }
 Start-Process (Join-Path $PSScriptRoot 'preuves\moteur\auto.html')
