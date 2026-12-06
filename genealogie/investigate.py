@@ -74,6 +74,14 @@ def targets(tree,report):
         before=len(direct)
         direct.update(r['parent'] for r in tree.get('relations',[]) if r['child'] in direct)
         changed=len(direct)>before
+    # Follow the surname-bearing line first, then other direct ancestors.
+    paternal={tree.get('root','arthur')}
+    while True:
+        before=len(paternal)
+        paternal.update(r['parent'] for r in tree.get('relations',[])
+            if r['child'] in paternal and norm(surname(people[r['parent']]['n'])) in
+               ('bouchaud','bouchault','bouchaut','bouschault','bouschaull','bouchau'))
+        if len(paternal)==before:break
     old={x['id']:x for x in report.get('claims',[])}
     out=[]
     for c in claims_from_tree(tree):
@@ -82,16 +90,17 @@ def targets(tree,report):
         if any(people[i].get('living') or (year_of(people[i].get('b')) or 0)>1926 for i in c['persons']):continue
         if c['initial_status'] in ('documente','prouve','valide_manuellement'):continue
         if old.get(c['id'],{}).get('classification')=='valide_manuellement':continue
-        out.append({**c,'year':y,'commune':p,'generation':min(people[i].get('gen') or 999 for i in c['persons'])})
-    return sorted(out,key=lambda c:(c['kind'] not in ('filiation','mariage'),c['generation'],c['id']))
+        out.append({**c,'year':y,'commune':p,'generation':min(people[i].get('gen') or 999 for i in c['persons']),'paternal':any(i in paternal for i in c['persons'])})
+    return sorted(out,key=lambda c:(not c['paternal'],c['kind'] not in ('filiation','mariage'),c['generation'],c['id']))
 
 def queries(c):
     """Deux recherches nominatives et une recherche du registre, indépendamment de l'indexation."""
     n=full_name(c['names'][0]);p=c['commune'];y=c['year'];k=c['kind']
     event={'filiation':'naissance baptême','naissance':'naissance baptême','mariage':'mariage','deces':'décès sépulture'}[k]
     names=' '.join(dict.fromkeys(surname(x) for x in c['names']))
-    yield f'"{n}" "{p}" {y} {event} archives acte numérisé'
-    yield f'"{names}" "{p}" {y} {event} généalogie registre cote'
+    date=c['date'] if exact_dates(c['date']) else str(y)
+    yield f'"{n}" "{p}" {date} {event} archives acte numérisé'
+    yield f'{names} "{p}" {y} {event} généalogie registre cote'
     yield f'"{p}" {y} {event} registre {"paroissial" if y<1793 else "état civil"} archives Deux-Sèvres Vienne'
     if k=='filiation' and 1836<=y<=1906:
         census=next((v for v in (1836,1841,1846,1851,1856,1861,1866,1872,1876,1881,1886,1891,1896,1901,1906) if v>=y),None)
@@ -333,6 +342,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     hashes=prior_hashes(root);fetcher=Fetcher()
     month=now()[:7];api_count=0;page_budget=32
     if retry_blocked:
+        state['queries']={k:v for k,v in state['queries'].items() if v.get('status')=='done'}
         for t in state['links'].values():
             if t['status']=='blocked':t['status']='pending'
     def persist():
@@ -392,18 +402,25 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
         progressed=False
         if not offline and api_count<budget and state['monthly'].get(month,0)<800:
             job=None
-            # One query per target before broadening; prioritize register retrieval.
-            for variant in (0,2,1,3,4,5):
-                for c in cs:
-                    qs=list(queries(c))
+            # Finish a concrete research target before wandering to a distant branch.
+            # Identical requests are not billed again; cached results can serve several assertions.
+            for c in cs:
+                qs=list(queries(c))
+                for variant in (0,2,1,3,4,5):
                     if variant>=len(qs):continue
-                    q=qs[variant];qid=sha((c['id']+'|'+q).encode())[:24]
+                    q=qs[variant];qid=sha(q.encode())[:24]
                     if qid not in state['queries']:job=(qid,q,c);break
+                    old=state['queries'][qid]
+                    if old.get('status')=='done' and c['id'] not in old.get('claims',[]):
+                        old.setdefault('claims',[]).append(c['id'])
+                        for h in old.get('results',[]):
+                            score=rank(h,c)
+                            if score and allowed(h['url']):enqueue(state,{**h,'score':score},c,0)
                 if job:break
             if job:
                 qid,q,c=job;api_count+=1
                 state['monthly'][month]=state['monthly'].get(month,0)+1
-                state['queries'][qid]={'query':q,'claim':c['id'],'status':'started'};persist()
+                state['queries'][qid]={'query':q,'claims':[c['id']],'status':'started'};persist()
                 print('Recherche Internet :',q,flush=True)
                 try:
                     hits=search_web(q,key)
@@ -414,6 +431,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
                         if allowed(h['url']):enqueue(state,{**h,'score':score},c,0)
                     state['queries'][qid]['status']='done'
                     state['queries'][qid]['hits']=len(hits)
+                    state['queries'][qid]['results']=hits
                     state['queries'][qid]['pertinents']=sum(s>0 for s,h in selected)
                 except Exception as e:
                     error('Recherche web',e);state['queries'][qid]['status']='error'
