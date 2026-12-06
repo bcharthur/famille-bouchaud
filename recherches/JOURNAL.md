@@ -7,3 +7,8 @@
 - Trois contrats Pélisson (1809 et 1813) repérés dans des relevés : minute originale non obtenue. Cote de table 19 J 157, pas cote de minute.
 - Les références de registres déjà relevées sont sauvegardées dans `references-registres.json`.
 - Aucun nouvel acte original acquis. Anciennes qualifications à relire sur les pièces lorsque nécessaire.
+
+## 6 décembre 2026 — recherches complémentaires
+
+- Lecture du texte numérisé de la liste de prisonniers n° 62 et consultation des notices de sépulture d’Aimé Manson ; recensements de Fomperron localisés.
+- [Résultats et limites](2026-12-06-manson-recensements.md). Aucun nouveau PDF original téléchargé ; aucune filiation promue.

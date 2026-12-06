@@ -1128,7 +1128,8 @@
         "marg",
         "louiswar",
         "louismil",
-        "preuveP21"
+        "preuveP21",
+        "louiswar62-bnf"
       ],
       "note": "Prisonnier de guerre, Stalag XX-A, liste 1941 ; identité et parenté à confirmer par acte.",
       "gen": null,
@@ -1158,7 +1159,9 @@
       "src": [
         "marg",
         "aim",
-        "aim2"
+        "aim2",
+        "aime-sepulture-1064438",
+        "aime-mplf-2806117"
       ],
       "note": "Mort pour la France, 41e RI, matricule 1104, suites de blessures. Parenté probable, à contrôler.",
       "gen": null,
@@ -3235,6 +3238,33 @@
         "dossiers/P23.pdf"
       ],
       "note": "Mariages paroissiaux relevés dès 1671 ; contrats de mariage dès 1654. Notaires : Jean Coyreau, René Roger et Vadier. Limites : Un catalogue de fonds n’est pas une preuve de parenté ; consulter les actes nominatifs."
+    },
+    {
+      "id": "louiswar62-bnf",
+      "t": "Liste officielle n° 62 — Louis Manson (texte numérisé)",
+      "type": "original référencé, lecture OCR non contrôlée visuellement",
+      "ref": "11 janvier 1941, n° 62, page 44 indiquée par la référence antérieure",
+      "url": "https://filedn.eu/likobqdQTE4BF0rrftNTCSR/Genea/Doc/Liste_allemande_des_prisonniers_fran%C3%A7ais%20en%20allemangne.pdf",
+      "files": [],
+      "note": "Texte numérisé consulté le 06/12/2026 : Manson (Louis), 10-8-13, Pomperron, 2e cl., 96e G.R. St. XX A. Date concordante avec l'arbre. Pomperron est la graphie du texte extrait, probablement Fomperron. Image non vérifiée et téléchargement impossible ; pas de PDF local."
+    },
+    {
+      "id": "aime-sepulture-1064438",
+      "t": "Aimé Clément Manson — notice de sépulture de guerre",
+      "type": "index",
+      "ref": "GénéaFrance, données Mémoire des Hommes, identifiant 1064438",
+      "url": "https://geneafrance.net/france/mplf/?mplf=1064438",
+      "files": [],
+      "note": "Carré militaire de Saint-Martin-d'Ablois, mention Mort pour la France ; naissance et décès concordants avec la notice 2806117. Matricule indiqué 22402 dans la notice de sépulture ; ne pas assimiler au matricule de recrutement 1104. Pas de photographie ni d'acte original."
+    },
+    {
+      "id": "aime-mplf-2806117",
+      "t": "Aimé Clément Manson — index de la fiche militaire",
+      "type": "index",
+      "ref": "GénéaFrance, notice 2806117",
+      "url": "https://geneafrance.net/france/mplf/?mplf=2806117",
+      "files": [],
+      "note": "Né 10/12/1898 Vasles, décédé 21/07/1918 Saint-Martin-d'Ablois, classe 1918, matricule recrutement 1104, Poitiers. Notice officielle liée mais inaccessible lors de la consultation."
     }
   ],
   "events": [
@@ -3884,6 +3914,40 @@
       "proofs": [
         "P21"
       ]
+    },
+    {
+      "person": "louis1913",
+      "kind": "militaire",
+      "value": "Mention nominative dans la liste du 11 janvier 1941 : 2e classe, 96e G.R., Stalag XX-A",
+      "status": "corrobore",
+      "proofs": [],
+      "src": [
+        "louiswar62-bnf"
+      ],
+      "note": "Date 10/08/1913 concordante ; lecture du texte numérisé, scan original non vérifié. Aucun PDF local."
+    },
+    {
+      "person": "aime",
+      "kind": "militaire",
+      "value": "Mort pour la France ; classe 1918, matricule de recrutement 1104",
+      "status": "corrobore",
+      "proofs": [],
+      "src": [
+        "aime-mplf-2806117"
+      ],
+      "note": "Index, fiche originale inaccessible."
+    },
+    {
+      "person": "aime",
+      "kind": "deces",
+      "value": "21 juillet 1918, Saint-Martin-d’Ablois ; carré militaire de la commune",
+      "status": "corrobore",
+      "proofs": [],
+      "src": [
+        "aime-sepulture-1064438",
+        "aime-mplf-2806117"
+      ],
+      "note": "Notices dérivées de Mémoire des Hommes ; parenté non démontrée."
     }
   ]
 }
