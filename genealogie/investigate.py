@@ -1,0 +1,439 @@
+"""Recherche WEB de pièces nouvelles. Aucun balayage des images historiques du dépôt."""
+from __future__ import annotations
+import argparse, base64, json, os, re, time, urllib.robotparser
+from collections import Counter
+from html import escape
+from pathlib import Path
+from urllib.parse import urlparse, urljoin, urldefrag
+import requests
+import pymupdf
+from PIL import Image
+from bs4 import BeautifulSoup
+from .model import claims_from_tree, read_json, write_json, norm, sha, now, year_of, exact_dates, name_match, name_tokens, inside
+from .extract import extract, unit
+from .report import annotated
+from .auto import campaign_lock
+from .vision import request as local_request, MODEL, views, PROMPT
+
+ARCHIVE_HOSTS={
+ 'francearchives.gouv.fr','www.francearchives.gouv.fr','archives-deux-sevres-vienne.fr',
+ 'www.archives-deux-sevres-vienne.fr','gallica.bnf.fr','catalogue.bnf.fr',
+ 'archivesetmanuscrits.bnf.fr','relevesdu79.fr','www.relevesdu79.fr','www.genea86.org',
+ 'www.genea79.fr','genea79.wordpress.com','memoiredelouin.fr','www.memoiredelouin.fr',
+ 'www.memoiredeshommes.sga.defense.gouv.fr','memoiredeshommes.defense.gouv.fr',
+ 'www.museedelaresistanceenligne.org','www.archives-nationales.culture.gouv.fr',
+ 'archive.org','www.archive.org','commons.wikimedia.org','upload.wikimedia.org'}
+BIN={'.pdf','.jpg','.jpeg','.png','.tif','.tiff','.webp'}
+RECORD=r'naiss|baptem|mariag|union|deces|sepultur|etat civil|paroiss|recensement|matricul|contingent|succession|notair|contrat|registre|inventaire'
+EVENT={'naissance':'naissance baptême','filiation':'naissance baptême filiation',
+       'mariage':'mariage contrat de mariage','deces':'décès sépulture succession'}
+MAX_BYTES=40*1024*1024
+
+def public_url(url):
+    try:
+        p=urlparse(url)
+        return bool(p.scheme=='https' and p.hostname and not p.username and not p.password and p.port in (None,443))
+    except ValueError:return False
+
+def allowed(url):
+    if not public_url(url):return False
+    h=urlparse(url).hostname
+    return h in ARCHIVE_HOSTS or bool(re.fullmatch(r'ia\d+\.us\.archive\.org',h))
+
+def clean_url(url):
+    return urldefrag(url)[0]
+
+def doc_type(raw):
+    if raw.startswith(b'%PDF-'):return '.pdf'
+    if raw.startswith(b'\xff\xd8\xff'):return '.jpg'
+    if raw.startswith(b'\x89PNG\r\n\x1a\n'):return '.png'
+    if raw.startswith((b'II*\x00',b'MM\x00*')):return '.tif'
+    if raw.startswith(b'RIFF') and raw[8:12]==b'WEBP':return '.webp'
+    return None
+
+def surname(name):
+    parts=name.split(' / ')
+    complete=max(parts,key=lambda p:len(p.split()))
+    return complete.split()[-1]
+
+def place_of(c):
+    p=re.split(r'[;,(/]',c.get('place') or '')[0].strip()
+    return p if 2<len(p)<55 else ''
+
+def targets(tree,report):
+    """Ancêtres directs uniquement, avec événement ancien, commune et année.
+    Un décès/naissance récent ou une personne vivante n'est pas envoyé au moteur web."""
+    people={p['id']:p for p in tree['people']}
+    direct={tree.get('root','arthur')};changed=True
+    while changed:
+        before=len(direct)
+        direct.update(r['parent'] for r in tree.get('relations',[]) if r['child'] in direct)
+        changed=len(direct)>before
+    old={x['id']:x for x in report.get('claims',[])}
+    out=[]
+    for c in claims_from_tree(tree):
+        y=year_of(c['date']);p=place_of(c)
+        if not y or y>1926 or not p or not all(i in direct for i in c['persons']):continue
+        if any(people[i].get('living') or (year_of(people[i].get('b')) or 0)>1926 for i in c['persons']):continue
+        if c['initial_status'] in ('documente','prouve','valide_manuellement'):continue
+        if old.get(c['id'],{}).get('classification')=='valide_manuellement':continue
+        out.append({**c,'year':y,'commune':p,'generation':min(people[i].get('gen') or 999 for i in c['persons'])})
+    return sorted(out,key=lambda c:(c['kind'] not in ('filiation','mariage'),c['generation'],c['id']))
+
+def queries(c):
+    """Deux recherches nominatives et une recherche du registre, indépendamment de l'indexation."""
+    n=c['names'][0].split(' / ')[0];p=c['commune'];y=c['year'];k=c['kind']
+    event={'filiation':'naissance baptême','naissance':'naissance baptême','mariage':'mariage','deces':'décès sépulture'}[k]
+    names=' '.join(surname(x) for x in c['names'])
+    yield f'"{n}" "{p}" {y} {event} archives acte numérisé'
+    yield f'"{names}" "{p}" {y} {event} généalogie registre cote'
+    yield f'"{p}" {y} {event} registre {"paroissial" if y<1793 else "état civil"} archives Deux-Sèvres Vienne'
+    if k=='filiation' and y>=1836:
+        yield f'"{p}" recensement {min(1906, ((y+4)//5)*5+1)} archives population'
+    if k=='filiation' and 1850<=y<=1906:
+        yield f'"{surname(n)}" "{p}" {y+20} matricule recrutement militaire Deux-Sèvres'
+    if surname(n).casefold()=='bouchaud' and y<1800:
+        yield f'Bouchault "{p}" {y} {event} registre paroissial'
+
+def search_web(query,key):
+    """API de recherche web réelle. Aucun résultat n'est généré par le LLM."""
+    with requests.Session() as s:
+        s.trust_env=False
+        with s.post('https://api.tavily.com/search',headers={'Authorization':'Bearer '+key},
+            json={'query':query,'search_depth':'basic','max_results':8,'include_answer':False,
+                  'include_raw_content':False,'auto_parameters':False},timeout=(8,45),allow_redirects=False) as r:
+            if r.status_code!=200:raise RuntimeError('Tavily HTTP '+str(r.status_code))
+            data=r.json()
+    return [{'url':clean_url(x['url']),'title':str(x.get('title',''))[:500],
+             'excerpt':str(x.get('content',''))[:1500]} for x in data.get('results',[]) if public_url(x.get('url',''))]
+
+def rank(hit,c):
+    """Aucun point pour le seul patronyme. Un registre non indexé peut être pertinent."""
+    t=norm(hit.get('title','')+' '+hit.get('excerpt',''));title=norm(hit.get('title',''))
+    place=norm(c['commune']);y=c['year']
+    if not re.search(RECORD,t):return 0
+    has_place=bool(re.search(r'\b'+re.escape(place)+r'\b',t))
+    yrs=[int(v) for v in re.findall(r'\b(?:1[5-9]\d{2}|19\d{2}|20[012]\d)\b',t)]
+    range_ok=any(a<=y<=b and b-a<=120 for a,b in zip(yrs,yrs[1:]))
+    date_ok=y in yrs or range_ok
+    if 'recensement' in t:date_ok=any(y<=v<=y+18 for v in yrs)
+    if 'matricul' in t or 'contingent' in t:date_ok=any(abs(v-y-20)<=2 for v in yrs)
+    named=any(name_match(n,t) for n in c['names'])
+    if not ((has_place and date_ok) or (named and (has_place or date_ok))):return 0
+    score=3*has_place+3*date_ok+4*named+2*bool(re.search(RECORD,title))
+    if Path(urlparse(hit['url']).path).suffix.lower() in BIN:score+=3
+    if allowed(hit['url']):score+=2
+    return score
+
+class Fetcher:
+    """Navigation HTTPS vers sources institutionnelles connues, sans login ni contournement."""
+    def __init__(self):
+        self.session=requests.Session();self.session.trust_env=False
+        self.session.headers['User-Agent']='FamilleBouchaudRecherche/2.0 (recherche privee, limites strictes)'
+        self.calls=0;self.total=0;self.last=0;self.robots={};self.blocked=set()
+    def raw(self,url):
+        if not allowed(url):raise PermissionError('Hôte non autorisé')
+        h=urlparse(url).hostname
+        if h in self.blocked:raise PermissionError('Hôte refusé pendant cette campagne')
+        if self.calls>=120 or self.total>=160*1024*1024:raise RuntimeError('Budget réseau atteint')
+        time.sleep(max(0,1.5-(time.monotonic()-self.last)));self.last=time.monotonic();self.calls+=1
+        with self.session.get(url,timeout=(8,35),stream=True,allow_redirects=False) as r:
+            if r.status_code in (401,403,429):
+                self.blocked.add(h);raise PermissionError('HTTP '+str(r.status_code))
+            if r.is_redirect:return None,'',urljoin(url,r.headers['Location']),r.status_code
+            if r.status_code==404:return b'','',url,404
+            r.raise_for_status()
+            size=int(r.headers.get('Content-Length') or 0)
+            if size>MAX_BYTES:raise ValueError('Document supérieur à 40 Mio')
+            data=bytearray()
+            for chunk in r.iter_content(65536):
+                data.extend(chunk);self.total+=len(chunk)
+                if len(data)>MAX_BYTES or self.total>160*1024*1024:raise RuntimeError('Budget téléchargement atteint')
+            return bytes(data),r.headers.get('Content-Type',''),r.url,r.status_code
+    def check_robots(self,url):
+        p=urlparse(url);host=p.hostname
+        if host not in self.robots:
+            raw,ct,final,status=self.raw('https://'+host+'/robots.txt')
+            if status==404:lines=['User-agent: *','Disallow:']
+            elif status==200 and raw is not None and 'html' not in ct.lower():lines=raw.decode('utf-8','replace').splitlines()
+            else:raise PermissionError('robots.txt non vérifiable')
+            rp=urllib.robotparser.RobotFileParser();rp.parse(lines);self.robots[host]=rp
+        if not self.robots[host].can_fetch(self.session.headers['User-Agent'],url):raise PermissionError('robots.txt refuse cette ressource')
+    def fetch(self,url):
+        for _ in range(5):
+            if not allowed(url):raise PermissionError('Lien externe non autorisé pour collecte automatique')
+            self.check_robots(url)
+            raw,ct,final,status=self.raw(url)
+            if raw is None:url=final;continue
+            if status==404:raise FileNotFoundError('HTTP 404')
+            if not raw:raise ValueError('Réponse vide')
+            return raw,ct,final
+        raise ValueError('Trop de redirections')
+
+def links_from_html(raw,url,c):
+    soup=BeautifulSoup(raw,'html.parser')
+    text=norm(soup.get_text(' ',strip=True)[:3500])
+    if re.search(r'access denied|captcha|just a moment|oh noes|requires js enabled and cookies|verifiez que vous etes humain',text):
+        raise PermissionError('Page de protection, aucun contournement')
+    found={}
+    for a in soup.select('a[href],link[href]'):
+        u=clean_url(urljoin(url,a['href']));p=urlparse(u)
+        if not public_url(u) or u==url:continue
+        if p.hostname in ('www.geneanet.org','gw.geneanet.org','geneanet.org'):continue
+        label=' '.join(a.get_text(' ',strip=True).split())
+        context=' '.join(a.parent.get_text(' ',strip=True).split())[:400] if a.parent else ''
+        binary=Path(p.path).suffix.lower() in BIN
+        manifest='manifest' in p.path.lower() and ('iiif' in p.path.lower() or p.path.endswith('.json'))
+        record=bool(re.search(r'/(?:facomponent|findingaid|notice|ark:|archives|document)/',p.path))
+        if not (binary or manifest or record):continue
+        hit={'url':u,'title':label or 'Lien documentaire','excerpt':context}
+        # A link inherits the register context, not arbitrary unrelated image tags.
+        if (binary or manifest) and (a.has_attr('download') or re.search(r'telecharg|pdf|registre|acte|image|fac.simile',norm(label+' '+p.path))):
+            hit['excerpt']+=' '+c['commune']+' '+str(c['year'])+' registre'
+        score=rank(hit,c)
+        if score:found[u]={**hit,'score':score,'via':url}
+    return sorted(found.values(),key=lambda x:-x['score'])[:20]
+
+def iiif_links(data,url):
+    rights=json.dumps(data.get('rights',data.get('license','')),ensure_ascii=False).lower()
+    if not any(x in rights for x in ('publicdomain','creativecommons.org/licenses/','domaine public')):
+        raise PermissionError('Droits IIIF non explicites : notice seulement')
+    canvases=data.get('items') or (data.get('sequences') or [{}])[0].get('canvases',[])
+    out=[]
+    for i,canvas in enumerate(canvases[:300],1):
+        for page in canvas.get('items',[]):
+            for a in page.get('items',[]):
+                b=a.get('body',{})
+                if isinstance(b,dict) and b.get('type')=='Image' and public_url(b.get('id','')):
+                    out.append({'url':b['id'],'title':f'Vue {i}','via':url,'page_hint':i,'score':20})
+        for a in canvas.get('images',[]):
+            b=a.get('resource',{});u=b.get('@id','')
+            if public_url(u):out.append({'url':u,'title':f'Vue {i}','via':url,'page_hint':i,'score':20})
+    return out
+
+def save_asset(root,state,old_hashes,raw,url,hit,c):
+    ext=doc_type(raw)
+    if not ext:raise ValueError('Ce fichier ne contient ni PDF ni image')
+    h=sha(raw)
+    if h in old_hashes:return None
+    if h in state['assets']:return state['assets'][h]
+    path=root/'preuves/investigation/documents'/(h[:24]+ext);path.parent.mkdir(parents=True,exist_ok=True)
+    tmp=path.with_suffix('.part');tmp.write_bytes(raw)
+    try:
+        if ext=='.pdf':
+            with pymupdf.open(stream=raw,filetype='pdf') as d:
+                if d.needs_pass or len(d)==0:raise ValueError('PDF inaccessible ou vide')
+                count=len(d)
+        else:
+            with Image.open(tmp) as img:
+                if img.width<500 or img.height<500:raise ValueError('Image trop petite, probablement vignette')
+                img.verify()
+            count=1
+        tmp.replace(path)
+    finally:tmp.unlink(missing_ok=True)
+    asset={'id':h[:24],'sha256':h,'path':path.relative_to(root).as_posix(),'url':url,
+           'via':hit.get('via',url),'title':hit.get('title',''),'kind':'inconnu',
+           'group':'web:'+urlparse(url).hostname+':'+hit.get('via',url),'pages':count,'retrieved':now()}
+    state['assets'][h]=asset
+    return asset
+
+def read_page(root,asset,page,use_vision):
+    base=root/'preuves/investigation/lectures';cache=base/(asset['id']+'-'+str(page)+'.json')
+    cached=read_json(cache)
+    if cached and (not use_vision or cached.get('vision_attempted')):return cached
+    path=inside(root,asset['path'])
+    if sha(path.read_bytes())!=asset['sha256']:raise ValueError('Empreinte modifiée')
+    units,errors=extract(path,max_pages=1,selected_pages=[page],timeout=60)
+    data={'units':units,'errors':errors,'vision_attempted':False}
+    if use_vision:
+        try:
+            with requests.Session() as s:
+                s.trust_env=False
+                for _,raw in views(path,[page]):
+                    resp=local_request(s,'/api/chat',json={'model':MODEL,'stream':False,'format':'json','options':{'temperature':0,'num_predict':3000},'messages':[{'role':'user','content':PROMPT,'images':[base64.b64encode(raw).decode()]}]})
+                    t=json.loads(resp['message']['content'])['texte']
+                    if isinstance(t,str) and t.strip():data['units'].append(unit(page,t[:20000],'vision_locale'))
+                    data['vision_attempted']=True
+        except Exception as e:data['errors'].append('Vision : '+str(e))
+    write_json(cache,data)
+    return data
+
+def qualify(c,u):
+    """Noms, rôle, date et extrait ancré ; la lecture automatique reste une hypothèse."""
+    text=u.get('text','');n=norm(text)
+    if not name_match(c['names'][0],text):return None
+    event={'naissance':r'\b(ne|nee|naissance|baptise|baptisee|bapteme)\b',
+           'filiation':r'\b(fils|fille|enfant|pere|mere)\b',
+           'mariage':r'\b(mariage|maries|marie|epoux|epouse)\b',
+           'deces':r'\b(decede|decedee|deces|mort|morte|sepulture)\b'}[c['kind']]
+    if not re.search(event,n):return None
+    names_ok=all(name_match(x,text) for x in c['names'])
+    if c['kind'] in ('filiation','mariage') and not names_ok:return None
+    date_ok=bool(exact_dates(c['date']) & exact_dates(text))
+    year_ok=str(c['year']) in n.split()
+    if not(date_ok or year_ok):return None
+    if c['kind']=='filiation' and name_tokens(c['names'][0])==name_tokens(c['names'][1]):
+        if n.split().count(name_tokens(c['names'][0])[0])<2:return None
+    # Keep a bounded original excerpt; do not generate or "complete" a quotation.
+    words=text.splitlines()
+    for i,line in enumerate(words):
+        nearby='\n'.join(words[max(0,i-3):i+5])
+        if name_match(c['names'][0],nearby) and all(name_match(x,nearby) for x in c['names']) and re.search(event,norm(nearby)):
+            if str(c['year']) in norm(nearby).split() or exact_dates(c['date']) & exact_dates(nearby):
+                return {'status':'candidat_a_verifier','excerpt':nearby[:1500],'date_exacte':date_ok,'method':u['method'],'page':u['page']}
+    return None
+
+def report(root,state):
+    base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
+    counts={'recherches':len(state['queries']),'notices':len(state['notices']),
+      'nouveaux_pdf_images':len(state['assets']),'pieces_avec_candidat':len({m['sha256'] for m in state['matches'].values()}),
+      'candidats':len(state['matches']),'incidents':len(state['errors']),'liens_en_attente':sum(x['status']=='pending' for x in state['links'].values())}
+    write_json(base/'resultats.json',{'counts':counts,**state})
+    def e(v):return escape(str(v),quote=True)
+    def rel(p):return os.path.relpath(root/p,base).replace('\\','/')
+    matches=''.join('<article><h3>'+e(m['claim'])+'</h3><p>'+e(m['method'])+' · vue '+e(m['page'])+' · à vérifier</p><pre>'+e(m['excerpt'])+'</pre><a href="'+e(rel(m['path']))+'">Scan original local</a> · <a href="'+e(m['url'])+'">Source en ligne</a>'+(' · <a href="'+e(rel(m['annotation']))+'">PDF surligné</a>' if m.get('annotation') else '')+'</article>' for m in state['matches'].values())
+    assets=''.join('<li><a href="'+e(rel(a['path']))+'">'+e(a['title'] or a['id'])+'</a> · '+e(a['pages'])+' page(s) · <a href="'+e(a['url'])+'">provenance</a></li>' for a in state['assets'].values())
+    notices=''.join('<li><a href="'+e(x['url'])+'">'+e(x.get('title',''))+'</a> — '+e(x.get('status','notice'))+'</li>' for x in state['notices'].values())
+    errors=''.join('<li>'+e(x['source'])+' : '+e(x['error'])+'</li>' for x in state['errors'][-200:])
+    (base/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Investigation documentaire</title><style>body{font:16px system-ui;max-width:1100px;margin:2em auto}article{border:1px solid #bbb;padding:1em;margin:1em 0}pre{white-space:pre-wrap}</style><h1>Nouvelles pièces recherchées sur Internet</h1><p>'+e(counts)+'</p><p>Un candidat n’est pas une preuve validée. Les notices HTML ne sont pas des pièces.</p><h2>Candidats documentaires</h2>'+ (matches or '<p>Aucun candidat nouveau pour le moment.</p>')+'<h2>Nouveaux scans et PDF (y compris non pertinents)</h2><ul>'+assets+'</ul><h2>Notices et liens repérés</h2><ul>'+notices+'</ul><h2>Incidents et limites</h2><ul>'+errors+'</ul>',encoding='utf-8')
+    return counts
+
+def prior_hashes(root):
+    cfg=read_json(root/'config/sources.json',{}) or {}
+    manifest=read_json(root/'preuves/moteur/manifest.json',{}) or {}
+    out=set()
+    for s in list(manifest.values())+cfg.get('local_sources',[]):
+        try:
+            p=inside(root,s['path'])
+            if p.is_file():out.add(sha(p.read_bytes()))
+        except (OSError,ValueError,KeyError):pass
+    return out
+
+def enqueue(state,hit,c,depth):
+    ident=sha((c['id']+'|'+hit['url']).encode())[:24]
+    if ident not in state['links']:
+        state['links'][ident]={**hit,'claim':c['id'],'depth':depth,'status':'pending','next_page':1}
+    return ident
+
+def campaign(root,rounds,budget,offline,vision,retry_blocked):
+    base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
+    sp=base/'state.json'
+    state=read_json(sp,{'queries':{},'links':{},'assets':{},'matches':{},'notices':{},'errors':[],'monthly':{}})
+    tree=read_json(root/'data/genealogie.json');old_report=read_json(root/'preuves/moteur/resultats.json',{}) or {}
+    cs=targets(tree,old_report);by={c['id']:c for c in cs}
+    print('Investigation Web :',len(cs),'actes historiques prioritaires ; aucun OCR des anciens fichiers.',flush=True)
+    key=os.environ.get('TAVILY_API_KEY','').strip()
+    if not offline and not key:raise ValueError('TAVILY_API_KEY absent : moteur de recherche web non connecté. Aucun faux résultat généré.')
+    hashes=prior_hashes(root);fetcher=Fetcher()
+    month=now()[:7];api_count=0;page_budget=32
+    if retry_blocked:
+        for t in state['links'].values():
+            if t['status']=='blocked':t['status']='pending'
+    def persist():
+        write_json(sp,state);report(root,state)
+    def error(source,err):
+        state['errors'].append({'source':source,'error':str(err)[:900],'at':now()})
+    def process(t):
+        nonlocal page_budget
+        c=by.get(t['claim'])
+        if not c:t['status']='obsolete';return
+        if t.get('asset'):
+            a=state['assets'][t['asset']]
+        else:
+            if offline:return
+            if not allowed(t['url']):
+                t['status']='notice_externe';return
+            raw,ct,final=fetcher.fetch(t['url'])
+            if doc_type(raw):
+                a=save_asset(root,state,hashes,raw,final,t,c)
+                if a is None:t['status']='doublon_ancien';return
+                t['asset']=a['sha256'];persist()
+                print('Nouveau document:',a['path'],flush=True)
+            else:
+                if 'json' in ct.lower() or raw.lstrip().startswith(b'{'):
+                    hits=iiif_links(json.loads(raw),final)
+                elif 'html' in ct.lower() or raw.lstrip().startswith(b'<'):
+                    hits=links_from_html(raw,final,c)
+                else:raise ValueError('Ressource non documentaire')
+                state['notices'][t['url']]={'url':t['url'],'title':t.get('title',''),'status':'notice suivie'}
+                if t['depth']<3:
+                    for h in hits:enqueue(state,h,c,t['depth']+1)
+                t['status']='notice_suivie' if hits else 'notice_sans_document'
+                return
+        while t['next_page']<=a['pages'] and page_budget>0:
+            page=t['next_page'];page_budget-=1
+            print('Lire uniquement nouvelle pièce',a['id'],'page',page,'/',a['pages'],flush=True)
+            data=read_page(root,a,page,vision)
+            for err in data['errors']:error(a['path'],err)
+            for u in data['units']:
+                m=qualify(c,u)
+                if not m:continue
+                mid=sha((c['id']+'|'+a['sha256']+'|'+str(page)).encode())[:24]
+                if mid in state['matches']:continue
+                m.update({'id':mid,'claim':c['id'],'sha256':a['sha256'],'path':a['path'],'url':a['url']})
+                if u.get('boxes'):
+                    try:
+                        annot=annotated(root,a,u,m,c)
+                        if annot:m['annotation']=annot
+                    except Exception as e:error(a['path'],e)
+                state['matches'][mid]=m
+                print('CANDIDAT NOUVEAU:',c['id'],a['path'],flush=True)
+            t['next_page']+=1;persist()
+            # Interleave large registers; continue from last page on next turn.
+            if t['next_page']%5==1:break
+        if t['next_page']>a['pages']:t['status']='analyse'
+    for _ in range(rounds):
+        progressed=False
+        if not offline and api_count<budget and state['monthly'].get(month,0)<800:
+            job=None
+            # One query per target before broadening; prioritize register retrieval.
+            for variant in (0,2,1,3,4,5):
+                for c in cs:
+                    qs=list(queries(c))
+                    if variant>=len(qs):continue
+                    q=qs[variant];qid=sha((c['id']+'|'+q).encode())[:24]
+                    if qid not in state['queries']:job=(qid,q,c);break
+                if job:break
+            if job:
+                qid,q,c=job;api_count+=1
+                state['monthly'][month]=state['monthly'].get(month,0)+1
+                state['queries'][qid]={'query':q,'claim':c['id'],'status':'started'};persist()
+                print('Recherche Internet :',q,flush=True)
+                try:
+                    hits=search_web(q,key)
+                    selected=sorted(((rank(h,c),h) for h in hits),key=lambda x:-x[0])
+                    for score,h in selected:
+                        if not score:continue
+                        state['notices'][h['url']]={**h,'status':'piste web'}
+                        if allowed(h['url']):enqueue(state,{**h,'score':score},c,0)
+                    state['queries'][qid]['status']='done'
+                    state['queries'][qid]['hits']=len(hits)
+                    state['queries'][qid]['pertinents']=sum(s>0 for s,h in selected)
+                except Exception as e:
+                    error('Recherche web',e);state['queries'][qid]['status']='error'
+                    # Do not burn the remaining search quota after a provider failure.
+                    budget=api_count
+                persist();progressed=True
+        pending=sorted((t for t in state['links'].values() if t['status']=='pending' and (not offline or t.get('asset'))),key=lambda t:(not bool(t.get('asset')),-t.get('score',0)))
+        for t in pending[:6]:
+            if fetcher.calls>=120 or page_budget<=0:break
+            try:process(t)
+            except PermissionError as e:t['status']='blocked';error(t['url'],e)
+            except Exception as e:t['status']='error';error(t['url'],e)
+            persist();progressed=True
+        if not progressed or page_budget<=0 or fetcher.calls>=120:break
+    print(json.dumps(report(root,state),ensure_ascii=False,indent=2))
+    print('Rapport :',base/'index.html')
+
+def main(argv=None):
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',default='.')
+    p.add_argument('--rounds',type=int,default=20);p.add_argument('--budget',type=int,default=24)
+    p.add_argument('--offline',action='store_true');p.add_argument('--vision',action='store_true')
+    p.add_argument('--retry-blocked',action='store_true');a=p.parse_args(argv)
+    if not 1<=a.rounds<=30 or not 1<=a.budget<=120:p.error('Budget hors limites')
+    root=Path(a.root).resolve()
+    try:
+        with campaign_lock(root):campaign(root,a.rounds,a.budget,a.offline,a.vision,a.retry_blocked)
+    except (ValueError,BlockingIOError) as e:p.error(str(e))
+    return 0
+if __name__=='__main__':raise SystemExit(main())
