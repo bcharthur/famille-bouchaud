@@ -1,72 +1,85 @@
-# Campagne autonome (v2 expérimentale)
+# Investigation Web — mode par défaut
+
+Objectif : trouver de nouvelles pièces, pas retraiter le corpus historique ni gonfler
+un compteur avec des pages de recherche.
 
 Depuis PowerShell à la racine du dépôt :
 
+    git pull --ff-only
     powershell -NoProfile -ExecutionPolicy Bypass -File .\run-auto.ps1 -Vision
 
-Le lanceur prépare le venv, installe les dépendances manquantes, détecte Tesseract,
-récupère le modèle OCR français si nécessaire et lance la campagne. Avec -Vision,
-il installe Ollama si nécessaire et télécharge qwen3-vl:8b-instruct (environ 6,2 Go).
-Le modèle lit les scans sur localhost, sans clé API payante. Sans -Vision, le moteur
-fonctionne avec Tesseract et les transcriptions déjà présentes. -Offline désactive
-la recherche documentaire réseau ; le lanceur peut toutefois installer des
-dépendances manquantes. -Rounds et -Budget limitent la campagne (20/120 par défaut,
-avec limite réseau additionnelle). -RetryBlocked réessaie les sources refusées
-après changement d'accès ; ne contourne jamais un contrôle d'accès.
+Le premier lancement demande une clé Tavily (https://app.tavily.com/).
+Le compte Researcher annonce 1000 crédits gratuits/mois, sans carte bancaire :
+https://docs.tavily.com/documentation/api-credits
+Une recherche basic vaut un crédit. La clé est demandée une fois, masquée puis
+chiffrée avec DPAPI dans %LOCALAPPDATA%\Genealogie\tavily-key.clixml ; jamais dans Git.
+Il est aussi possible de fournir TAVILY_API_KEY comme variable d'environnement.
+Ne pas activer de facturation automatique si l'on souhaite rester dans le quota gratuit.
+Si la clé est invalide, supprimer uniquement ce fichier CLIXML et relancer.
+Les requêtes historiques nécessaires (noms d'ancêtres anciens, communes, dates)
+sont transmises à Tavily ; les images et l'arbre complet ne le sont pas.
+Aucune personne vivante ni événement postérieur à 1926 n'est recherché par ce mode.
 
-Sous Linux avec dépendances déjà installées :
+## Fonctionnement
 
-    python -m genealogie.auto --rounds 20 --budget 120 --vision
+1. Le planificateur sélectionne des actes historiques manquants de la lignée directe,
+   en commençant par la lignée Bouchaud, et construit des recherches nominatives,
+   de registres, de recensements et de matricules selon la période.
+2. Tavily interroge le Web ; l'IA locale Qwen classe les résultats réellement reçus.
+3. Le navigateur documentaire suit les liens publics pertinents jusqu'aux PDF,
+   images ou manifestes IIIF dont les droits sont explicites. Le téléchargement est
+   limité aux hôtes institutionnels et associatifs autorisés dans investigate.py.
+   Les autres domaines restent des notices. Les résultats HTML ne sont pas
+   des pièces et ne sont pas enregistrés comme documents téléchargés.
+4. Le SHA-256 élimine les fichiers identiques au corpus initial et aux nouvelles
+   pièces. La lecture se limite aux fichiers inédits, page par page, avec reprise.
+5. Les lectures OCR et vision locale sont rapprochées des noms, dates et rôles.
+   L'IA critique le candidat, en citant un extrait existant ; aucune certification
+   automatique, aucun changement de data/genealogie.json.
+6. Les relevés pertinents restent des indices. Les cotes explicites et les nouveaux
+   parents nommés dans une transcription de nouvelle pièce déclenchent des recherches
+   supplémentaires. Les parents sont des hypothèses et non des ascendants prouvés.
 
-## Agents et fichiers
+Le mode est borné : par défaut 20 cycles, au maximum 120 recherches par lancement,
+800 recherches/mois comptabilisées localement, 120 appels documentaires, 160 Mio
+de collecte et 32 nouvelles pages à lire par invocation. Le quota réel dépend
+du compte Tavily et de ses autres utilisations. La file et les lectures persistent.
+Un nouveau lancement reprend les tâches restantes.
 
-- Planificateur : assertions existantes, liens familiaux manquants, commune, dates,
-  variantes orthographiques ; les personnes vivantes sont exclues par le moteur.
-- Gallica : SRU, ContentSearch, images et ALTO autorisés par les droits.
-- FranceArchives : recherche d'inventaires, liens vers notices ; pas d'actes
-  automatiquement extraits des portails privés ou protégés. Adaptateur HTML
-  expérimental, susceptible de nécessiter une adaptation aux résultats réels.
-- Relevés de mariages : formulaires publics reconnus, requêtes construites depuis
-  les unions historiques de l'arbre.
-- Analyse et recoupement : moteur existant, OCR, dédoublonnage des candidats,
-  annotations et PDF de synthèse.
-- Lecture IA (option) : transcriptions littérales des originaux locaux, limitées
-  à 24 nouvelles lectures par invocation ; cache par SHA-256, page et modèle.
-  Pas de coordonnées générées par l'IA et pas de certification automatique.
-- Découverte : mentions explicites de parents dans un document original ou une
-  transcription liée à son SHA-256, avec identité et date de naissance exacte
-  de l'enfant historique. Les nouvelles mentions alimentent la file des recherches,
-  mais ne sont pas ajoutées à l'arbre. La découverte d'ascendants au-delà de ces
-  mentions exige un nouveau document suffisamment informatif ; cette version ne
-  sait pas encore reconstruire récursivement une branche arbitrairement profonde.
+## Sorties
 
-La collecte réseau est sérialisée pour conserver un manifeste unique et respecter
-les limites de requêtes. Les agents de planification et de découverte sont
-exécutés en parallèle. Ce sont des agents Python spécialisés, pas des instances
-de ChatGPT indépendantes. Le modèle local est un lecteur, pas un navigateur.
+    preuves/investigation/index.html
+    preuves/investigation/resultats.json
+    preuves/investigation/state.json
+    preuves/investigation/documents/
+    preuves/investigation/lectures/
 
-Le rapport preuves/moteur/auto.html s'ouvre automatiquement, avec :
-- auto-state.json : file persistante et historique de campagne ;
-- auto-resultats.json : statuts des recherches, mentions, notices, incidents ;
-- index.html / rapport.pdf / resultats.json : comparaison à l'arbre ;
-- documents / annotations : documents récupérés et surlignages OCR exploitables ;
-- vision.json / vision : transcriptions IA non vérifiées et leur provenance.
+Les surlignages OCR exploitables sont dans preuves/moteur/annotations/.
+Ils indiquent des mots détectés automatiquement, pas une preuve validée.
+Le rapport distingue recherches, notices, relevés, PDF/images inédits, pièces
+avec candidats, nouvelles hypothèses parentales et incidents.
 
-Une recherche vide, bloquée ou non indexée ne démontre jamais l'absence d'un acte.
-Une source contextuelle ou un relevé n'est pas un acte. Une transcription machine
-peut être fausse, même lorsque sa formulation paraît convaincante.
+## Limitations et qualification
 
-Une relance reprend la file sans recommencer les tâches terminées. Le verrou
-système est libéré après arrêt du processus. Ne pas lancer simultanément le
-moteur historique run et auto, ils partagent les mêmes sorties.
-Le programme ne modifie pas data/genealogie.json et ne pousse pas de données sur
-Git automatiquement. Conserver les actes familiaux dans un dépôt privé.
+Les robots ne doivent pas contourner les restrictions des portails. Geneanet
+et Filae restent des références à consulter, pas des cibles de téléchargement
+automatique. Le portail AD79/86 peut refuser l'accès automatisé. Le programme
+ne simule pas un accès et ne promet pas que les registres existent en libre
+téléchargement. Les liens externes hors hôtes autorisés restent des pistes.
+L'IA locale peut se tromper sur des manuscrits ; aucune preuve n'est validée
+sans contrôle de la source originale. Les résultats privés ne sont pas poussés
+sur Git automatiquement.
 
-## Qualification
+Le workflow Validation Python teste la syntaxe et les scénarios simulés
+de recherche, téléchargement, OCR textuel, annotation et dédoublonnage.
+Les tests ne prouvent pas l'accès réseau en conditions réelles. La première
+campagne avec une clé Tavily valide et Ollama local doit qualifier ce parcours.
 
-    .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-    .\.venv\Scripts\python.exe -m genealogie.auto --offline
+Pour utiliser l'ancien moteur, volontairement :
 
-Les tests simulent les réponses réseau : ils ne démontrent ni l'accès réel
-aux archives ni la qualité des lectures manuscrites. Pour qualifier ces points,
-exécuter la campagne avec -Vision sur Windows et examiner les rapports.
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\run-auto.ps1 -Legacy -Vision
+
+Pour reprendre seulement les nouveaux documents déjà collectés :
+
+    powershell -NoProfile -ExecutionPolicy Bypass -File .\run-auto.ps1 -Offline -Vision
+
