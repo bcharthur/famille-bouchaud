@@ -93,3 +93,15 @@ le graphe, la file, les captures et les documents éventuellement collectés.
 
 Plan déterministe seul, sans réseau ni modèle :
 `docker compose run --rm --no-deps cabinet --root /opt/app`.
+
+### Reprise ciblée des trois relevés notariaux
+
+    docker compose --profile cabinet build cabinet
+    docker compose --profile cabinet run --rm --no-deps cabinet --details-only
+
+Le navigateur tente le bouton Détails réellement présent sur la ligne exacte du
+contrat (couple et date). Les anciennes captures restent conservées. La fiche
+obtenue, les cotes, le texte et les liens publics sont enregistrés séparément.
+Les fiches détaillées restent des relevés secondaires. En cas de formulaire non
+reconnu, blocage ou résultat ambigu, le rapport expose l'incident. Cette étape
+n'utilise ni Tavily ni Qwen et ne retente pas FranceArchives.

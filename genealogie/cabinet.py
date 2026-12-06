@@ -118,7 +118,12 @@ def write_report(root,g):
     for c in g['clues']:
         ob=observations.get(c.get('id'),{})
         cap=ob.get('capture')
-        cards.append('<article><h3>'+e(c['person'])+' × '+e(c['spouse'])+'</h3><p>'+e(c['date'])+' · '+e(c['notary'])+'</p><p>'+a(c['url'],'Relevé public')+' · '+e(ob.get('status','relevé repéré ; capture locale non exécutée'))+'</p>'+('<p><a href="'+e(cap)+'">Capture de la ligne du relevé (non original)</a></p>' if cap else '')+'<p>Original absent. '+e(g['catalogue']['reference'])+' : cote de la table, pas de la minute.</p></article>')
+        detail=ob.get('detail',{})
+        detail_html='<p>Détail : '+e(detail.get('status','non consulté'))+' '+e(detail.get('error',''))+'</p>'
+        if detail.get('status')=='detail_capture_non_original':
+            detail_html+='<p><a href="'+e(detail['capture'])+'">Capture de la fiche détaillée</a> · '+a(detail['url'],'Fiche source')+'</p><p>Cotes observées : '+e(', '.join(detail['cotes']) or 'aucune reconnue')+'</p><pre style="white-space:pre-wrap">'+e(detail['text'])+'</pre>'
+            detail_html+=' '.join(a(h['url'],h['label']) for h in detail.get('links',[]))
+        cards.append('<article><h3>'+e(c['person'])+' × '+e(c['spouse'])+'</h3><p>'+e(c['date'])+' · '+e(c['notary'])+'</p><p>'+a(c['url'],'Relevé public')+' · '+e(ob.get('status','relevé repéré ; capture locale non exécutée'))+'</p>'+('<p><a href="'+e(cap)+'">Capture de la ligne du relevé (non original)</a></p>' if cap else '') +detail_html+'<p>Original absent. '+e(g['catalogue']['reference'])+' : cote de la table, pas de la minute.</p></article>')
     rows=[]
     for r in g['relations']:
         p=lookup[r['child']]
@@ -138,7 +143,75 @@ def matches_row(text,clue):
     if not any(re.search(r'\b'+re.escape(norm(v))+r'\b',n) for v in clue['variants']):return False
     return any(all(x in n.split() for x in norm(v).split()) for v in clue.get('spouse_variants',[clue['spouse']]))
 
-def collect(root,g):
+def matches_detail(text,clue):
+    """Reject same-year homonyms and list pages masquerading as detail."""
+    n=norm(text)
+    given=norm(clue['person']).split()[0]
+    if not any(re.search(r'\b(?:'+re.escape(norm(v))+r' '+re.escape(given)+r'|'+re.escape(given)+r' '+re.escape(norm(v))+r')\b',n) for v in clue['variants']):return False
+    if not any(all(x in n.split() for x in norm(v).split()) for v in clue.get('spouse_variants',[clue['spouse']])):return False
+    year,month,day=map(int,clue['date'].split('-'))
+    months=('janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre')
+    return bool(re.search(r'\b0?'+str(day)+r' (?:0?'+str(month)+'|'+months[month-1]+r') '+str(year)+r'\b',n)
+                or re.search(r'\b'+str(year)+r' 0?'+str(month)+r' 0?'+str(day)+r'\b',n))
+
+def detail_one(nav,c,caps):
+    """Follow only an observed, unique public detail control, no guessed endpoint."""
+    from .browser import safe_link, permitted
+    from .investigate import archive_references
+    nav.navigate(c['url'])
+    page=nav.page
+    rows=page.locator('tr')
+    candidates=[i for i,t in enumerate(rows.all_inner_texts()) if matches_row(t,c) and matches_detail(t,c) and rows.nth(i).locator('tr').count()==0]
+    if len(candidates)!=1:raise ValueError('Ligne exacte du contrat absente ou ambiguë')
+    row=rows.nth(candidates[0])
+    controls=row.locator('a,button,input[type=image],input[type=submit],img[onclick]')
+    choices=[]
+    for i in range(controls.count()):
+        el=controls.nth(i)
+        label=el.evaluate("""e=>[e.innerText,e.getAttribute('title'),e.getAttribute('alt'),e.getAttribute('value'),e.getAttribute('src'),...Array.from(e.querySelectorAll('img')).map(i=>[i.alt,i.title,i.src].join(' '))].filter(Boolean).join(' ')""")
+        if 'detail' in norm(label) and el.is_visible():choices.append(el)
+        elif re.search(r'/detail\.(jpg|png|gif)',label,re.I) and el.is_visible():choices.append(el)
+    if len(choices)!=1:raise ValueError('Bouton Détails non identifié sans ambiguïté')
+    control=choices[0]
+    # The existing route guard still enforces the allowlist, robots and safe methods.
+    # A POST is only enabled for the observed public read-only "affi..." form,
+    # same host, no password/upload, with the selected detail submit button.
+    form=control.evaluate("""e=>{const f=e.form||e.closest('form'); if(!f)return null;return {method:(e.getAttribute('formmethod')||f.method||'get').toLowerCase(),action:e.getAttribute('formaction')||f.action,unsafe:!!f.querySelector('input[type=password],input[type=file]')}}""")
+    if form and form['method']=='post':
+        action=safe_link(page.url,form['action'])
+        if form['unsafe'] or not action or urlparse(action).hostname!=urlparse(page.url).hostname or not re.fullmatch(r'/php/affi[a-z0-9]+\.php',urlparse(action).path,re.I):
+            raise PermissionError('Formulaire Détails non reconnu comme consultation publique')
+        nav.policy.check_robots(action)
+        nav.post_url=action
+    before=page.locator('body').inner_text(timeout=12000)
+    pages=set(nav.context.pages)
+    detail=page
+    try:
+        control.click(timeout=10000)
+        page.wait_for_timeout(1200)
+        new=[p for p in nav.context.pages if p not in pages]
+        if len(new)>1:raise ValueError('Plusieurs fenêtres Détails ouvertes')
+        if new:detail=new[0]
+        detail.wait_for_load_state('domcontentloaded',timeout=15000)
+        nav.page=detail
+        nav.inspect()
+        text=detail.locator('body').inner_text(timeout=12000)
+        if text==before or not matches_detail(text,c):raise ValueError('Détail non retrouvé ou identité/date non concordante')
+        # Refuse results that still contain multiple contract rows, i.e. a list.
+        act_rows=[t for t in detail.locator('tr').all_inner_texts() if len(t)<1500 and 'contrat de mariage' in norm(t)]
+        if len(act_rows)>2:raise ValueError('Page de liste, pas une fiche individuelle')
+        if len(text)>12000:raise ValueError('Fiche trop étendue : relecture manuelle')
+        fn=c['id']+'-detail.png'
+        detail.screenshot(path=str(caps/fn),full_page=True,timeout=12000)
+        links=detail.locator('a[href]').evaluate_all("""els=>els.slice(0,80).map(a=>({url:a.href,label:a.innerText.trim()}))""")
+        links=[h for h in links if permitted(h['url']) and h['label'] and re.search(r'archive|acte|vue|transcription|registre',norm(h['label']))][:12]
+        return {'status':'detail_capture_non_original','url':detail.url,'capture':'captures/'+fn,'sha256':sha((caps/fn).read_bytes()),'text':text,'cotes':archive_references(text),'links':links,'at':now(),'original':False}
+    finally:
+        nav.post_url=None
+        nav.page=page
+        if detail!=page:detail.close()
+
+def collect(root,g,details_only=False):
     from playwright.sync_api import sync_playwright
     from .browser import Navigator
     folder=root/'preuves/cabinet';caps=folder/'captures';caps.mkdir(exist_ok=True)
@@ -149,7 +222,7 @@ def collect(root,g):
         try:
             groups=defaultdict(list)
             for c in g['clues']:
-                if c.get('id') and observations.get(c['id'],{}).get('status')!='releve_capture':groups[c['url']].append(c)
+                if not details_only and c.get('id') and observations.get(c['id'],{}).get('status')!='releve_capture':groups[c['url']].append(c)
             for url,clues in groups.items():
                 print('ARCHIVISTE :',url,flush=True)
                 try:
@@ -173,6 +246,20 @@ def collect(root,g):
                             observations[c['id']]={'status':'acces impossible','error':str(exc)[:400],'at':now()}
                     print('INCIDENT :',str(exc)[:400],flush=True)
                 write_json(folder/'observations.json',observations);write_report(root,g)
+            # Keep previous row captures intact; separately attempt the actual detail.
+            for c in g['clues']:
+                if not c.get('id'):continue
+                ob=observations.setdefault(c['id'],{})
+                if ob.get('detail',{}).get('status')=='detail_capture_non_original':continue
+                print('DETAIL CONTRAT :',c['person'],c['date'],flush=True)
+                try:
+                    ob['detail']=detail_one(nav,c,caps)
+                    print('DETAIL CAPTURE :',c['person'],'cotes:',ob['detail']['cotes'],flush=True)
+                except Exception as exc:
+                    ob['detail']={'status':'detail_non_obtenu','error':str(exc)[:400],'at':now()}
+                    print('DETAIL INCIDENT :',str(exc)[:400],flush=True)
+                write_json(folder/'observations.json',observations);write_report(root,g)
+            if details_only:return
             # Visit the actual sources selected by the planner; links are observed,
             # never fabricated by the model. No binary navigation here.
             from .browser import permitted
@@ -215,13 +302,14 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root',default='.')
     p.add_argument('--collect',action='store_true')
+    p.add_argument('--details-only',action='store_true',help='Ouvrir les trois fiches ciblées, sans Tavily ni Qwen')
     a=p.parse_args();root=Path(a.root).resolve()
     folder=root/'preuves/cabinet';folder.mkdir(parents=True,exist_ok=True)
     with campaign_lock(folder):
         g=build_graph(root)
         write_report(root,g)
         print('Cabinet:',len(g['people']),'fiches;',len(g['relations']),'filiations;',len(g['missions']),'missions;',len(g['clues']),'relevés',flush=True)
-        if a.collect:collect(root,g)
+        if a.collect or a.details_only:collect(root,g,details_only=a.details_only)
         print('Rapport :',folder/'index.html',flush=True)
 
 if __name__=='__main__':main()

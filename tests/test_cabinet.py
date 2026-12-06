@@ -26,3 +26,10 @@ class CabinetTests(unittest.TestCase):
     def test_model_plan_cannot_invent_jobs(self):
         from genealogie.cabinet_ai import valid_order
         self.assertEqual(valid_order({'ordre':[2,2,999,-1,'1',True]},4),[2,0,1,3])
+
+    def test_detail_requires_exact_date_and_couple(self):
+        from genealogie.cabinet import matches_detail
+        c={'person':'Jean BOUCHAUD','date':'1809-10-14','variants':['BOUCHAUD','BOUCHAULT'],'spouse':'Radegonde Victoire ARTAULT'}
+        self.assertTrue(matches_detail('14 octobre 1809 BOUCHAULT Jean ARTAULT Radégonde Victoire',c))
+        self.assertFalse(matches_detail('15 octobre 1809 BOUCHAULT Jean ARTAULT Radégonde Victoire',c))
+        self.assertFalse(matches_detail('14 octobre 1809 BOUCHAULT Pierre ARTAULT Radégonde Victoire',c))
