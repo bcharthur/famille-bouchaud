@@ -1,0 +1,11 @@
+FROM mcr.microsoft.com/playwright/python:v1.64.1-noble
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1 HOME=/tmp LANG=C.UTF-8 PYTHONPATH=/opt/app
+WORKDIR /opt/app
+COPY requirements.txt .
+RUN python -m pip install -r requirements.txt playwright==1.64.1
+COPY genealogie/ genealogie/
+COPY tests/ tests/
+RUN mkdir -p data config preuves && python -m compileall -q genealogie tests
+USER 1000:1000
+ENTRYPOINT ["python","-m","genealogie.browser"]
+CMD ["--daemon"]

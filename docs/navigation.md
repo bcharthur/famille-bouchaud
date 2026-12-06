@@ -1,0 +1,45 @@
+# Navigation Chromium (Playwright)
+
+Le navigateur est un service séparé, sans clé Tavily et sans port de contrôle distant.
+Playwright et l'image officielle sont épinglés à 1.64.1. Chromium est lancé en mode
+headless, sandbox activée, avec le profil seccomp officiel Playwright. Si le sandbox
+ne démarre pas, le service échoue ; ne pas le désactiver pour visiter des sites externes.
+
+Depuis la branche chatgpt/docker-genealogy :
+
+    docker compose --profile browser up -d --build web navigateur
+    docker compose logs -f navigateur
+
+Rapport : http://localhost:8766/preuves/navigation/index.html
+
+Le navigateur travaille en arrière-plan sur le PC pendant une campagne bornée.
+Après 30 visites (maximum CLI 60), ou lorsque la file est épuisée, il reste en
+veille sans trafic. Les tâches sont persistantes dans preuves/navigation/state.json.
+Pour reprendre la file :
+
+    docker compose --profile browser up -d --force-recreate navigateur
+
+Pour une cible précise :
+
+    docker compose stop navigateur
+    docker compose run --rm navigateur --target filiation:amb1868:jp1832 --max-pages 30
+
+Pour une nouvelle tentative explicite après un incident, ajouter --retry-blocked.
+Les refus, protections, connexions et robots non vérifiables restent bloquants.
+Aucun contournement, aucun identifiant, aucune navigation de paiement.
+Pas de recherche de personnes vivantes ; les lignes retenues restent historiques.
+Les résultats du navigateur sont des indices ou notices, et ne modifient pas
+l'arbre ni les résultats du moteur d'investigation. Les captures de consultation
+ne sont pas des actes originaux.
+
+Sources initiales : formulaire public du 79, répertoire alphabétique B,
+portail départemental et catalogues déjà présents. Le navigateur suit uniquement
+les liens observés de domaines autorisés et utilise le formulaire patronymique
+si sa structure réelle correspond à l'adaptateur. Les autres formulaires et
+visionneuses restent à qualifier. Les PDF et images ne sont pas téléchargés
+automatiquement par ce service : utiliser l'import traçable existant une fois
+les droits et la cote vérifiés. Ce choix évite de confondre une capture ou un
+relevé avec un original. Les tests de Chromium ne prouvent pas l'accès aux archives.
+
+Documentation Playwright : https://playwright.dev/python/docs/docker
+Profil seccomp officiel : https://github.com/microsoft/playwright/blob/main/utils/docker/seccomp_profile.json

@@ -101,5 +101,33 @@ services:
     command: ["doctor"]
     restart: "no"
 
+  navigateur:
+    profiles: [browser]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.browser
+    image: famille-bouchaud-browser:local
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    shm_size: 1gb
+    user: "${GENEALOGIE_UID:-1000}:${GENEALOGIE_GID:-1000}"
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+      - seccomp=./docker/seccomp-playwright.json
+    networks: [browser_net]
+    volumes:
+      - ./data:/opt/app/data:ro
+      - ./config:/opt/app/config:ro
+      - ./preuves:/opt/app/preuves
+    command: ["--daemon", "--max-pages", "30"]
+    stop_grace_period: 45s
+    restart: "no"
+
+networks:
+  browser_net:
+
 volumes:
   models:
