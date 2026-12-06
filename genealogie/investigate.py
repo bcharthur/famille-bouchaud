@@ -278,6 +278,24 @@ class Fetcher:
             else:raise PermissionError('robots.txt non vérifiable')
             rp=urllib.robotparser.RobotFileParser();rp.parse(lines);self.robots[host]=rp
         if not self.robots[host].can_fetch(self.session.headers['User-Agent'],url):raise PermissionError('robots.txt refuse cette ressource')
+    def fetch_location_data(self):
+        # data.gouv.fr documents /api/1/datasets/r/{rid} as a file download API
+        # for programmatic clients. This is not HTML scraping: only this exact,
+        # openly licensed resource and its storage redirect are accepted.
+        # All HTTP refusals remain terminal and no challenge is solved.
+        url=LOCATION_DATA
+        for _ in range(5):
+            if not public_url(url) or urlparse(url).hostname not in DATA_HOSTS:
+                raise PermissionError('Redirection du téléchargement ouvert vers un hôte non autorisé')
+            raw,ct,final,status=self.raw(url)
+            if raw is None:
+                url=final;continue
+            if status!=200:raise ValueError('API de téléchargement HTTP '+str(status))
+            if not raw or 'html' in ct.lower() or raw.lstrip().startswith(b'<'):
+                raise ValueError('Réponse non CSV du téléchargement public')
+            return raw,ct,final
+        raise ValueError('Trop de redirections du fichier ouvert')
+
     def fetch(self,url):
         for _ in range(5):
             if not allowed(url):raise PermissionError('Lien externe non autorisé pour collecte automatique')
@@ -516,7 +534,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
         try:
             cache=base/'catalogues'/'lieux.csv'
             if not cache.exists():
-                raw,ct,final=fetcher.fetch(LOCATION_DATA)
+                raw,ct,final=fetcher.fetch_location_data()
                 if len(raw)<100 or 'html' in ct.lower() or raw.lstrip().startswith(b'<'):
                     raise ValueError('Le téléchargement des autorités n’a pas renvoyé un CSV')
                 cache.parent.mkdir(parents=True,exist_ok=True)
