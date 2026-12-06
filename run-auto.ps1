@@ -45,6 +45,10 @@ if ($LASTEXITCODE -ne 0 -or !($langs -contains 'fra')) {
     }
     $env:TESSDATA_PREFIX = $data
 }
+& $python -m compileall -q genealogie tests
+if ($LASTEXITCODE -ne 0) { throw 'Erreur de syntaxe Python : campagne non lancee.' }
+& $python -m unittest discover -s tests -v
+if ($LASTEXITCODE -ne 0) { throw 'Tests unitaires en echec : campagne non lancee.' }
 & $python -m genealogie doctor
 if ($LASTEXITCODE -ne 0) { throw 'Le diagnostic OCR a echoue.' }
 $arguments = @('-m','genealogie.auto','--rounds',"$Rounds",'--budget',"$Budget")
