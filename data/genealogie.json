@@ -379,9 +379,10 @@
       "src": [
         "robert",
         "preuveP17",
-        "preuveP18"
+        "preuveP18",
+        "ad86-s1710-0131"
       ],
-      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler. Etienne2 propose 1645, décès 31/01/1710 à Sanxay (Petit Forson), union vers 1670. Source GEDCOM, non acte ; hypothèse maintenue. P18. Signature M. Bouchault au mariage de Louise en 1694 : attribution à Michel hypothétique (M1694-1123).",
+      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler. Etienne2 propose 1645, décès 31/01/1710 à Sanxay (Petit Forson), union vers 1670. Source GEDCOM, non acte ; hypothèse maintenue. P18. Signature M. Bouchault au mariage de Louise en 1694 : attribution à Michel hypothétique (M1694-1123). Acte du 31/01/1710 retrouvé (S1710-0131) : lecture Michèle Baucault/Boucault et « est morte » au féminin. Attribution du décès à Michel contestée, aucune date de décès validée. Personne candidate distincte sans lien familial.",
       "gen": 11,
       "living": false
     },
@@ -1618,6 +1619,20 @@
         "ad79-n1832-13"
       ],
       "note": "Épouse de François, mère de Louis ; patronyme à confirmer par relecture.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "michele1710-candidat",
+      "n": "Michèle BAUCAULT / BOUCAULT (lecture probable)",
+      "b": "vers 1640",
+      "d": "1710-01-31",
+      "job": "",
+      "place": "Petit Forson, Sanxay",
+      "src": [
+        "ad86-s1710-0131"
+      ],
+      "note": "Personne distincte provisoirement ; lecture féminine du manuscrit. Aucun rattachement à la famille Bouchaud établi.",
       "gen": null,
       "living": false
     }
@@ -3962,6 +3977,16 @@
       ],
       "note": "Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
       "document_id": "P1697-1230"
+    },
+    {
+      "id": "ad86-s1710-0131",
+      "t": "Sépulture attribuée à tort ou incertainement à Michel Bouchault — 31 janvier 1710",
+      "type": "capture lue",
+      "ref": "AD86 · Sanxay, Saint-Pierre · BMS 1706–1712 · vue 32/65 · cote 9 E 305 1 4 (référence antérieure à vérifier)",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta325ad6b434491155/daogrp/0/1/idsearch:RECH_e613c0aeb74b06b8a8bcdf5f0489ad29?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta325ad6b434491155%2Fcanvas%2F0%2F32&vx=2620.84&vy=-1236.83&vr=0&vz=6.45084",
+      "files": [],
+      "note": "Capture lue, fichiers à importer. Identification séparée et provisoire ; aucun lien familial avec Michel ou Charles établi. Vérifier le second exemplaire avant de conclure à une exclusion définitive. Date du décès de Michel inconnue.",
+      "document_id": "S1710-0131"
     }
   ],
   "events": [
@@ -4485,6 +4510,21 @@
       "proofs": [
         "P1697-1230"
       ]
+    },
+    {
+      "date": "1710-01-31",
+      "t": "Sépulture de Michèle Baucault (lecture probable)",
+      "detail": "Sépulture du 31 janvier 1710 au Petit Forson, âge déclaré environ 70 ans (lecture de soixante-dix). Prénom lu Michèle dans le texte et la marge ; patronyme Baucault/Boucault, graphie à vérifier. Formulation « est morte » au féminin : l'attribution à Michel BOUCHAUD, père présumé de Charles, est contestée. Un gendre Jean [Bandois ?] est mentionné ; aucun fils Charles ni épouse Louise Raffin nommés.",
+      "persons": [
+        "michele1710-candidat"
+      ],
+      "src": [
+        "ad86-s1710-0131"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "S1710-0131"
+      ]
     }
   ],
   "tasks": [
@@ -4661,7 +4701,7 @@
       "date": "1710-01-31",
       "t": "Sépulture Michel Bouchault (piste)",
       "place": "Sanxay, Petit Forson",
-      "detail": "Trouver l’original ; vérifier identité, âge et éventuels témoins. P18."
+      "detail": "Premier exemplaire retrouvé : vue 32/65. Lecture féminine Michèle Baucault/Boucault, gendre Jean. Attribution à Michel contestée ; comparer registre communal 1706–1714, puis rechercher mariage de François Bouchault et Suzanne Roulleau le 17/06/1715."
     },
     {
       "id": "T26",
@@ -4781,6 +4821,13 @@
         "ad86-m1694-1123",
         "ad86-m1697-1119",
         "ad86-p1697-1230"
+      ]
+    },
+    {
+      "t": "Décès de Michel en 1710 : attribution contestée",
+      "detail": "Sépulture du 31 janvier 1710 au Petit Forson, âge déclaré environ 70 ans (lecture de soixante-dix). Prénom lu Michèle dans le texte et la marge ; patronyme Baucault/Boucault, graphie à vérifier. Formulation « est morte » au féminin : l'attribution à Michel BOUCHAUD, père présumé de Charles, est contestée. Un gendre Jean [Bandois ?] est mentionné ; aucun fils Charles ni épouse Louise Raffin nommés. Vérifier second exemplaire, rechercher actes de Charles et de ses frères/sœurs présumés.",
+      "src": [
+        "ad86-s1710-0131"
       ]
     }
   ],
@@ -4970,9 +5017,15 @@
     {
       "person": "mic1640",
       "kind": "deces",
-      "value": "31 janvier 1710 (proposé)",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "31 janvier 1710 : attribution contestée (lecture féminine Michèle Baucault/Boucault)",
+      "status": "contradiction",
+      "proofs": [
+        "S1710-0131"
+      ],
+      "src": [
+        "ad86-s1710-0131"
+      ],
+      "note": "L'acte ne démontre ni le décès de Michel ni sa filiation."
     },
     {
       "person": "louis1913",

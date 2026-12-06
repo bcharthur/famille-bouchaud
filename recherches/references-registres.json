@@ -185,5 +185,17 @@
     "views": 212,
     "source": "ad79-n1832-0320",
     "note": "Acte du 20/03/1832 en deux fragments ; cote, URL et numéro de vue de la suite à compléter."
+  },
+  {
+    "person": "michele1710-candidat",
+    "kind": "deces",
+    "date": "1710-01-31",
+    "commune": "Sanxay",
+    "department": "86",
+    "register": "BMS 1706–1712",
+    "view": 32,
+    "views": 65,
+    "source": "ad86-s1710-0131",
+    "note": "Lecture féminine, attribution à Michel contestée."
   }
 ]

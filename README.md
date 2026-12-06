@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **18 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **19 dossiers référencés, dont 18 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -65,6 +65,8 @@ flowchart TD
 
 ### Indices du XVIIe siècle
 
+- [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131) : le prénom et l'accord féminin suggèrent une autre personne. La date de décès de Michel reste inconnue.
+
 - [Mariage de Louise en 1694](#piece-m1694-1123) : signature M. Bouchault, attribution à Michel incertaine.
 - [Mariage de Jeanne en 1697](#piece-m1697-1119) : signature Bouchault, identité incertaine.
 - [Parrainage de Charles en 1697](#piece-p1697-1230) : homonyme possible, pas de filiation explicite.
@@ -87,7 +89,7 @@ Sur les 11 liens recensés : **4 documentés**, **3 corroborés**, **2 familiaux
 | Jean BOUCHAUD | Baptême du 12/02/1743 à Nesdes retrouvé : François et Anne Louise nommés, village de Praille ; capture conservée et identité avec Jean décédé en 1815 à recouper. [Baptême 1743](#piece-b1743-0212) |
 | François BOUCHAUD / BOUCHAULT | Le baptême du 20/04/1706 nomme explicitement Charles et Marie Rouleau. |
 | Charles BOUCHAULT | Les sépultures de 1751 ne nomment pas les parents ; Michel et Louise Raffin restent présumés. |
-| Michel BOUCHAULT | Jacques et Renée Delaistre sont une hypothèse collaborative. |
+| Michel BOUCHAULT | Jacques et Renée Delaistre sont une hypothèse collaborative. [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131). |
 | Jacques BOUCHAULT | Aucun parent établi. |
 
 **Priorités documentaires :** mariage de Jean-Pierre (1859) et baptême de son père (vers 1779) pour consolider les identités, mariage de Jean (1774) et décès (1815) pour recouper son identité, mariage de Charles avec Marie Rouleau avant avril 1706. Pour dépasser Charles, il faut établir ses parents ; Michel et Jacques ne sont pas encore des ancêtres démontrés.
@@ -290,6 +292,19 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-s1710-0131"></a>
+
+### BAUCAULT Michèle (lecture probable), vers 1640 - 31-01-1710 - Sépulture (attribution contestée)
+
+AD86 · Sanxay, Saint-Pierre · BMS 1706–1712 · vue 32/65 · cote 9 E 305 1 4 (référence antérieure à vérifier) · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta325ad6b434491155/daogrp/0/1/idsearch:RECH_e613c0aeb74b06b8a8bcdf5f0489ad29?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta325ad6b434491155%2Fcanvas%2F0%2F32&vx=2620.84&vy=-1236.83&vr=0&vz=6.45084) · [Dossier](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/README.md)
+
+- Sépulture du 31 janvier 1710 au Petit Forson, âge déclaré environ 70 ans (lecture de soixante-dix).
+- Prénom lu Michèle dans le texte et la marge ; patronyme Baucault/Boucault, graphie à vérifier.
+- Formulation « est morte » au féminin : l'attribution à Michel BOUCHAUD, père présumé de Charles, est contestée.
+- Un gendre Jean [Bandois ?] est mentionné ; aucun fils Charles ni épouse Louise Raffin nommés.
+
+**Limites :** Capture lue, fichiers à importer. Identification séparée et provisoire ; aucun lien familial avec Michel ou Charles établi. Vérifier le second exemplaire avant de conclure à une exclusion définitive. Date du décès de Michel inconnue.
 
 <a id="piece-p1697-1230"></a>
 
