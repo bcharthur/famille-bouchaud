@@ -128,6 +128,9 @@ services:
 
   cabinet:
     profiles: [cabinet]
+    depends_on:
+      cabinet-plan:
+        condition: service_completed_successfully
     build:
       context: .
       dockerfile: docker/Dockerfile.browser
@@ -150,6 +153,47 @@ services:
     entrypoint: ["python", "-m", "genealogie.cabinet"]
     command: ["--collect"]
     stop_grace_period: 45s
+    restart: "no"
+
+  cabinet-plan:
+    <<: *python
+    profiles: [cabinet]
+    network_mode: service:ollama
+    depends_on:
+      ollama:
+        condition: service_healthy
+      model-init:
+        condition: service_completed_successfully
+    environment:
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+      GENEALOGIE_CABINET_WEB_BUDGET: ${GENEALOGIE_CABINET_WEB_BUDGET:-4}
+    volumes:
+      - ./data:/opt/app/data:ro
+      - ./config:/opt/app/config:ro
+      - ./preuves:/opt/app/preuves
+    entrypoint: ["python", "-m", "genealogie.cabinet_ai"]
+    command: ["plan"]
+    restart: "no"
+
+  cabinet-relecture:
+    <<: *python
+    profiles: [cabinet]
+    network_mode: service:ollama
+    depends_on:
+      cabinet:
+        condition: service_completed_successfully
+      ollama:
+        condition: service_healthy
+      model-init:
+        condition: service_completed_successfully
+    volumes:
+      - ./data:/opt/app/data:ro
+      - ./config:/opt/app/config:ro
+      - ./preuves:/opt/app/preuves
+    environment:
+      OMP_THREAD_LIMIT: "2"
+    entrypoint: ["python", "-m", "genealogie.cabinet_ai"]
+    command: ["review"]
     restart: "no"
 
 networks:

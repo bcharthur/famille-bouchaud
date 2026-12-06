@@ -104,6 +104,16 @@ def write_report(root,g):
     def a(url,label):return '<a rel="noreferrer" href="'+e(url)+'">'+e(label)+'</a>'
     lookup={p['id']:p for p in g['people']}
     observations=read_json(folder/'observations.json',{}) or {}
+    plan=read_json(folder/'plan-ia.json',{}) or {}
+    discoveries=read_json(folder/'decouvertes.json',{}) or {}
+    review=read_json(folder/'relecture.json',{}) or {}
+    review_html='<p>Planification : '+e(plan.get('status','non exécutée'))+' · visites documentaires : '+e(len(discoveries))+' · fichiers IIIF obtenus : '+e(len(review.get('assets',[])))+'</p>'
+    for x in review.get('assets',[]):
+        review_html+='<article><b>'+e(x['title'])+'</b><p>'+e(x['status'])+'</p><p>'+a(x['url'],'Source')+' · <a href="'+e(x['relative_path'])+'">Document conservé</a></p><p>Droits : '+e(x['rights'])+' ; empreinte '+e(x['sha256'])+'</p><pre style="white-space:pre-wrap">'+e(x.get('excerpt',''))+'</pre></article>'
+    for x in discoveries.values():
+        review_html+='<article>'+a(x['url'],x.get('title') or x['url'])+' · '+e(x.get('status'))+'<p>'+e(x.get('error',''))+'</p></article>'
+    for x in review.get('incidents',[]):
+        review_html+='<p>Incident : '+e(x)+'</p>'
     cards=[]
     for c in g['clues']:
         ob=observations.get(c.get('id'),{})
@@ -116,7 +126,7 @@ def write_report(root,g):
         rows.append('<tr><td>'+a(p['url'],p['name'])+' '+e(p['birth'] or '?')+'</td><td>'+e(r['parent_label'])+'</td><td>'+e(names or 'identité non résolue')+'</td><td>hypothèse</td></tr>')
     missions=''.join('<tr><td>'+e(m['kind'])+'</td><td>'+e(' × '.join(m['names']))+'</td><td>'+e(m['year'])+'</td><td>'+e(m['status'])+'</td><td>'+e(' → '.join(m['strategy']))+'</td></tr>' for m in g['missions'])
     source_people=''.join('<tr><td>'+a(p['url'],p['name'])+'</td><td>'+e(p['birth'] or '?')+'</td><td>'+e(p['death'] or '?')+'</td><td>'+e(' / '.join(p['parents']))+'</td><td>'+e('; '.join(str(u['year'] or '?')+' '+u['spouse'] for u in p['unions']))+'</td></tr>' for p in g['people'])
-    html='<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="30"><title>Cabinet généalogique</title><style>body{font:15px system-ui;max-width:1250px;margin:2em auto;padding:0 1em;color:#20242a}table{width:100%;border-collapse:collapse}td,th{padding:.5em;border-bottom:1px solid #ddd;text-align:left}article{padding:1em;border:1px solid #ccc;margin:1em 0}h1,h2{color:#243b55}</style><h1>Cabinet généalogique — hypothèses et justificatifs</h1><p>'+e(len(g['people']))+' fiches · '+e(len(g['relations']))+' relations déclarées · '+e(len(g['missions']))+' missions · '+e(len(g['clues']))+' relevés identifiés · 0 originaux nouveaux validés</p><p>Source : '+a(SOURCE,'Liste Geneanet fournie')+'. Aucun arbre officiel modifié. Les homonymes gardent des identifiants distincts.</p><h2>Dossiers documentaires</h2>'+''.join(cards)+'<p>'+a(g['catalogue']['url'],'Inventaire FranceArchives')+' — '+a(g['catalogue']['observed_at'],'Référence de la table')+'</p><h2>Missions de recherche</h2><table><tr><th>Acte</th><th>Personnes</th><th>Année</th><th>État</th><th>Stratégie</th></tr>'+missions+'</table><h2>Filiations hypothétiques</h2><table><tr><th>Enfant</th><th>Parent indiqué</th><th>Profils candidats</th><th>Statut</th></tr>'+''.join(rows)+'</table><h2>Fiches importées</h2><table><tr><th>Profil</th><th>Naissance</th><th>Décès</th><th>Parents</th><th>Unions</th></tr>'+source_people+'</table>'
+    html='<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="30"><title>Cabinet généalogique</title><style>body{font:15px system-ui;max-width:1250px;margin:2em auto;padding:0 1em;color:#20242a}table{width:100%;border-collapse:collapse}td,th{padding:.5em;border-bottom:1px solid #ddd;text-align:left}article{padding:1em;border:1px solid #ccc;margin:1em 0}h1,h2{color:#243b55}</style><h1>Cabinet généalogique — hypothèses et justificatifs</h1><p>'+e(len(g['people']))+' fiches · '+e(len(g['relations']))+' relations déclarées · '+e(len(g['missions']))+' missions · '+e(len(g['clues']))+' relevés identifiés · 0 originaux nouveaux validés</p><p>Source : '+a(SOURCE,'Liste Geneanet fournie')+'. Aucun arbre officiel modifié. Les homonymes gardent des identifiants distincts.</p><h2>Dossiers documentaires</h2>'+''.join(cards)+'<p>'+a(g['catalogue']['url'],'Inventaire FranceArchives')+' — '+a(g['catalogue']['observed_at'],'Référence de la table')+'</p><h2>Campagne IA : sources et documents</h2>'+review_html+'<h2>Missions de recherche</h2><table><tr><th>Acte</th><th>Personnes</th><th>Année</th><th>État</th><th>Stratégie</th></tr>'+missions+'</table><h2>Filiations hypothétiques</h2><table><tr><th>Enfant</th><th>Parent indiqué</th><th>Profils candidats</th><th>Statut</th></tr>'+''.join(rows)+'</table><h2>Fiches importées</h2><table><tr><th>Profil</th><th>Naissance</th><th>Décès</th><th>Parents</th><th>Unions</th></tr>'+source_people+'</table>'
     tmp=folder/'index.tmp';tmp.write_text(html,encoding='utf-8');tmp.replace(folder/'index.html')
 
 def matches_row(text,clue):
@@ -163,7 +173,43 @@ def collect(root,g):
                             observations[c['id']]={'status':'acces impossible','error':str(exc)[:400],'at':now()}
                     print('INCIDENT :',str(exc)[:400],flush=True)
                 write_json(folder/'observations.json',observations);write_report(root,g)
+            # Visit the actual sources selected by the planner; links are observed,
+            # never fabricated by the model. No binary navigation here.
+            from .browser import permitted
+            from .investigate import links_from_html, rank
+            plan=read_json(folder/'plan-ia.json',{}) or {}
+            discovered=read_json(folder/'decouvertes.json',{}) or {}
+            for job in plan.get('jobs',[])[:12]:
+                url=job['url'];claim=job['claim']
+                if not permitted(url):continue
+                key=sha((url+'|'+claim['id']).encode())[:24]
+                if key in discovered:continue
+                record={'url':url,'claim':claim,'title':job['title'],'status':'notice_non_originale','at':now(),'manifests':[]}
+                try:
+                    print('AGENT ARCHIVISTE :',claim['id'],url,flush=True)
+                    # Explicit manifest observed in actual search: the review worker
+                    # independently checks its contents, policy and licence.
+                    if 'manifest' in urlparse(url).path.lower() and 'iiif' in url.lower():
+                        record['manifests']=[url]
+                    else:
+                        record['title']=nav.navigate(url)
+                        rendered=nav.page.content().encode('utf-8')
+                        hits=links_from_html(rendered,nav.page.url,claim)
+                        record['manifests']=[h['url'] for h in hits if permitted(h['url']) and 'manifest' in urlparse(h['url']).path.lower() and 'iiif' in h['url'].lower()][:3]
+                        record['links']=[h['url'] for h in hits if permitted(h['url'])][:10]
+                        record['status']='notice_consultee_non_originale'
+                except Exception as exc:
+                    record.update(status='acces_impossible',error=str(exc)[:400])
+                    print('INCIDENT :',str(exc)[:400],flush=True)
+                discovered[key]=record
+                write_json(folder/'decouvertes.json',discovered)
+                write_report(root,g)
+                if nav.requests>=180 or nav.policy.calls>=120:break
         finally:nav.close();browser.close()
+
+def build_graph(root):
+    rows=parse_list((root/'config/pchargelegue-bouchaud.md').read_text(encoding='utf-8'))
+    return connect_clues(graph(rows,read_json(root/'data/genealogie.json')),read_json(root/'config/cabinet-clues.json'))
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -172,8 +218,7 @@ def main():
     a=p.parse_args();root=Path(a.root).resolve()
     folder=root/'preuves/cabinet';folder.mkdir(parents=True,exist_ok=True)
     with campaign_lock(folder):
-        rows=parse_list((root/'config/pchargelegue-bouchaud.md').read_text(encoding='utf-8'))
-        g=connect_clues(graph(rows,read_json(root/'data/genealogie.json')),read_json(root/'config/cabinet-clues.json'))
+        g=build_graph(root)
         write_report(root,g)
         print('Cabinet:',len(g['people']),'fiches;',len(g['relations']),'filiations;',len(g['missions']),'missions;',len(g['clues']),'relevés',flush=True)
         if a.collect:collect(root,g)

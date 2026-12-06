@@ -72,3 +72,24 @@ Pour le plan uniquement, sans requête réseau :
     docker compose run --rm cabinet
 
 (utiliser explicitement `docker compose run --rm cabinet --root /opt/app` pour remplacer la commande --collect).
+
+### Campagne IA complète (3 étapes séparées)
+
+    docker compose -f compose.yaml -f compose.gpu.yaml --profile cabinet up -d --build web cabinet-relecture
+    docker compose -f compose.yaml -f compose.gpu.yaml logs -f cabinet-plan cabinet cabinet-relecture
+
+Le directeur local Qwen classe les missions historiques déjà observées. Au maximum
+quatre requêtes Tavily nouvelles sont proposées par défaut (0 pour désactiver avec
+GENEALOGIE_CABINET_WEB_BUDGET=0). Les résultats réels, jamais des URL générées par
+l'IA, sont transmis à Chromium. Les visites et les refus sont conservés.
+Le relecteur Qwen lit les captures et tente de récupérer jusqu'à 4 manifestes
+IIIF et 4 images par manifeste sous droits explicites, dans la limite de 12
+fichiers conservés. Images et extraits ne constituent pas une preuve validée.
+Le service navigateur reste isolé de l'API Ollama. Les stages s'arrêtent à la fin
+de la campagne ; aucune boucle infinie, aucun contournement de protections.
+La découverte d'une visionneuse non compatible nécessite encore un adaptateur
+spécifique. Aucun original n'est garanti. Le répertoire preuves/cabinet contient
+le graphe, la file, les captures et les documents éventuellement collectés.
+
+Plan déterministe seul, sans réseau ni modèle :
+`docker compose run --rm --no-deps cabinet --root /opt/app`.

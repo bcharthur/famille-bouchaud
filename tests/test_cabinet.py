@@ -22,3 +22,7 @@ class CabinetTests(unittest.TestCase):
         c={'person':'Jean BOUCHAUD','year':1809,'variants':['BOUCHAUD','BOUCHAULT'],'spouse':'Radegonde Victoire ARTAULT'}
         self.assertTrue(matches_row('Contrat de Mariage PELISSON Pierre Joseph 14 10 1809 BOUCHAULT Jean ARTAULT Radégonde Victoire',c))
         self.assertFalse(matches_row('Contrat de Mariage PELISSON Pierre Joseph 14 10 1809 BOUCHAULT Pierre ARTAULT Radégonde Victoire',c))
+
+    def test_model_plan_cannot_invent_jobs(self):
+        from genealogie.cabinet_ai import valid_order
+        self.assertEqual(valid_order({'ordre':[2,2,999,-1,'1',True]},4),[2,0,1,3])
