@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **15 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **18 dossiers référencés, dont 15 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -62,6 +62,14 @@ flowchart TD
 
 - **François BOUCHAUD** : né le 19 avril 1706, baptisé le 20 avril à Saint-Pierre de Sanxay. Le manuscrit nomme ses parents Charles Bouchaud et Marie Rouleau, son épouse. Résidence à Prailles, paroisse possiblement de Nesdes (lecture à confirmer). [Acte original](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/acte-bapteme.png) · [PDF](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/dossier.pdf) · [Baptême 1706](#piece-b1706-0420).
 - **Charles BOUCHAUD / BOUCHAULT** : le défunt de Sanxay, métayer d'environ 76 ans, est décédé le 11 mai 1751. Deux exemplaires concordants (9 E 305 2 1, vue 102/103 et collection communale 4338, vue 43/136) renforcent les lectures La Paragère et Roudier, curé de Sanxay. [Vue 102](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture.png) · [Vue 43](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture-exemplaire-2.png) · [PDF initial](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf) · [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511). Les deux actes ne nomment aucun parent ni conjoint : l'identité avec le père de François reste à consolider.
+
+### Indices du XVIIe siècle
+
+- [Mariage de Louise en 1694](#piece-m1694-1123) : signature M. Bouchault, attribution à Michel incertaine.
+- [Mariage de Jeanne en 1697](#piece-m1697-1119) : signature Bouchault, identité incertaine.
+- [Parrainage de Charles en 1697](#piece-p1697-1230) : homonyme possible, pas de filiation explicite.
+
+La filiation Charles–Michel reste hypothétique. Les registres présentent des dommages (« pages brûlées ») ; aucune disparition précise d'acte n'est démontrée.
 
 ### État des filiations de père en père
 
@@ -282,6 +290,40 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-p1697-1230"></a>
+
+### BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)
+
+AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · même vue que M1697-1119 · [Dossier](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/README.md)
+
+- Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier.
+- Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie.
+
+**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+
+<a id="piece-m1697-1119"></a>
+
+### BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697
+
+AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 40/70 (référence collaborative à confirmer) · [Dossier](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/README.md)
+
+- Jacques Roulleau et Jeanne Bouchault mariés le 19 novembre 1697.
+- Signature Bouchault ; prénom et parenté non précisés.
+
+**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+
+<a id="piece-m1694-1123"></a>
+
+### BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694
+
+AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 29/70 (référence collaborative à confirmer) · [Dossier](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/README.md)
+
+- Sébastien Guerineau et Louise Bouchault mariés le 23 novembre 1694.
+- Signature « M. Bouchault » (lecture probable) ; possible Michel, sans preuve de son identité ou de sa parenté.
+- Certificat du curé de Vasles (lecture probable).
+
+**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
 
 <a id="piece-n1832-0320"></a>
 
