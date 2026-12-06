@@ -34,7 +34,7 @@ jobs:
           python - <<'PY'
           from genealogie.investigate import Fetcher, LOCATION_DATA, location_catalogues
           f = Fetcher()
-          raw, ct, final = f.fetch(LOCATION_DATA)
+          raw, ct, final = f.fetch_location_data()
           print("CSV réel :", len(raw), "octets", ct, final)
           places = location_catalogues(raw, ["Ménigoute", "Saint-Germier", "Sanxay"])
           print(places)
