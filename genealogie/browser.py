@@ -9,7 +9,7 @@ from .model import read_json, write_json, norm, sha, now, name_match
 from .auto import campaign_lock
 
 DIRECTORY="https://www.relevesdu79.fr/php/affipat2.php?let=B"
-FORMS="https://relevesdu79.fr/php/afficher.php"
+FORMS="https://www.relevesdu79.fr/php/afficher.php"
 HOSTS={"relevesdu79.fr","www.relevesdu79.fr","archives-deux-sevres-vienne.fr",
        "www.archives-deux-sevres-vienne.fr","francearchives.gouv.fr","www.francearchives.gouv.fr",
        "www.genea86.org","gallica.bnf.fr"}
@@ -39,8 +39,8 @@ def claim_rows(rows,c):
         n=norm(t)
         if not t or len(t)>2500:continue
         if not any(re.search(r'\b'+re.escape(norm(v))+r'\b',n) for v in names):continue
-        years=[int(y) for y in re.findall(r'\b(1[5-9]\d{2}|19[0-2]\d)\b',n)]
-        if not years or not any(abs(y-c['year'])<=25 and y<=1926 for y in years):continue
+        years=[int(y) for y in re.findall(r'\b(1[5-9]\d{2}|20[0-2]\d)\b',n)]
+        if not years or any(y>1926 for y in years) or not any(abs(y-c['year'])<=25 for y in years):continue
         # A surname + year is only a weak clue; require locality or given name.
         if norm(c['commune']) not in n and not name_match(c['names'][0],t):continue
         out.append({'claim':c['id'],'excerpt':t,'cotes':archive_references(t),
@@ -73,7 +73,10 @@ def plan(root,state,selected):
             add_job(state,DIRECTORY,c['id'],'directory')
         for h in hints.get('catalogues',[]):
             if norm(h['commune'])==norm(c['commune']) and h['start']<=c['year']<=h['end']:
-                if h['url']!=FORMS:add_job(state,h['url'],c['id'])
+                if urlparse(h['url']).path!='/php/afficher.php':add_job(state,h['url'],c['id'])
+        # Public result observed independently, not evidence of kinship.
+        if n in VARIANTS and norm(c['commune'])=='menigoute' and 1780<=c['year']<=1876:
+            add_job(state,'https://www.relevesdu79.fr/php/affiactv3.php?limite=200088',c['id'])
         # Public portal entry already present in repository configuration.
         add_job(state,"https://archives-deux-sevres-vienne.fr/archive/resultats/etatcivil/n:100",c['id'])
     return {c['id']:c for c in cs}
@@ -214,28 +217,41 @@ def run(root,selected,max_pages,daemon,retry):
                     pending=[j for j in state['jobs'].values() if j['claim'] in by and j['status']=='pending']
                     if not pending:break
                     j=min(pending,key=lambda x:(x['depth'],x['attempts']))
-                    j['attempts']+=1;state['status']='navigation : '+j['url'];save(root,state)
+                    # Reuse a single observed page for all selected claims sharing the same job.
+                    group=[x for x in pending if (x['url'],x['mode'],x['term'])==(j['url'],j['mode'],j['term'])]
+                    for x in group:x['attempts']+=1
+                    state['status']='navigation : '+j['url'];save(root,state)
                     print('NAVIGATE',j['claim'],j['url'],j['term'],flush=True)
                     try:
                         title=n.navigate(j['url'])
                         if j['mode']=='surname':title=n.surname_form(j['term'])
-                        clues,links=n.observed(by[j['claim']],j)
-                        for v in clues:
-                            v['url']=n.page.url
-                            state['clues'][sha((v['claim']+'|'+v['url']+'|'+v['excerpt']).encode())[:24]]=v
-                        for h in links:add_job(state,h['url'],j['claim'],depth=j['depth']+1)
+                        clues=[];links=[]
+                        for x in group:
+                            found,follow=n.observed(by[x['claim']],x)
+                            clues.extend(found);links.extend(follow)
+                            for v in found:
+                                v['url']=n.page.url
+                                state['clues'][sha((v['claim']+'|'+v['url']+'|'+v['excerpt']).encode())[:24]]=v
+                            for h in follow:add_job(state,h['url'],x['claim'],depth=x['depth']+1)
+                            x['status']='done';x.pop('error',None)
                         # Screenshots are consultation traces only, never original acts.
                         capture=None
                         if clues:
                             fn=sha((n.page.url+'|'+j['claim']+'|'+j['term']).encode())[:24]+'.png'
                             folder=base/'captures';folder.mkdir(exist_ok=True)
-                            n.page.screenshot(path=str(folder/fn),full_page=False,timeout=12000)
-                            capture='captures/'+fn
-                        state['visits'].append({'url':n.page.url,'title':title,'status':'notice ou relevé','capture':capture,'at':now()})
+                            try:
+                                n.page.screenshot(path=str(folder/fn),full_page=False,timeout=12000)
+                                capture='captures/'+fn
+                            except Exception as exc:
+                                print('Capture indisponible :',str(exc)[:200],flush=True)
+                        state['visits'].append({'url':n.page.url,'title':title,'status':'notice ou relevé','capture':capture,'at':now(),'claim_ids':[x['claim'] for x in group]})
                         j['status']='done';j.pop('error',None)
                         print('OBSERVED',len(clues),'indices',len(links),'liens',flush=True)
-                    except PermissionError as e:j.update(status='blocked',error=str(e))
-                    except Exception as e:j.update(status='error',error=str(e)[:800])
+                    except PermissionError as e:
+                        for x in group:x.update(status='blocked',error=str(e))
+                    except Exception as e:
+                        for x in group:
+                            if x['status']!='done':x.update(status='error',error=str(e)[:800])
                     processed+=1;save(root,state)
                     if n.requests>=180 or n.policy.calls>=120:break
             finally:n.close();browser.close()

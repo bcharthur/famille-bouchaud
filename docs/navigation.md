@@ -28,8 +28,11 @@ Pour une nouvelle tentative explicite après un incident, ajouter --retry-blocke
 Les refus, protections, connexions et robots non vérifiables restent bloquants.
 Aucun contournement, aucun identifiant, aucune navigation de paiement.
 Pas de recherche de personnes vivantes ; les lignes retenues restent historiques.
-Les résultats du navigateur sont des indices ou notices, et ne modifient pas
-l'arbre ni les résultats du moteur d'investigation. Les captures de consultation
+Les résultats du navigateur sont des indices ou notices et ne modifient pas
+l'arbre. Au prochain démarrage du moteur investigation, les indices de la cible
+sont importés dans les relevés ; les liens officiels d'archives observés (hors
+fichiers binaires) sont ajoutés à sa file. Aucun téléchargement automatique dans
+le navigateur et aucune promotion en preuve. Les autres liens restent consultables. Les captures de consultation
 ne sont pas des actes originaux.
 
 Sources initiales : formulaire public du 79, répertoire alphabétique B,
@@ -43,3 +46,5 @@ relevé avec un original. Les tests de Chromium ne prouvent pas l'accès aux arc
 
 Documentation Playwright : https://playwright.dev/python/docs/docker
 Profil seccomp officiel : https://github.com/microsoft/playwright/blob/main/utils/docker/seccomp_profile.json
+
+Source nominative réellement observée : https://www.relevesdu79.fr/php/affiactv3.php?limite=200088 (contrat de mariage Louis Bouchaud / Jeanne Rigoumier, Ménigoute, 1813). Ce relevé n'établit aucun rattachement à la famille. La page est une piste pour les missions historiques compatibles, non une nouvelle preuve.

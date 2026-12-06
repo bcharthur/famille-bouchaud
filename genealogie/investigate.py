@@ -571,6 +571,21 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
                 if norm(c['commune'])==norm(h['commune']) and h['start']<=c['year']<=h['end']:
                     state['catalogue_hints'][h['url']]={**h,'status':'catalogue non probant'}
                     if allowed(h['url']):enqueue(state,{**h,'score':12},c,0)
+    # Consume observed browser clues without treating a transcription as an act.
+    navigation=read_json(root/'preuves/navigation/state.json',{}) or {}
+    for clue in navigation.get('clues',{}).values():
+        cid=clue.get('claim');c=by.get(cid)
+        if not c or not public_url(clue.get('url','')) or not allowed(clue['url']):continue
+        excerpt=clue.get('excerpt','')
+        if not isinstance(excerpt,str) or not excerpt.strip():continue
+        iid=sha(('browser|'+cid+'|'+clue['url']+'|'+excerpt).encode())[:24]
+        state['indices'].setdefault(iid,{'claim':cid,'url':clue['url'],'excerpt':excerpt,
+            'links':[],'status':'indice_releve_navigateur_non_original'})
+        for u in clue.get('links',[])[:8]:
+            if not isinstance(u,str) or not allowed(u):continue
+            if urlparse(u).hostname not in ('archives-deux-sevres-vienne.fr','www.archives-deux-sevres-vienne.fr','francearchives.gouv.fr','www.francearchives.gouv.fr'):continue
+            if Path(urlparse(u).path).suffix.lower() in BIN:continue
+            enqueue(state,{'url':u,'title':'Référence d’archive observée dans un relevé','score':25,'via':clue['url']},c,0)
     def persist():
         write_json(sp,state);report(root,state)
     def error(source,err):
