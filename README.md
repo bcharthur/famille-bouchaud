@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **19 dossiers référencés, dont 18 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **19 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -297,6 +297,10 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 ### BAUCAULT Michèle (lecture probable), vers 1640 - 31-01-1710 - Sépulture (attribution contestée)
 
+[Second exemplaire](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/acte-sepulture-exemplaire-2.png) · [Annotation](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/annote-exemplaire-2.png) · [PDF complémentaire](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/complement-vue-56.pdf)
+
+[Original](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/acte-sepulture.png) · [Annotation](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/annote.png) · [PDF](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/dossier.pdf) · [Transcription](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/transcription.md)
+
 AD86 · Sanxay, Saint-Pierre · BMS 1706–1712 · vue 32/65 · cote 9 E 305 1 4 (référence antérieure à vérifier) · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta325ad6b434491155/daogrp/0/1/idsearch:RECH_e613c0aeb74b06b8a8bcdf5f0489ad29?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta325ad6b434491155%2Fcanvas%2F0%2F32&vx=2620.84&vy=-1236.83&vr=0&vz=6.45084) · [Dossier](preuves/BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/README.md)
 
 - Sépulture du 31 janvier 1710 au Petit Forson, âge déclaré environ 70 ans (lecture de soixante-dix).
@@ -308,7 +312,7 @@ Second exemplaire : AD86 · Sanxay, Saint-Pierre · collection communale 4332 ·
 
 Le second exemplaire (vue 56/108) présente à nouveau le prénom Michèle, le patronyme Baucault (lecture probable), l'âge de soixante et dix et les mots « est morte au petit Forson ». Le même acte ne constitue pas un second décès.
 
-**Limites :** Deux exemplaires concordants lus, fichiers à importer. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
+**Limites :** Deux exemplaires concordants conservés dans le dépôt. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
 
 <a id="piece-p1697-1230"></a>
 

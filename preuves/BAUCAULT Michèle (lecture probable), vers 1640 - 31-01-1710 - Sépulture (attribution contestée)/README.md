@@ -15,7 +15,7 @@ AD86 · Sanxay, Saint-Pierre · BMS 1706–1712 · vue 32/65 · cote 9 E 305 1 4
 - Formulation « est morte » au féminin : l'attribution à Michel BOUCHAUD, père présumé de Charles, est contestée.
 - Un gendre Jean [Bandois ?] est mentionné ; aucun fils Charles ni épouse Louise Raffin nommés.
 
-**Limites :** Deux exemplaires concordants lus, fichiers à importer. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
+**Limites :** Deux exemplaires concordants conservés dans le dépôt. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
 
 ## Comparaison du second exemplaire
 
@@ -25,4 +25,14 @@ Le second exemplaire (vue 56/108) présente à nouveau le prénom Michèle, le p
 
 Une autre capture transmise montre une sépulture de Marie Boucault le 5 février 1710, âgée de vingt et cinq ans, en présence d'Antoine Boucault (lecture probable). Le numéro de vue propre à cette capture n'est pas confirmé. Aucun lien de parenté n'est exprimé avec Michèle, Michel ou Charles.
 
-**Conclusion :** Deux exemplaires concordants lus, fichiers à importer. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
+**Conclusion :** Deux exemplaires concordants conservés dans le dépôt. Prénom Michèle et formulation « est morte » au féminin : attribution à Michel fortement contestée, non retenue dans l'arbre. Aucun lien familial avec Charles n'est établi. La date de décès de Michel reste inconnue.
+
+## Documents conservés
+
+[Original](acte-sepulture.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Copie surlignée](annote.png)
+
+## Complément conservé
+
+[Vue 56](acte-sepulture-exemplaire-2.png) · [Annotation](annote-exemplaire-2.png) · [PDF complémentaire](complement-vue-56.pdf) · [Comparaison](comparaison.md) · [Contexte Marie Boucault](contexte-marie-boucault.png)
