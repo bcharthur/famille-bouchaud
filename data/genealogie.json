@@ -97,7 +97,7 @@
         "marg",
         "pcharge"
       ],
-      "note": "Matricule 936. 5 frères mentionnés ; père de 3 enfants mentionné dans la fiche (lecture à contrôler).",
+      "note": "Matricule 936, vue 516 : filiation et naissance déclarées. Rappel en 1940 ; combats non établis.",
       "gen": 4,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=2&p=ambroise&type=fiche"
@@ -132,9 +132,10 @@
         "succ44",
         "pcharge",
         "mil23",
-        "marindex"
+        "marindex",
+        "succ1903"
       ],
-      "note": "Date de naissance et parents à contrôler sur acte de 1868 ; décès et veuvage documentés.",
+      "note": "Matricule 661, vue 179 : date de naissance et filiation lisibles. Résidences Moulin Neuf (1903) et Bois-Pouvreau (1944) ; propriété non démontrée.",
       "gen": 5,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=1&p=ambroise&type=tree"
@@ -152,7 +153,7 @@
         "bigot",
         "pcharge"
       ],
-      "note": "1878 et Fénery selon arbre ; ancienne estimation 1883 non retenue. Date précise de décès inconnue.",
+      "note": "Nommée Germanie Angèle Bigot dans le matricule de son fils. Date de décès et statut matrimonial en 1944 à contrôler.",
       "gen": 5,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bigot&p=germaine+angele&type=fiche"
@@ -168,9 +169,10 @@
         "pcharge",
         "etienne",
         "mil88",
-        "preuveP09"
+        "preuveP09",
+        "succ1903"
       ],
-      "note": "Filiation de son fils selon arbre ; fiche militaire ancienne peu lisible.",
+      "note": "Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay. Ses propres parents et naissance restent à vérifier.",
       "gen": 6,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=jean+pierre&type=fiche"
@@ -185,9 +187,11 @@
       "src": [
         "pcharge",
         "etienne",
-        "preuveP09"
+        "preuveP09",
+        "mil88",
+        "succ1903"
       ],
-      "note": "",
+      "note": "Épouse nommée au matricule 661 et à la succession de 1903. Date de naissance à vérifier : lecture de la succession possiblement 2 décembre 1840, en divergence avec 1839.",
       "gen": 6,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=allard&p=francoise&type=fiche"
@@ -1011,7 +1015,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
       "note": "Décès en 1918 ne prouve pas une mort de guerre.",
       "gen": null,
@@ -1025,7 +1030,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
       "note": "",
       "gen": null,
@@ -1040,7 +1046,8 @@
       "place": "",
       "src": [
         "pcharge",
-        "bulletin18"
+        "bulletin18",
+        "succ1903"
       ],
       "note": "Mention de 1918 : identité à contrôler.",
       "gen": null,
@@ -1054,7 +1061,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
       "note": "",
       "gen": null,
@@ -1069,7 +1077,8 @@
       "place": "",
       "src": [
         "pcharge",
-        "etienne"
+        "etienne",
+        "succ1903"
       ],
       "note": "",
       "gen": null,
@@ -1083,7 +1092,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
       "note": "",
       "gen": null,
@@ -1438,8 +1448,11 @@
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle.",
-      "proofs": []
+      "note": "Filiation explicitement inscrite au matricule 936. Acte civil à obtenir.",
+      "proofs": [
+        "M1923-936"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "amb1903",
@@ -1449,30 +1462,43 @@
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle.",
-      "proofs": []
+      "note": "Filiation explicitement inscrite au matricule 936. Acte civil à obtenir.",
+      "proofs": [
+        "M1923-936"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "amb1868",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
-        "mil88"
+        "mil88",
+        "succ1903"
       ],
-      "note": "Original ancien peu lisible, acte à contrôler.",
-      "proofs": []
+      "note": "Filiation inscrite au matricule 661 et corroborée par la succession du père.",
+      "proofs": [
+        "M1888-661",
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "amb1868",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
-        "mil88"
+        "mil88",
+        "succ1903"
       ],
-      "note": "Original ancien peu lisible, acte à contrôler.",
-      "proofs": []
+      "note": "Filiation inscrite au matricule 661 et corroborée par la succession du père.",
+      "proofs": [
+        "M1888-661",
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jp1832",
@@ -2101,122 +2127,163 @@
     {
       "child": "fr1862",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant héritier nommé dans la succession de Jean-Pierre.",
+      "proofs": [
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "fr1862",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "alexandrine",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Prudence, veuve Quintard, mentionnée ; identité complète à recouper.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "alexandrine",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "alex1866",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant héritier nommé dans la succession de Jean-Pierre.",
+      "proofs": [
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "alex1866",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "theophile",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant héritier nommé dans la succession de Jean-Pierre.",
+      "proofs": [
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "theophile",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "antonin",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant héritier nommé dans la succession de Jean-Pierre.",
+      "proofs": [
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "antonin",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "celine",
       "parent": "jp1832",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant héritier nommé dans la succession de Jean-Pierre.",
+      "proofs": [
+        "S1903-73"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "celine",
       "parent": "allard",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "succ1903"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Enfant nommé dans la succession de son époux ; maternité à recouper sur acte individuel.",
+      "proofs": [
+        "S1903-73"
+      ]
     },
     {
       "child": "mlmanson",
@@ -2491,11 +2558,15 @@
       "b": "allard",
       "date": "1859-05-17",
       "place": "Ménigoute",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "etienne"
+        "etienne",
+        "succ1903"
       ],
-      "proofs": []
+      "proofs": [
+        "S1903-73"
+      ],
+      "note": "Union et mois de mai 1859 explicitement mentionnés ; jour 17 issu d'un relevé, acte de mariage à obtenir."
     },
     {
       "a": "jean1779",
@@ -2653,30 +2724,33 @@
     },
     {
       "id": "mil23",
-      "t": "Fiche matricule d’Ambroise (1903)",
-      "type": "original référencé, non conservé",
-      "ref": "AD79, R 759, Niort, classe 1923, vue 516/588, matricule 936",
+      "t": "Ambroise Bouchaud (1903) — registre matricule",
+      "type": "reproduction lue, fichiers à importer",
+      "ref": "AD79 · Niort · R 759 · matricule 936 · vue 516/588",
       "url": "https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137",
       "files": [],
-      "note": "Fils d’Ambroise et de Bigot Germanie Angèle ; cultivateur ; mention 5 frères ; arrivé au corps le 2 mars 1940."
+      "note": "Filiation explicite ; reproduction complète fournie.",
+      "document_id": "M1923-936"
     },
     {
       "id": "succ44",
-      "t": "Succession d’Ambroise (1868)",
-      "type": "original référencé, non conservé",
-      "ref": "AD79, 3 Q 19/482, vue 32, entrée 384, folio 33",
+      "t": "Ambroise Bouchaud (1868) — table des successions et absences",
+      "type": "reproduction lue, fichiers à importer",
+      "ref": "AD79 · Parthenay · 3 Q 19/482 · entrée 384",
       "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
       "files": [],
-      "note": "Cultivateur, 76 ans, Ménigoute, 28 mai 1944, veuf de Bigot Germaine Angèle. Le numéro de vue cité anciennement et celui du fichier ne sont pas équivalents."
+      "note": "Extrait de table : Bois-Pouvreau, sans preuve de propriété. Statut matrimonial et jour exact à contrôler.",
+      "document_id": "S1944-384"
     },
     {
       "id": "mil88",
-      "t": "Fiche matricule d’Ambroise (1868)",
-      "type": "original référencé, non conservé",
-      "ref": "AD79, classe 1888, R 646-2, vue 254, matricule 661",
-      "url": "https://www.geneanet.org/registres/view/1141645/254?individu_filter=31668531",
+      "t": "Ambroise Bouchaud (1868) — registre matricule",
+      "type": "reproduction lue, fichiers à importer",
+      "ref": "AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547",
+      "url": "https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433",
       "files": [],
-      "note": "Scan difficile à lire ; vérifier les noms des parents sur l’acte de naissance. Service militaire, mais mobilisation en 1914 non établie."
+      "note": "Vue exacte 179 (ancien lien 254 corrigé). La filiation est lisible.",
+      "document_id": "M1888-661"
     },
     {
       "id": "pcharge",
@@ -3136,6 +3210,16 @@
       "url": "https://geneafrance.net/france/mplf/?mplf=2806117",
       "files": [],
       "note": "Né 10/12/1898 Vasles, décédé 21/07/1918 Saint-Martin-d'Ablois, classe 1918, matricule recrutement 1104, Poitiers. Notice officielle liée mais inaccessible lors de la consultation."
+    },
+    {
+      "id": "succ1903",
+      "t": "Jean-Pierre Bouchaud — déclaration de succession",
+      "type": "reproduction lue, fichiers à importer",
+      "ref": "AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73",
+      "url": "https://www.geneanet.org/registres/view/1144007/103",
+      "files": [],
+      "note": "Déclaration complète, vues 103 droite et 104 gauche.",
+      "document_id": "S1903-73"
     }
   ],
   "events": [
@@ -3290,8 +3374,11 @@
         "mil23"
       ],
       "status": "corrobore",
-      "proofs": [],
-      "note": "Canonnier 2e classe ; promotion le 26 novembre 1923 ; certificat de bonne conduite accordé en 1924. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "M1923-936"
+      ],
+      "note": "Canonnier 2e classe ; promotion le 26 novembre 1923 ; certificat de bonne conduite accordé en 1924.",
+      "documente_apres_import": true
     },
     {
       "date": "1940-03-02",
@@ -3304,8 +3391,11 @@
         "mil23"
       ],
       "status": "corrobore",
-      "proofs": [],
-      "note": "Mobilisation pendant la guerre attestée ; combats, captivité et résistance inconnus. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "M1923-936"
+      ],
+      "note": "Mobilisation pendant la guerre attestée ; combats, captivité et résistance inconnus.",
+      "documente_apres_import": true
     },
     {
       "date": "1941-01-11",
@@ -3345,8 +3435,10 @@
         "succ44"
       ],
       "status": "corrobore",
-      "proofs": [],
-      "note": "Ménigoute, 76 ans, neuf jours avant le débarquement. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "S1944-384"
+      ],
+      "note": "Table de succession, 76 ans, Bois-Pouvreau ; jour exact à vérifier."
     },
     {
       "date": "1963",
@@ -3358,6 +3450,30 @@
       "src": [],
       "status": "contexte",
       "proofs": []
+    },
+    {
+      "date": "1903-09",
+      "t": "Succession de Jean-Pierre Bouchaud",
+      "detail": "Déclaration n°73, sept héritiers et terre à Sanxay.",
+      "persons": [
+        "jp1832",
+        "allard",
+        "fr1862",
+        "alexandrine",
+        "alex1866",
+        "amb1868",
+        "theophile",
+        "antonin",
+        "celine"
+      ],
+      "src": [
+        "succ1903"
+      ],
+      "proofs": [
+        "S1903-73"
+      ],
+      "status": "corrobore",
+      "documente_apres_import": true
     }
   ],
   "tasks": [
@@ -3617,48 +3733,83 @@
       "kind": "naissance",
       "value": "12 mai 1903, Ménigoute",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Date mentionnée dans le matricule, pas acte de naissance civil. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "M1923-936"
+      ],
+      "note": "Date et lieu déclarés au matricule ; acte civil non détenu.",
+      "src": [
+        "mil23"
+      ]
     },
     {
       "person": "amb1903",
       "kind": "militaire",
-      "value": "Service 1923 et rappel 1940",
+      "value": "Service à partir du 12 mai 1923 et rappel en 1940",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Ne prouve pas une participation à des combats. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "M1923-936"
+      ],
+      "note": "Arrivé au corps le 2 mars 1940. Ne prouve pas une participation à des combats.",
+      "src": [
+        "mil23"
+      ],
+      "documente_apres_import": true
     },
     {
       "person": "amb1868",
       "kind": "naissance",
-      "value": "27 février 1868",
+      "value": "27 février 1868, Ménigoute",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Scan partiellement lisible ; naissance à vérifier."
+      "proofs": [
+        "M1888-661"
+      ],
+      "note": "Date et lieu déclarés au matricule ; acte de naissance civil non détenu.",
+      "src": [
+        "mil88"
+      ]
     },
     {
       "person": "amb1868",
       "kind": "deces",
-      "value": "28 mai 1944",
+      "value": "Mai 1944, Ménigoute (Bois-Pouvreau) ; 28 mai à confirmer",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Table de succession ; acte civil non détenu. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "S1944-384"
+      ],
+      "note": "Table des successions, extrait seulement. Aucun titre de propriété.",
+      "src": [
+        "succ44"
+      ]
     },
     {
       "person": "bigot",
       "kind": "deces",
-      "value": "Avant le 28 mai 1944",
+      "value": "Date inconnue ; mention dans la table de 1944",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Veuvage attesté ; date exacte inconnue. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "S1944-384"
+      ],
+      "note": "Statut matrimonial et date de décès à confirmer sur actes ; la table seule ne suffit pas.",
+      "src": [
+        "succ44"
+      ]
     },
     {
       "person": "amb1868",
       "kind": "statut",
-      "value": "Veuf de Bigot Germaine Angèle au décès",
+      "value": "Cultivateur ; Moulin Neuf (1903), Bois-Pouvreau (1944)",
       "status": "corrobore",
-      "proofs": [],
-      "note": "Ne démontre pas la date du mariage. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
+      "proofs": [
+        "M1888-661",
+        "S1903-73",
+        "S1944-384"
+      ],
+      "note": "Résidences mentionnées ; propriété non démontrée.",
+      "src": [
+        "mil88",
+        "succ1903",
+        "succ44"
+      ]
     },
     {
       "person": "marguerite",
@@ -3686,9 +3837,15 @@
     {
       "person": "jp1832",
       "kind": "deces",
-      "value": "25 mars 1903",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "Mars 1903, Ménigoute ; 25 mars à confirmer",
+      "status": "corrobore",
+      "proofs": [
+        "S1903-73"
+      ],
+      "src": [
+        "succ1903"
+      ],
+      "note": "Décès et âge (71 ans) mentionnés dans la déclaration ; acte civil non détenu."
     },
     {
       "person": "jean1779",
@@ -3779,6 +3936,63 @@
         "aime-mplf-2806117"
       ],
       "note": "Notices dérivées de Mémoire des Hommes ; parenté non démontrée."
+    },
+    {
+      "person": "amb1868",
+      "kind": "militaire",
+      "value": "Classe 1888, matricule 661 ; périodes d'exercices au 114e RI",
+      "proofs": [
+        "M1888-661"
+      ],
+      "src": [
+        "mil88"
+      ],
+      "status": "corrobore",
+      "note": "Dispense pour frère au service. Libération définitive indiquée en 1918 ; participation à des combats non démontrée.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "amb1903",
+      "kind": "statut",
+      "value": "Cultivateur",
+      "proofs": [
+        "M1923-936"
+      ],
+      "src": [
+        "mil23"
+      ],
+      "status": "corrobore",
+      "note": "Profession indiquée au matricule.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "jp1832",
+      "kind": "succession",
+      "value": "Déclaration n°73 de septembre 1903 ; terre à Sanxay",
+      "proofs": [
+        "S1903-73"
+      ],
+      "src": [
+        "succ1903"
+      ],
+      "status": "corrobore",
+      "note": "Deux vues, sept héritiers ; valeur déclarée du terrain 1 000 F.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "amb1868",
+      "kind": "succession",
+      "value": "Héritier de Jean-Pierre en 1903 ; entrée de décès 384 en 1944",
+      "proofs": [
+        "S1903-73",
+        "S1944-384"
+      ],
+      "src": [
+        "succ1903",
+        "succ44"
+      ],
+      "status": "corrobore",
+      "note": "Déclaration de 1903 lue, déclaration détaillée de 1944 non retrouvée."
     }
   ]
 }

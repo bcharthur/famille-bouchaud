@@ -1,1 +1,153 @@
-[]
+[
+  {
+    "id": "M1888-661",
+    "title": "Ambroise Bouchaud (1868) — registre matricule",
+    "type": "militaire",
+    "ref": "AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547",
+    "date": "1888",
+    "url": "https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433",
+    "persons": [
+      "amb1868",
+      "jp1832",
+      "allard"
+    ],
+    "facts": [
+      "Naissance déclarée : 27 février 1868, Ménigoute.",
+      "Fils de Jean-Pierre et de Françoise Allard ; cultivateur.",
+      "Matricule 661, taille 1,67 m ; dispense, frère au service ; exercices au 114e régiment d’infanterie."
+    ],
+    "limit": "Reproduction du matricule, pas un acte civil de naissance. Le frère n'est pas identifié ; aucune participation à des combats établie.",
+    "images": [
+      {
+        "path": "M1888-661/r_646_2_179.jpg",
+        "annotated": "M1888-661/annote.png"
+      },
+      {
+        "path": "M1888-661/etat-civil.png"
+      },
+      {
+        "path": "M1888-661/signalement.png"
+      },
+      {
+        "path": "M1888-661/services.png"
+      }
+    ],
+    "pdf": "M1888-661/dossier.pdf",
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
+    "id": "M1923-936",
+    "title": "Ambroise Bouchaud (1903) — registre matricule",
+    "type": "militaire",
+    "ref": "AD79 · Niort · R 759 · matricule 936 · vue 516/588",
+    "date": "1923",
+    "url": "https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137",
+    "persons": [
+      "amb1903",
+      "amb1868",
+      "bigot"
+    ],
+    "facts": [
+      "Naissance déclarée : 12 mai 1903, Ménigoute.",
+      "Fils d’Ambroise et de Germanie Angèle Bigot ; cultivateur.",
+      "Incorporation le 12 mai 1923 ; arrivé au corps le 2 mars 1940."
+    ],
+    "limit": "Reproduction du matricule, pas un acte civil de naissance ; participation à des combats non établie.",
+    "images": [
+      {
+        "path": "M1923-936/r_759_516.jpg",
+        "annotated": "M1923-936/annote.png"
+      },
+      {
+        "path": "M1923-936/etat-civil.png"
+      },
+      {
+        "path": "M1923-936/services.png"
+      },
+      {
+        "path": "M1923-936/conseil-revision.png"
+      },
+      {
+        "path": "M1923-936/capture-page.png"
+      }
+    ],
+    "pdf": "M1923-936/dossier.pdf",
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
+    "id": "S1903-73",
+    "title": "Jean-Pierre Bouchaud — déclaration de succession",
+    "type": "succession",
+    "ref": "AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73",
+    "date": "1903-09-15",
+    "url": "https://www.geneanet.org/registres/view/1144007/103",
+    "persons": [
+      "jp1832",
+      "allard",
+      "fr1862",
+      "alexandrine",
+      "alex1866",
+      "amb1868",
+      "theophile",
+      "antonin",
+      "celine"
+    ],
+    "facts": [
+      "Jean-Pierre, 71 ans, époux de Françoise Allard ; décès en mars 1903 (jour à recouper).",
+      "Sept enfants héritiers désignés ; mariage en mai 1859.",
+      "Ambroise, Alexandre, Théophile et Céline résident au Moulin Neuf.",
+      "Terre d’environ un hectare à Sanxay, évaluée à 1 000 F ; 304 F de base restante aux sept enfants."
+    ],
+    "limit": "Vues 103 droite et 104 gauche uniquement. Ne prouve ni les parents de Jean-Pierre, ni la propriété du Moulin Neuf. La date civile du décès et le toponyme restent à contrôler.",
+    "images": [
+      {
+        "path": "S1903-73/3_q_26_132_103.jpg",
+        "annotated": "S1903-73/annote.png"
+      },
+      {
+        "path": "S1903-73/3_q_26_132_104.jpg"
+      }
+    ],
+    "pdf": "S1903-73/dossier.pdf",
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
+    "id": "S1944-384",
+    "title": "Ambroise Bouchaud (1868) — table des successions et absences",
+    "type": "succession (table)",
+    "ref": "AD79 · Parthenay · 3 Q 19/482 · entrée 384",
+    "date": "1944-05",
+    "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
+    "persons": [
+      "amb1868",
+      "bigot"
+    ],
+    "facts": [
+      "Ambroise Bouchaud, cultivateur, 76 ans, Ménigoute (Bois-Pouvreau).",
+      "Décès en mai 1944 ; Bigot Germanie Angèle mentionnée."
+    ],
+    "limit": "Extrait photographié de la table, pas la déclaration de mutation par décès. Jour exact et préfixe matrimonial à relire ; ne prouve aucune propriété au Bois-Pouvreau. Correspondance exacte de la vue du lien à contrôler.",
+    "images": [
+      {
+        "path": "S1944-384/table-page.png",
+        "annotated": "S1944-384/annote.png"
+      },
+      {
+        "path": "S1944-384/extrait-1.png"
+      },
+      {
+        "path": "S1944-384/extrait-2.png"
+      }
+    ],
+    "pdf": "S1944-384/dossier.pdf",
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "partiel"
+  }
+]
