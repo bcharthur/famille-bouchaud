@@ -173,9 +173,10 @@
         "etienne",
         "mil88",
         "preuveP09",
-        "succ1903"
+        "succ1903",
+        "ad79-t1832-jp"
       ],
-      "note": "Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay. Ses propres parents et naissance restent à vérifier.",
+      "note": "Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay. Ses propres parents et naissance restent à vérifier. Table annuelle 1832 : entrée Jean Pierre Bouchaud au 20 mars (date d'acte) ; naissance le 19 mars encore à vérifier, parents non indiqués.",
       "gen": 6,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=jean+pierre&type=fiche"
@@ -213,9 +214,11 @@
         "preuveP10",
         "deces1856-21",
         "cm1809-14419",
-        "danrob3-jean1779"
+        "danrob3-jean1779",
+        "ad79-n1819-0215",
+        "ad79-n1821-0115"
       ],
-      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10). Acte n°21 : décès le 10/10/1856 à midi, 77 ans, naissance déclarée à Ménigoute ; Saint-Germier et 26/10/1779 restent à vérifier. Contrat du 14/10/1809 : relevé et cote obtenus, original non numérisé en ligne selon inventaire.",
+      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10). Acte n°21 : décès le 10/10/1856 à midi, 77 ans, naissance déclarée à Ménigoute ; Saint-Germier et 26/10/1779 restent à vérifier. Contrat du 14/10/1809 : relevé et cote obtenus, original non numérisé en ligne selon inventaire. Acte Marie Anne du 15/02/1819 : fermier, 39 ans ; acte Radegonde du 15/01/1821 : cultivateur. Les deux actes nomment l'épouse Radegonde Victoire Artault.",
       "gen": 7,
       "living": false
     },
@@ -232,7 +235,9 @@
         "preuveP09",
         "preuveP10",
         "deces1856-21",
-        "cm1809-14419"
+        "cm1809-14419",
+        "ad79-n1819-0215",
+        "ad79-n1821-0115"
       ],
       "note": "",
       "gen": 7,
@@ -732,7 +737,8 @@
       "place": "",
       "src": [
         "pcharge",
-        "cm1809-14419"
+        "cm1809-14419",
+        "ad79-n1819-0215"
       ],
       "note": "",
       "gen": 8,
@@ -1526,6 +1532,77 @@
         "deces1856-21"
       ],
       "note": "Déclarant du décès de Jean Bouchaud le 10/10/1856, âgé de 44 ans, dit fils du défunt. Mère non indiquée.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "marieanne1819",
+      "n": "Marie Anne BOUCHAUD",
+      "b": "1819-02-14",
+      "d": "1901",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "ad79-n1819-0215",
+        "danrob3-jean1779"
+      ],
+      "note": "Naissance attestée sur capture ; décès 1901 selon arbre collaboratif à vérifier.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "radegonde1821",
+      "n": "Radegonde BOUCHAUD",
+      "b": "1821-01-15",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "ad79-n1821-0115"
+      ],
+      "note": "Fille de Jean et Radegonde Victoire Artault, acte de naissance lu.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "louis1832",
+      "n": "Louis BOUCHAUD",
+      "b": "1832-04-22",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "note": "Acte n°13 ; foyer distinct, non relié à la lignée directe.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "francois1804-candidat",
+      "n": "François BOUCHAUD",
+      "b": "vers 1804",
+      "d": "",
+      "job": "Cultivateur",
+      "place": "Ménigoute",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "note": "Père de Louis, 28 ans en avril 1832 ; identité distincte à vérifier.",
+      "gen": null,
+      "living": false
+    },
+    {
+      "id": "radegonde-sem-candidat",
+      "n": "Radegonde [SEMETÉ ?]",
+      "b": "",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "note": "Épouse de François, mère de Louis ; patronyme à confirmer par relecture.",
       "gen": null,
       "living": false
     }
@@ -2753,6 +2830,84 @@
         "D1856-21"
       ],
       "documente_apres_import": true
+    },
+    {
+      "child": "marieanne1819",
+      "parent": "jean1779",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1819-0215"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "proofs": [
+        "N1819-0215"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "child": "marieanne1819",
+      "parent": "artault",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1819-0215"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "proofs": [
+        "N1819-0215"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "child": "radegonde1821",
+      "parent": "jean1779",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1821-0115"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "proofs": [
+        "N1821-0115"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "child": "radegonde1821",
+      "parent": "artault",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1821-0115"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "proofs": [
+        "N1821-0115"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "child": "louis1832",
+      "parent": "francois1804-candidat",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "proofs": [
+        "N1832-13"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "child": "louis1832",
+      "parent": "radegonde-sem-candidat",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer. Patronyme maternel incertain.",
+      "proofs": [
+        "N1832-13"
+      ],
+      "documente_apres_import": true
     }
   ],
   "unions": [
@@ -2982,6 +3137,20 @@
       ],
       "note": "Épouse au recensement de 1936 ; date et lieu du mariage inconnus.",
       "documente_apres_import": true
+    },
+    {
+      "a": "francois1804-candidat",
+      "b": "radegonde-sem-candidat",
+      "date": "",
+      "place": "Ménigoute",
+      "status": "corrobore",
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "proofs": [
+        "N1832-13"
+      ],
+      "note": "Épouse légitime selon acte de Louis ; patronyme incertain, mariage non retrouvé."
     }
   ],
   "sources": [
@@ -3531,6 +3700,46 @@
       "url": "https://gw.geneanet.org/danrob3?lang=fr&n=bouchaud&p=jean&type=fiche",
       "files": [],
       "note": "Décès donné le 9/10/1856, contredit par acte n°21 (10/10). Naissance vers 1779 à Ménigoute. Deux filles déclarées Marie Anne (1819–1901) et Marie (1828–1887), à vérifier."
+    },
+    {
+      "id": "ad79-n1819-0215",
+      "t": "Marie Anne Bouchaud — naissance et table annuelle",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · naissances 1819 · acte du 15/02/1819 ; table annuelle 1819–1820 · cote et vues à compléter",
+      "url": "",
+      "files": [],
+      "note": "Captures lues, cote et vues à compléter, fichiers à importer. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
+      "document_id": "N1819-0215"
+    },
+    {
+      "id": "ad79-n1821-0115",
+      "t": "Radegonde Bouchaud — acte de naissance",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · naissances 1821 · acte du 15/01/1821 · cote et vue à compléter",
+      "url": "",
+      "files": [],
+      "note": "Capture lue, cote et vue à compléter, fichier à importer. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
+      "document_id": "N1821-0115"
+    },
+    {
+      "id": "ad79-n1832-13",
+      "t": "Louis Bouchaud — naissance, acte n°13",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · naissances 1832 · acte n°13 du 23/04/1832 · cote et vue à compléter",
+      "url": "",
+      "files": [],
+      "note": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture lue, cote et vue à compléter, fichier à importer.",
+      "document_id": "N1832-13"
+    },
+    {
+      "id": "ad79-t1832-jp",
+      "t": "Jean-Pierre Bouchaud — entrée de la table des naissances",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · table annuelle des naissances 1832 · entrée Bouchaud Jean Pierre, 20 mars · cote et vue à compléter",
+      "url": "",
+      "files": [],
+      "note": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, fichier à importer.",
+      "document_id": "T1832-JP"
     }
   ],
   "events": [
@@ -3883,6 +4092,76 @@
         "D1856-21"
       ],
       "documente_apres_import": true
+    },
+    {
+      "date": "1819-02-15",
+      "t": "Marie Anne Bouchaud — naissance et table annuelle",
+      "detail": "Marie Anne est née le 14 février 1819 vers sept heures du soir ; acte du 15 février à dix heures du matin. Père Jean Bouchaud, 39 ans, fermier ; mère Radegonde Victoire Artault, son épouse. Jean Artault, 50 ans, fermier, est désigné grand-père du nouveau-né ; Jacques Artault, 28 ans, fermier, est témoin. La table annuelle confirme l'entrée Marie Anne Bouchaud au 15 février.",
+      "persons": [
+        "marieanne1819",
+        "jean1779",
+        "artault",
+        "artault1762"
+      ],
+      "src": [
+        "ad79-n1819-0215"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "N1819-0215"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "date": "1821-01-15",
+      "t": "Radegonde Bouchaud — acte de naissance",
+      "detail": "Radegonde Bouchaud, née le matin du 15 janvier 1821, au domicile du père. Père Jean Bouchaud, cultivateur, demeure à la métairie de Boucaud (lecture probable) ; mère Radegonde Victoire Artault, épouse légitime. Témoins Jean Artault, 55 ans, et Jacques Artault, 27 ans, fermiers selon lecture ; l'âge de Jacques diffère de l'acte de 1819.",
+      "persons": [
+        "radegonde1821",
+        "jean1779",
+        "artault"
+      ],
+      "src": [
+        "ad79-n1821-0115"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "N1821-0115"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "date": "1832-04-23",
+      "t": "Louis Bouchaud — naissance, acte n°13",
+      "detail": "Louis Bouchaud, né la veille de la déclaration du 23 avril 1832 (22 avril), vers cinq heures du soir. Père François Bouchaud, cultivateur, 28 ans ; mère Radegonde, patronyme à confirmer (lecture provisoire Semeté). Témoins Pierre Bouchaud, 39 ans, et Jean Bouchaud, 53 ans, cultivateurs. Identités non établies.",
+      "persons": [
+        "louis1832",
+        "francois1804-candidat",
+        "radegonde-sem-candidat"
+      ],
+      "src": [
+        "ad79-n1832-13"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "N1832-13"
+      ],
+      "documente_apres_import": true
+    },
+    {
+      "date": "1832-03-20",
+      "t": "Jean-Pierre Bouchaud — entrée de la table des naissances",
+      "detail": "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832. L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera.",
+      "persons": [
+        "jp1832"
+      ],
+      "src": [
+        "ad79-t1832-jp"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "T1832-JP"
+      ]
     }
   ],
   "tasks": [
@@ -4657,6 +4936,19 @@
         "deces1856-21",
         "preuveP10"
       ]
+    },
+    {
+      "person": "jp1832",
+      "kind": "date_acte_naissance",
+      "value": "20 mars 1832 (entrée de table annuelle, acte intégral manquant)",
+      "status": "corrobore",
+      "proofs": [
+        "T1832-JP"
+      ],
+      "src": [
+        "ad79-t1832-jp"
+      ],
+      "note": "Ne confirme pas le jour de naissance ni la filiation."
     }
   ]
 }
