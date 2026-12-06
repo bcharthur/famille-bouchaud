@@ -1,0 +1,13 @@
+{
+  "units": [
+    {
+      "page": 1,
+      "text": "",
+      "method": "ocr",
+      "boxes": [],
+      "confidence": 0,
+      "extra": {}
+    }
+  ],
+  "errors": []
+}

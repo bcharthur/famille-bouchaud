@@ -217,15 +217,17 @@
       "Époux de Radegonde Victoire Artault ; fils de feu Jean et de Jeanne (graphie Seivet/Saivet à confirmer).",
       "Pierre Bouchaud, cultivateur âgé de 44 ans, est déclaré fils du défunt ; un second déclarant de 32 ans est désigné gendre (nom à confirmer)."
     ],
-    "limit": "Capture de l'acte lue le 06/12/2026 ; fichier image à importer dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
+    "limit": "Capture de l'acte lue le 06/12/2026 ; capture source conservée dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
     "images": [
       {
-        "path": "D1856-21/acte-deces.png"
+        "path": "D1856-21/acte-deces.png",
+        "annotated": "D1856-21/annote.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "D1856-21/dossier.pdf"
   },
   {
     "id": "CM1809-14419",
@@ -247,7 +249,7 @@
       "Radégonde Victoire ARTAULT, père Jean, mère Louise BOUET.",
       "Notice d'inventaire retrouvée : minutes de 1809, cote 3 E 14419, sans vues affichées ; commande de numérisation proposée."
     ],
-    "limit": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures à importer séparément.",
+    "limit": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures du relevé et de l’inventaire conservées ; manuscrit absent.",
     "images": [
       {
         "path": "CM1809-14419/releve.png"
@@ -256,9 +258,10 @@
         "path": "CM1809-14419/inventaire.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "partiel"
+    "local": true,
+    "status": "partiel",
+    "finalStatus": "partiel",
+    "pdf": "CM1809-14419/dossier.pdf"
   },
   {
     "id": "N1819-0215",
@@ -278,7 +281,7 @@
       "Jean Artault, 50 ans, fermier, est désigné grand-père du nouveau-né ; Jacques Artault, 28 ans, fermier, est témoin.",
       "La table annuelle confirme l'entrée Marie Anne Bouchaud au 15 février."
     ],
-    "limit": "Captures lues, cote et vues à compléter, fichiers à importer. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
+    "limit": "Captures lues, cote et vues à compléter, captures conservées. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
     "images": [
       {
         "path": "N1819-0215/acte.png"
@@ -287,9 +290,10 @@
         "path": "N1819-0215/table.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "N1819-0215/dossier.pdf"
   },
   {
     "id": "N1821-0115",
@@ -307,15 +311,16 @@
       "Père Jean Bouchaud, cultivateur, demeure à la métairie de Boucaud (lecture probable) ; mère Radegonde Victoire Artault, épouse légitime.",
       "Témoins Jean Artault, 55 ans, et Jacques Artault, 27 ans, fermiers selon lecture ; l'âge de Jacques diffère de l'acte de 1819."
     ],
-    "limit": "Capture lue, cote et vue à compléter, fichier à importer. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
+    "limit": "Capture conservée, cote et vue à compléter. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
     "images": [
       {
         "path": "N1821-0115/acte.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "N1821-0115/dossier.pdf"
   },
   {
     "id": "N1832-13",
@@ -333,15 +338,16 @@
       "Père François Bouchaud, cultivateur, 28 ans ; mère Radegonde, patronyme à confirmer (lecture provisoire Semeté).",
       "Témoins Pierre Bouchaud, 39 ans, et Jean Bouchaud, 53 ans, cultivateurs. Identités non établies."
     ],
-    "limit": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture lue, cote et vue à compléter, fichier à importer.",
+    "limit": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture conservée, cote et vue à compléter.",
     "images": [
       {
         "path": "N1832-13/acte.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "N1832-13/dossier.pdf"
   },
   {
     "id": "T1832-JP",
@@ -356,14 +362,15 @@
       "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832.",
       "L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera."
     ],
-    "limit": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, fichier à importer.",
+    "limit": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, capture conservée.",
     "images": [
       {
         "path": "T1832-JP/table.png"
       }
     ],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "partiel"
+    "local": true,
+    "status": "partiel",
+    "finalStatus": "partiel",
+    "pdf": "T1832-JP/dossier.pdf"
   }
 ]

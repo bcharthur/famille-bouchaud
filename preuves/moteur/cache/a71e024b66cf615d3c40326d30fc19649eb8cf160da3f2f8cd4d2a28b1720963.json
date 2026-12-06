@@ -1,0 +1,205 @@
+{
+  "units": [
+    {
+      "page": 1,
+      "text": "Michel BOUCHAULT † Louise RAFFIN †",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 2,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 3,
+      "text": "Louise BOUCHAULT ca 1671-1746 | (1694) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 4,
+      "text": "Louis ROULEAU ca 1660-1725 (1683) Catherine BRECHET ca 1664-1693",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 5,
+      "text": "Louis ROULEAU ca 1660-1725 (1695) Françoise QUINTARD 1664-1697",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 6,
+      "text": "Louis ROULEAU ca 1660-1725 (1698) Françoise BAILLON ca 1668-1744",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 7,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 8,
+      "text": "Louis ROULLEAU 1699-1742 | (1721) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 9,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 10,
+      "text": "Jean Pierre ROULLEAU 1701-1744 | (1726) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 11,
+      "text": "Michel BOUCHAULT † Louise RAFFIN † Louis ROULEAU ca 1660-1725 Catherine BRECHET ca 1664-1693 | | | | | | Charles BOUCHAUD ca 1675-1751 Marie ROULLEAU 1685-1756 | | | François BOUCHAUD 1706-1777",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 12,
+      "text": "Michel BOUCHAULT † |  | Louise RAFFIN † |  | Louis ROULEAU ca 1660-1725 |  | Catherine BRECHET ca 1664-1693",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 13,
+      "text": "| |  | | |  | | |  | |",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 14,
+      "text": " |  |  |  |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 15,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 16,
+      "text": " | Charles BOUCHAUD ca 1675-1751 |  |  |  | Marie ROULLEAU 1685-1756 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 17,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 18,
+      "text": " |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 19,
+      "text": " | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 20,
+      "text": " | François BOUCHAUD 1706-1777 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 21,
+      "text": "François BOUCHAUD : généalogie par Alain KREPLA (akrepla) - Geneanet\nMessage d'information du propriétaire de l'arbre\nBienvenue dans la généalogie de notre famille !\nCelle-ci n'est pas à jour et comporte encore des erreurs et\napproximations principalement liées à des données importées depuis\ndes sites en ligne.\nAujourd'hui, j'ai mis au point mon propre logiciel de généalogie\nqui, après copie et saisie des actes, me valide les liens de\nfiliation.\nSuite à quoi j'associe à chaque individu une note de validation\ndes liens enfant, parents et conjoint.\nActuellement de nombreuses données connues sont en cours de\nvérification et n'apparaissent pas sur GENEANET qui est mis à\njour que de temps en temps par export de fichier GEDCOM.\nToutefois, je remercie GENEANET et tous ses utilisateurs pour\nl'aide apportée dans mes recherches\nBon courage à tous, bonne chance dans vos recherches !\nAmicalement\nAlain\nMenu\nOutils de travail\nDonnées de l'arbre\nAide en ligne\nFamilles BROUILLARD, LEVEQUE, KREPLA, COURANDIERE\nRechercher\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche ex",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 22,
+      "text": "cées (par lieu, date, profession...)\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nFrançois\nBOUCHAUD\nSosa : 676\nGénération : 10\n676\nFrançois\nBOUCHAUD\nSosa :\n676\nNé le 19 avril 1706 (lundi) - Sanxay, 86600, Vienne, Nouvelle-Aquitaine, FRANCE\nDécédé le 26 octobre 1777 (dimanche) - Sanxay, 86600, Vienne, Nouvelle-Aquitaine, FRANCE,\nà l'âge de 71 ans\nLaboureur - Métayer\nParents\nCharles BOUCHAUD\nca 1675-1751\nMarie ROULLEAU\n1685-1756\nUnion(s)  et enfant(s)\nMarié\nle 30 septembre 1738 (mardi), Sanxay, 86600, Vienne, Nouvelle-Aquitaine, FRANCE,\navec\nLouise Anne ROULLEAU\n1719-1766\n(voir\nnote\n)\ndont\nJean BOUCHAULT\n1743-1815\nLouise Magdelaine\nMarie\nBOUCHAUD\n1755-1815\nMagdeleine BOUCHAUD\n1759-1801\nFrères et sœurs\nFrançois BOUCHAUD\n1706-1777\nMarianne BOUCHAULT\n1719-1779\nGrands parents paternels, oncles et tantes\nGrands parents maternels, oncles et tantes\nNotes\nNotes individuelles\nNOM : BOUCHAUD  Prénoms :   François  N° : 676\nCOPIE ACTE DE NAISSANCE OU DE BAPTEME : OK\nPère : BOUCHAUD Charles   Mère : ROULLEAU Marie\nPrénom dans l’acte : François\nCOPIE ACTE DE SEPULTURE OU DECES : OK\nNom et prénom dans l’acte : BOUCHAUD François\nPère : Non cité   Mère : Non citée\nConjoint : X - Pas cité\nComplément acte : Présents : François, Jean, Pierre et Louis BOUCHAUD enfants et parents ",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 23,
+      "text": "l’acte : François\nCOPIE ACTE DE SEPULTURE OU DECES : OK\nNom et prénom dans l’acte : BOUCHAUD François\nPère : Non cité   Mère : Non citée\nConjoint : X - Pas cité\nComplément acte : Présents : François, Jean, Pierre et Louis BOUCHAUD enfants et parents ?\nNotes concernant l'union\nCOPIE ACTE DE MARIAGE : OK\nNom et prénom dans acte : ROULLEAU Louise Anne\nPère : ROULLEAU André   Mère : PASQUIER Anne\nNom et prénom conjoint : BOUCHAUD François\nPère : BOUCHAUD Charles  Mère : ROULLEAU Marie\nComplément acte : Lui de cette paroisse - Elle ?\nSources\nNaissance: BMS 1706-1714 vue 5/108 - Baptême de BOUCHAUD François - 19 APR 1706 - AD86-SANXAY - Internet - 0000676_N\nUnion: BMS 1737-1744 vue 18/83 - Mariage de BOUCHAUD François et ROULLEAU Louise Anne - 30 SEP 1738 - AD86-SANXAY - Internet - 0000676&677_M\nDécès: BMS 1776-1782 vue 10/101 - Sépulture de BOUCHAUD François - 26 OCT 1777 - AD86-SANXAY - Internet - 0000676_D\nRechercher les actes correspondants\nArbre généalogique (jusqu’aux grands-parents)\nArbre d'ascendance\nArbre de descendance\nAuteur de cet arbre :\nAlain KREPLA\n(\nakrepla\n)\nCet utilisateur est membre Premium et bénéficie donc de nombreuses fonctionnalités avancées pour progresser : critères de recherche plus précis, accès illimité à tous les documents, alertes automatiques...\nDécouvrir l'abonnement premium\nContacter\nAmi(e) qui vient faire un tour dans l'historique de cette\nfamille soit le bienvenu !\nLes données sont loin d'être à jour, mais elles sont en cours de\nvérification.\nConsulte la note individuelle liée à chaque individu pour suivre\nl'avancement de ces vérifications.\nAut",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 24,
+      "text": "faire un tour dans l'historique de cette\nfamille soit le bienvenu !\nLes données sont loin d'être à jour, mais elles sont en cours de\nvérification.\nConsulte la note individuelle liée à chaque individu pour suivre\nl'avancement de ces vérifications.\nAutour de l'arbre :\nAnniversaires du jour\nStatistiques\n{{ asCtrl.bannerRights.title|translate }}\n{{ asCtrl.bannerRights.content|translate }}\n{{ 'gw_downgraded_access_back_to_max'|translate }}\nAccès :\nvisiteur\ninvité\néditeur\n|\nLiens contrastés :\nVisite guidée\nL'Arbre en Ligne utilise le logiciel Geneweb (version 7.0). \n        Conformément aux dispositions légales, vous pouvez demander le retrait de votre nom et des personnes sous votre responsabilité légale. Les personnes décédées n'entrent pas dans ce cadre. Les enfants majeurs, ou toutes autres personnes vivantes, doivent se manifester directement auprès du\npropriétaire de l'arbre\n.\n{{ 'media_v5_manager_loading' | translate }}\n{{ 'gw_plugin_viewer_edit_tools_disabled'|translate }}\n{{'media_v5_individu_add_individu'|translate}}\n{{ 'gw_plugin_viewer_add-individu_disabled'|translate }}\n{{ 'media_v5_manager_deposit_individus'|translate }}\n{{ 'media_v5_manager_deposit_infos'|translate }}\n{{ 'media_v5_manager_deposit_infos_title'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_title }}\n{{ 'media_v5_manager_deposit_infos_type'|translate }}\n:\n                                        {{ 'gw_plugin_viewer_doc_type_' + pCtrl.current.doc_type|translate }}\n{{ 'media_v5_manager_deposit_infos_date'|translate }}\n:\n                                        {{ pCtrl.g",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 25,
+      "text": "eposit_infos_type'|translate }}\n:\n                                        {{ 'gw_plugin_viewer_doc_type_' + pCtrl.current.doc_type|translate }}\n{{ 'media_v5_manager_deposit_infos_date'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_date_translated }}\n{{ 'media_v5_manager_deposit_infos_private'|translate }}\n:\n{{ 'media_v5_manager_deposit_infos_private_oui'|translate }}\n{{ 'media_v5_manager_deposit_infos_private_non'|translate }}\n{{ 'gw_plugin_viewer_alert_box_title'|translate }}\n{{ 'gw_plugin_viewer_alert_box_desc'|translate }}\n{{ 'gw_plugin_viewer_alert_box_link'|translate }}",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    }
+  ],
+  "errors": []
+}

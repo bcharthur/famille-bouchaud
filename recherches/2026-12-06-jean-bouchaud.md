@@ -25,3 +25,7 @@ Le lieu-dit, le nom du second déclarant et la graphie exacte de la mère néces
 2. Mariage civil du 07/11/1809, Ménigoute.
 3. Baptême vers le 26/10/1779, Saint-Germier et Ménigoute ; résoudre lieu/date.
 4. Commander le manuscrit 3 E 14419.
+
+## Mise à jour — import des fichiers
+
+Les captures et PDF de consultation sont maintenant conservés dans `preuves/`. Les mentions antérieures de fichiers à importer décrivent l’état au moment de la recherche. Les cotes et vues non fournies restent à compléter ; le manuscrit du contrat et l’acte intégral de Jean-Pierre restent à retrouver.

@@ -1,0 +1,165 @@
+{
+  "units": [
+    {
+      "page": 1,
+      "text": "Charles BOUCHAUD ca 1675-1751 Marie ROULLEAU 1685-1756",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 2,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 3,
+      "text": "Marianne BOUCHAULT 1719-1779 | (1747) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 4,
+      "text": "André ROULLEAU 1688- (1715) Anne PASQUIER 1696-1719",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 5,
+      "text": "André ROULLEAU 1688- (1722) Marie PASQUIER 1699-1769",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 6,
+      "text": "Charles BOUCHAUD ca 1675-1751 Marie ROULLEAU 1685-1756 André ROULLEAU 1688- Anne PASQUIER 1696-1719 | | | | | | François BOUCHAUD 1706-1777 Louise Anne ROULLEAU 1719-1766 | | | Jean BOUCHAULT 1743-1815",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 7,
+      "text": "Charles BOUCHAUD ca 1675-1751 |  | Marie ROULLEAU 1685-1756 |  | André ROULLEAU 1688- |  | Anne PASQUIER 1696-1719",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 8,
+      "text": "| |  | | |  | | |  | |",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 9,
+      "text": " |  |  |  |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 10,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 11,
+      "text": " | François BOUCHAUD 1706-1777 |  |  |  | Louise Anne ROULLEAU 1719-1766 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 12,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 13,
+      "text": " |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 14,
+      "text": " | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 15,
+      "text": " | Jean BOUCHAULT 1743-1815 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 16,
+      "text": "Jean BOUCHAULT : généalogie par Alain KREPLA (akrepla) - Geneanet\nMessage d'information du propriétaire de l'arbre\nBienvenue dans la généalogie de notre famille !\nCelle-ci n'est pas à jour et comporte encore des erreurs et\napproximations principalement liées à des données importées depuis\ndes sites en ligne.\nAujourd'hui, j'ai mis au point mon propre logiciel de généalogie\nqui, après copie et saisie des actes, me valide les liens de\nfiliation.\nSuite à quoi j'associe à chaque individu une note de validation\ndes liens enfant, parents et conjoint.\nActuellement de nombreuses données connues sont en cours de\nvérification et n'apparaissent pas sur GENEANET qui est mis à\njour que de temps en temps par export de fichier GEDCOM.\nToutefois, je remercie GENEANET et tous ses utilisateurs pour\nl'aide apportée dans mes recherches\nBon courage à tous, bonne chance dans vos recherches !\nAmicalement\nAlain\nMenu\nOutils de travail\nDonnées de l'arbre\nAide en ligne\nFamilles BROUILLARD, LEVEQUE, KREPLA, COURANDIERE\nRechercher\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exact",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 17,
+      "text": "s (par lieu, date, profession...)\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nJean\nBOUCHAULT\nSosa : 338\nGénération : 9\n338\nJean\nBOUCHAULT\nSosa :\n338\nNé le 12 février 1743 (mardi) - Nesdes, 86470, Vienne, Nouvelle-Aquitaine, FRANCE\nDécédé le 22 septembre 1815 (vendredi) - Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE,\nà l'âge de 72 ans\nLaboureur\nParents\nFrançois BOUCHAUD\n1706-1777\nLouise Anne ROULLEAU\n1719-1766\nUnion(s)  et enfant(s)\nMarié\nle 15 novembre 1774 (mardi), Saint-Germier, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE,\navec\nJeanne SAIVET\nca 1757-1828\n(voir\nnote\n)\ndont\nMadeleine BOUCHAUD\n1786-1848\nFrères et sœurs\nJean BOUCHAULT\n1743-1815\nLouise Magdelaine\nMarie\nBOUCHAUD\n1755-1815\nMagdeleine BOUCHAUD\n1759-1801\nGrands parents paternels, oncles et tantes\nGrands parents maternels, oncles et tantes\nNotes\nNotes individuelles\nNOM : BOUCHAULT  Prénoms :   Jean  N° : 338\nCOPIE ACTE DE NAISSANCE OU DE BAPTEME : OK\nPère : BOUCHAULT François   Mère : ROULLEAU Anne Louise\nPrénom dans l’acte : Jean\nCOPIE ACTE DE SEPULTURE OU DECES : OK\nNom et prénom dans l’acte : BOUCHAUD Jean\nPère : Non cité   Mère : Non citée\nConjoint : SAIVET Jeanne\nComplément acte : épouse vivante\nNotes concernant l'union\nCOPIE ACTE DE MARIAGE : OK\nNom et prénom dans acte : BOUCH",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 18,
+      "text": "ACTE DE SEPULTURE OU DECES : OK\nNom et prénom dans l’acte : BOUCHAUD Jean\nPère : Non cité   Mère : Non citée\nConjoint : SAIVET Jeanne\nComplément acte : épouse vivante\nNotes concernant l'union\nCOPIE ACTE DE MARIAGE : OK\nNom et prénom dans acte : BOUCHAULT Jean\nPère : BOUCHAULT François   Mère : ROULEAU Louise\nNom et prénom conjoint : CESVET Jeanne\nPère : CESVET Pierre  Mère : SUIRE Marie Anne\nComplément acte : Présents : père époux, Pierre BOUCHAULT oncle, François Pierre et Jacques BOUCHAULT frères,père épouse, Pierre BERNARD oncle, Pierre ROULEAU cousin et plusieurs autres\nSources\nNaissance: BMS 1718-1760 vue 56/122 - Baptême de BOUCHAULT Jean - 12 FEB 1743 - AD86-NESDES - Internet - 0000338_N\nUnion: BMS 1770-1792 vue 39/195 - Mariage de BOUCHAULT Jean et CESVET Jeanne - 15 NOV 1774 - AD79-SAINT-GERMIER - Internet - 0000338&339_M\nDécès: D 1803-1816 vue 165/176 - Décès de BOUCHAUD Jean - 23 SEP 1815 - AD79-MÉNIGOUTE - Internet - 0000338_D\nRechercher les actes correspondants\nArbre généalogique (jusqu’aux grands-parents)\nArbre d'ascendance\nArbre de descendance\nAuteur de cet arbre :\nAlain KREPLA\n(\nakrepla\n)\nCet utilisateur est membre Premium et bénéficie donc de nombreuses fonctionnalités avancées pour progresser : critères de recherche plus précis, accès illimité à tous les documents, alertes automatiques...\nDécouvrir l'abonnement premium\nContacter\nAmi(e) qui vient faire un tour dans l'historique de cette\nfamille soit le bienvenu !\nLes données sont loin d'être à jour, mais elles sont en cours de\nvérification.\nConsulte la note individuelle liée à chaque individu pour suivre\nl'",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 19,
+      "text": " premium\nContacter\nAmi(e) qui vient faire un tour dans l'historique de cette\nfamille soit le bienvenu !\nLes données sont loin d'être à jour, mais elles sont en cours de\nvérification.\nConsulte la note individuelle liée à chaque individu pour suivre\nl'avancement de ces vérifications.\nAutour de l'arbre :\nAnniversaires du jour\nStatistiques\n{{ asCtrl.bannerRights.title|translate }}\n{{ asCtrl.bannerRights.content|translate }}\n{{ 'gw_downgraded_access_back_to_max'|translate }}\nAccès :\nvisiteur\ninvité\néditeur\n|\nLiens contrastés :\nVisite guidée\nL'Arbre en Ligne utilise le logiciel Geneweb (version 7.0). \n        Conformément aux dispositions légales, vous pouvez demander le retrait de votre nom et des personnes sous votre responsabilité légale. Les personnes décédées n'entrent pas dans ce cadre. Les enfants majeurs, ou toutes autres personnes vivantes, doivent se manifester directement auprès du\npropriétaire de l'arbre\n.\n{{ 'media_v5_manager_loading' | translate }}\n{{ 'gw_plugin_viewer_edit_tools_disabled'|translate }}\n{{'media_v5_individu_add_individu'|translate}}\n{{ 'gw_plugin_viewer_add-individu_disabled'|translate }}\n{{ 'media_v5_manager_deposit_individus'|translate }}\n{{ 'media_v5_manager_deposit_infos'|translate }}\n{{ 'media_v5_manager_deposit_infos_title'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_title }}\n{{ 'media_v5_manager_deposit_infos_type'|translate }}\n:\n                                        {{ 'gw_plugin_viewer_doc_type_' + pCtrl.current.doc_type|translate }}\n{{ 'media_v5_manager_deposit_infos_date'|translate }}\n:\n              ",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 20,
+      "text": ".doc_title }}\n{{ 'media_v5_manager_deposit_infos_type'|translate }}\n:\n                                        {{ 'gw_plugin_viewer_doc_type_' + pCtrl.current.doc_type|translate }}\n{{ 'media_v5_manager_deposit_infos_date'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_date_translated }}\n{{ 'media_v5_manager_deposit_infos_private'|translate }}\n:\n{{ 'media_v5_manager_deposit_infos_private_oui'|translate }}\n{{ 'media_v5_manager_deposit_infos_private_non'|translate }}\n{{ 'gw_plugin_viewer_alert_box_title'|translate }}\n{{ 'gw_plugin_viewer_alert_box_desc'|translate }}\n{{ 'gw_plugin_viewer_alert_box_link'|translate }}",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    }
+  ],
+  "errors": []
+}

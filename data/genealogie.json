@@ -3,7 +3,7 @@
   "updated": "2026-12-06",
   "root": "arthur",
   "statuses": {
-    "documente": "Original vérifié et conservé (aucun actuellement)",
+    "documente": "Original vérifié et reproduction conservée",
     "corrobore": "Indication concordante, original à retrouver",
     "familial": "Témoignage familial",
     "collaboratif": "Arbre / transcription collaborative",
@@ -1761,7 +1761,7 @@
     {
       "child": "jean1779",
       "parent": "jean1742",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "etienne",
@@ -1769,17 +1769,16 @@
         "deces1856-21",
         "cm1809-14419"
       ],
-      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Fichier de l'acte à importer.",
+      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Capture de l’acte conservée.",
       "proofs": [
         "D1856-21",
         "CM1809-14419"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "jean1779",
       "parent": "sinvet",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "etienne",
@@ -1787,12 +1786,11 @@
         "deces1856-21",
         "cm1809-14419"
       ],
-      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Fichier de l'acte à importer.",
+      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Capture de l’acte conservée.",
       "proofs": [
         "D1856-21",
         "CM1809-14419"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "jean1742",
@@ -2821,93 +2819,86 @@
     {
       "child": "pierre1812",
       "parent": "jean1779",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "deces1856-21"
       ],
       "note": "Acte de décès du père : déclarant dit fils, 44 ans. Mère non établie.",
       "proofs": [
         "D1856-21"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "marieanne1819",
       "parent": "jean1779",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1819-0215"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée.",
       "proofs": [
         "N1819-0215"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "marieanne1819",
       "parent": "artault",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1819-0215"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée.",
       "proofs": [
         "N1819-0215"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "radegonde1821",
       "parent": "jean1779",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1821-0115"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée.",
       "proofs": [
         "N1821-0115"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "radegonde1821",
       "parent": "artault",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1821-0115"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée.",
       "proofs": [
         "N1821-0115"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "louis1832",
       "parent": "francois1804-candidat",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1832-13"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée.",
       "proofs": [
         "N1832-13"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "louis1832",
       "parent": "radegonde-sem-candidat",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "ad79-n1832-13"
       ],
-      "note": "Parents nommés dans l'acte de naissance ; capture lue, fichier à importer. Patronyme maternel incertain.",
+      "note": "Parents nommés dans l'acte de naissance ; capture lue, capture conservée. Patronyme maternel incertain.",
       "proofs": [
         "N1832-13"
-      ],
-      "documente_apres_import": true
+      ]
     }
   ],
   "unions": [
@@ -3675,21 +3666,26 @@
     {
       "id": "deces1856-21",
       "t": "Jean Bouchaud (vers 1779) — acte de décès n°21",
-      "type": "reproduction de l'acte lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961",
       "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27",
-      "files": [],
-      "note": "Capture de l'acte lue le 06/12/2026 ; fichier image à importer dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
+      "files": [
+        "preuves/D1856-21/acte-deces.png"
+      ],
+      "note": "Capture de l'acte lue le 06/12/2026 ; capture source conservée dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
       "document_id": "D1856-21"
     },
     {
       "id": "cm1809-14419",
       "t": "Jean Bouchault × Radégonde Victoire Artault — contrat de mariage (relevé)",
-      "type": "relevé notarial",
+      "type": "relevé ou table conservé(e)",
       "ref": "AD79 · 3 E 14419 · Ménigoute · Pierre Joseph Pélisson (père) · 14/10/1809 · relevé n°250755",
       "url": "https://www.relevesdu79.fr/php/affiactp.php?ctr=250755",
-      "files": [],
-      "note": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures à importer séparément.",
+      "files": [
+        "preuves/CM1809-14419/releve.png",
+        "preuves/CM1809-14419/inventaire.png"
+      ],
+      "note": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures du relevé et de l’inventaire conservées ; manuscrit absent.",
       "document_id": "CM1809-14419"
     },
     {
@@ -3704,41 +3700,50 @@
     {
       "id": "ad79-n1819-0215",
       "t": "Marie Anne Bouchaud — naissance et table annuelle",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD79 · Ménigoute · naissances 1819 · acte du 15/02/1819 ; table annuelle 1819–1820 · cote et vues à compléter",
       "url": "",
-      "files": [],
-      "note": "Captures lues, cote et vues à compléter, fichiers à importer. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
+      "files": [
+        "preuves/N1819-0215/acte.png",
+        "preuves/N1819-0215/table.png"
+      ],
+      "note": "Captures lues, cote et vues à compléter, captures conservées. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
       "document_id": "N1819-0215"
     },
     {
       "id": "ad79-n1821-0115",
       "t": "Radegonde Bouchaud — acte de naissance",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD79 · Ménigoute · naissances 1821 · acte du 15/01/1821 · cote et vue à compléter",
       "url": "",
-      "files": [],
-      "note": "Capture lue, cote et vue à compléter, fichier à importer. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
+      "files": [
+        "preuves/N1821-0115/acte.png"
+      ],
+      "note": "Capture conservée, cote et vue à compléter. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
       "document_id": "N1821-0115"
     },
     {
       "id": "ad79-n1832-13",
       "t": "Louis Bouchaud — naissance, acte n°13",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD79 · Ménigoute · naissances 1832 · acte n°13 du 23/04/1832 · cote et vue à compléter",
       "url": "",
-      "files": [],
-      "note": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture lue, cote et vue à compléter, fichier à importer.",
+      "files": [
+        "preuves/N1832-13/acte.png"
+      ],
+      "note": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture conservée, cote et vue à compléter.",
       "document_id": "N1832-13"
     },
     {
       "id": "ad79-t1832-jp",
       "t": "Jean-Pierre Bouchaud — entrée de la table des naissances",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "relevé ou table conservé(e)",
       "ref": "AD79 · Ménigoute · table annuelle des naissances 1832 · entrée Bouchaud Jean Pierre, 20 mars · cote et vue à compléter",
       "url": "",
-      "files": [],
-      "note": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, fichier à importer.",
+      "files": [
+        "preuves/T1832-JP/table.png"
+      ],
+      "note": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, capture conservée.",
       "document_id": "T1832-JP"
     }
   ],
@@ -4087,11 +4092,11 @@
       "src": [
         "deces1856-21"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "D1856-21"
       ],
-      "documente_apres_import": true
+      "note": ""
     },
     {
       "date": "1819-02-15",
@@ -4106,11 +4111,11 @@
       "src": [
         "ad79-n1819-0215"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1819-0215"
       ],
-      "documente_apres_import": true
+      "note": ""
     },
     {
       "date": "1821-01-15",
@@ -4124,11 +4129,11 @@
       "src": [
         "ad79-n1821-0115"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1821-0115"
       ],
-      "documente_apres_import": true
+      "note": ""
     },
     {
       "date": "1832-04-23",
@@ -4142,11 +4147,11 @@
       "src": [
         "ad79-n1832-13"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1832-13"
       ],
-      "documente_apres_import": true
+      "note": ""
     },
     {
       "date": "1832-03-20",
@@ -4915,14 +4920,14 @@
       "person": "jean1779",
       "kind": "deces",
       "value": "10 octobre 1856 à midi, Ménigoute",
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "D1856-21"
       ],
       "src": [
         "deces1856-21"
       ],
-      "note": "Acte original lu sur capture, fichier à importer."
+      "note": "Acte original lu sur capture, capture conservée."
     },
     {
       "person": "jean1779",

@@ -1,0 +1,277 @@
+{
+  "units": [
+    {
+      "page": 1,
+      "text": "Jean BOUCHAUD ca 1779-1856 (1809) Radegonde Victoire ARTAULT 1789-",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 2,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 3,
+      "text": "Louise BOUCHAUD 1811-1888 | (1845) 3 enfants",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 4,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 5,
+      "text": "Pierre BOUCHAUD 1813- | (1848) 10 enfants",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 6,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 7,
+      "text": "Jean BOUCHAULT 1815-1818 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 8,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 9,
+      "text": "Marie-Anne BOUCHAU 1819- | 1 (1849) 2 enfants\n, 2 (1861) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 10,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 11,
+      "text": "Radegonde BOUCHAU 1821- | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 12,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 13,
+      "text": "Victoire Louise BOUCHAUD 1825- | (1849) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 14,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 15,
+      "text": "Marie BOUCHAUD 1828-1887 | (1855) 5 enfants",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 16,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 17,
+      "text": "Ambroise BOUCHAUD 1829-1898 | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 18,
+      "text": "François ALLARD 1811-1849 (1837) Thérèse Françoise COUTANT 1812-1883",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 19,
+      "text": " | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 20,
+      "text": "Clément Désiré ALLARD 1845- | (1868) 1 enfant",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 21,
+      "text": "Thérèse Françoise COUTANT 1812-1883 (1850) Louis MARTIN",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 22,
+      "text": "Jean BOUCHAUD ca 1779-1856 Radegonde Victoire ARTAULT 1789- François ALLARD 1811-1849 Thérèse Françoise COUTANT 1812-1883 | | | | | | Jean-Pierre BOUCHAUD 1832- Françoise ALLARD 1839- | | | Ambroise BOUCHAUD 1868-",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 23,
+      "text": "Jean BOUCHAUD ca 1779-1856 |  | Radegonde Victoire ARTAULT 1789- |  | François ALLARD 1811-1849 |  | Thérèse Françoise COUTANT 1812-1883",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 24,
+      "text": "| |  | | |  | | |  | |",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 25,
+      "text": " |  |  |  |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 26,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 27,
+      "text": " | Jean-Pierre BOUCHAUD 1832- |  |  |  | Françoise ALLARD 1839- | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 28,
+      "text": " | | |  |  |  | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 29,
+      "text": " |  |  | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 30,
+      "text": " | | | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 31,
+      "text": " | Ambroise BOUCHAUD 1868- | ",
+      "method": "html_row",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 32,
+      "text": "Ambroise BOUCHAUD (1) : généalogie par Pascal CHARGELEGUE (pchargelegue) - Geneanet\nMessage d'information du propriétaire de l'arbre\nMenu\nOutils de travail\nDonnées de l'arbre\nAide en ligne\nGénéalogie de Pascal CHARGELEGUE\nRechercher\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nRecherche en cours\n{{ smCtrl.getPersonIdentity(person) }}\n{{person.dates}}\n{{ smCtrl.i18nFamilyInformation(person) }}\nVoir tous les résultats\nPas d'individu correspondant\nPas d'individu correspondant (recherche exacte)\nLancer une recherche non exacte\nListe de tous les noms\nListe de toutes les personnes de l'arbre\nRecherches avancées (par lieu, date, profession...)\nAmbroise\nBOUCHAUD\nAmbroise\nBOUCHAUD\nNé le 27 février 1868 (jeudi) - Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE\nDécédé\nCultivateur\nParents\nJean-Pierre BOUCHAUD\n1832-\nFrançoise ALLARD\n1839-\nUnion(s)  et enfant(s)\nMarié\nle 15 avril 1902 (mardi), Ménigoute, 79340, Deux-Sèvres, Nouvelle-Aquitaine, FRANCE,\navec\nGermaine Angèle BIGOT\n1878-\ndont\nAmbroise BOUCHAUD\n1903-1977\nFrères et sœurs\nAugustin BOUCHAUD\n1860-1861\nFrançois BOUCHAUD\n1862-1918\nAlexandrine Prudence BOUCHAUD\n1864-\nAlexandre BOUCHAUD\n1866-1951\nAmbroise BOUCHAUD\n1868-\nThéophile BOUCHAUD\n1870-\nAntonin BOUCHAUD\n1872-1956\nCéline BOUCHAUD\n1874-1958\nGrands pare",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 33,
+      "text": "Frères et sœurs\nAugustin BOUCHAUD\n1860-1861\nFrançois BOUCHAUD\n1862-1918\nAlexandrine Prudence BOUCHAUD\n1864-\nAlexandre BOUCHAUD\n1866-1951\nAmbroise BOUCHAUD\n1868-\nThéophile BOUCHAUD\n1870-\nAntonin BOUCHAUD\n1872-1956\nCéline BOUCHAUD\n1874-1958\nGrands parents paternels, oncles et tantes\nGrands parents maternels, oncles et tantes\nSources\nNaissance: Archives en ligne - 1AD 79 -\nUnion: Archives en ligne - 1AD 79\nPhotos et documents d'archives\n{{ mediasCtrl.getTitle(media, true) || ' ' }}\n{{ mediasCtrl.isDisplayedDate(media) ? media.doc_date_translated : ' ' }}\nRechercher les actes correspondants\nArbre généalogique (jusqu’aux grands-parents)\nArbre d'ascendance\nArbre de descendance\nAuteur de cet arbre :\nPascal CHARGELEGUE\n(\npchargelegue\n)\nCet utilisateur est membre Premium et bénéficie donc de nombreuses fonctionnalités avancées pour progresser : critères de recherche plus précis, accès illimité à tous les documents, alertes automatiques...\nDécouvrir l'abonnement premium\nContacter\nAutour de l'arbre :\nAnniversaires du jour\nStatistiques\n{{ asCtrl.bannerRights.title|translate }}\n{{ asCtrl.bannerRights.content|translate }}\n{{ 'gw_downgraded_access_back_to_max'|translate }}\nAccès :\nvisiteur\ninvité\néditeur\n|\nLiens contrastés :\nVisite guidée\nL'Arbre en Ligne utilise le logiciel Geneweb (version 7.0). \n        Conformément aux dispositions légales, vous pouvez demander le retrait de votre nom et des personnes sous votre responsabilité légale. Les personnes décédées n'entrent pas dans ce cadre. Les enfants majeurs, ou toutes autres personnes vivantes, doivent se manifester directement auprès d",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    },
+    {
+      "page": 34,
+      "text": ", vous pouvez demander le retrait de votre nom et des personnes sous votre responsabilité légale. Les personnes décédées n'entrent pas dans ce cadre. Les enfants majeurs, ou toutes autres personnes vivantes, doivent se manifester directement auprès du\npropriétaire de l'arbre\n.\n{{ 'media_v5_manager_loading' | translate }}\n{{ 'gw_plugin_viewer_edit_tools_disabled'|translate }}\n{{'media_v5_individu_add_individu'|translate}}\n{{ 'gw_plugin_viewer_add-individu_disabled'|translate }}\n{{ 'media_v5_manager_deposit_individus'|translate }}\n{{ 'media_v5_manager_deposit_infos'|translate }}\n{{ 'media_v5_manager_deposit_infos_title'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_title }}\n{{ 'media_v5_manager_deposit_infos_type'|translate }}\n:\n                                        {{ 'gw_plugin_viewer_doc_type_' + pCtrl.current.doc_type|translate }}\n{{ 'media_v5_manager_deposit_infos_date'|translate }}\n:\n                                        {{ pCtrl.getCurrent().doc_date_translated }}\n{{ 'media_v5_manager_deposit_infos_private'|translate }}\n:\n{{ 'media_v5_manager_deposit_infos_private_oui'|translate }}\n{{ 'media_v5_manager_deposit_infos_private_non'|translate }}\n{{ 'gw_plugin_viewer_alert_box_title'|translate }}\n{{ 'gw_plugin_viewer_alert_box_desc'|translate }}\n{{ 'gw_plugin_viewer_alert_box_link'|translate }}",
+      "method": "html",
+      "boxes": [],
+      "confidence": null,
+      "extra": {}
+    }
+  ],
+  "errors": []
+}

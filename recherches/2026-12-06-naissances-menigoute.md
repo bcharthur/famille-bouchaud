@@ -43,3 +43,7 @@ AD79 · Ménigoute · table annuelle des naissances 1832 · entrée Bouchaud Jea
 ## Étape suivante
 
 Rechercher l'acte du 20 mars 1832, avant l'acte n°13 du 23 avril. Ne pas modifier le statut des parents de Jean-Pierre avant lecture de l'acte. Les captures originales restent à importer ; aucun numéro de vue ni cote inventé.
+
+## Mise à jour — import des fichiers
+
+Les captures et PDF de consultation sont maintenant conservés dans `preuves/`. Les mentions antérieures de fichiers à importer décrivent l’état au moment de la recherche. Les cotes et vues non fournies restent à compléter ; le manuscrit du contrat et l’acte intégral de Jean-Pierre restent à retrouver.
