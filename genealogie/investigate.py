@@ -362,20 +362,43 @@ def qualify(c,u):
                 return {'status':'candidat_a_verifier','excerpt':nearby[:1500],'date_exacte':bool(exact_dates(c['date']) & exact_dates(nearby)),'method':u['method'],'page':u['page']}
     return None
 
+
+def new_parent_mentions(c,u,known):
+    """Literal parent hypotheses from a new page only; exact birth date required."""
+    if c['kind'] not in ('filiation','naissance') or not exact_dates(c['date']):return []
+    text=u.get('text','')
+    # This intentionally accepts only explicit full-name formulations; no guessed surname.
+    name=r"[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’-]+(?:[ \t]+[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’-]+){1,3}"
+    pattern=re.compile(r'\b(?:fils|fille)\s+de\s+('+name+r')\s+et\s+de\s+('+name+r')(?=[,.;\n]|$)')
+    result=[]
+    for match in pattern.finditer(text):
+        quote=text[max(0,match.start()-240):match.end()]
+        if not name_match(c['names'][0],quote) or not exact_dates(c['date']) & exact_dates(quote):continue
+        for parent in match.groups():
+            if name_match(parent,c['names'][0]) or any(name_match(parent,n) for n in known):continue
+            result.append({'parent':parent,'excerpt':quote,'page':u['page'],'method':u['method'],
+                           'status':'nouvelle_hypothese_non_validee'})
+    return result
+
+def archive_references(text):
+    """Only explicit archival cotes, not invented URLs or ungrounded identifiers."""
+    return list(dict.fromkeys(m.group(0) for m in re.finditer(r'\b(?:\d{1,2}\s*[A-Z]{1,2}\s+\d{1,4}(?:/\d{1,4})?|[A-Z]\s+\d{2,4}(?:-\d{1,3})?)\b',text)))[:4]
+
 def report(root,state):
     base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
     counts={'recherches':len(state['queries']),'notices':len(state['notices']),
       'nouveaux_pdf_images':len(state['assets']),'pieces_avec_candidat':len({m['sha256'] for m in state['matches'].values()}),
-      'candidats':len(state['matches']),'indices_nominals':len(state.get('indices',{})),'incidents':len(state['errors']),'liens_en_attente':sum(x['status']=='pending' for x in state['links'].values())}
+      'candidats':len(state['matches']),'indices_nominals':len(state.get('indices',{})),'parents_candidats_nouveaux':len(state.get('parent_hypotheses',{})),'incidents':len(state['errors']),'liens_en_attente':sum(x['status']=='pending' for x in state['links'].values())}
     write_json(base/'resultats.json',{'counts':counts,**state})
     def e(v):return escape(str(v),quote=True)
     def rel(p):return os.path.relpath(root/p,base).replace('\\','/')
     matches=''.join('<article><h3>'+e(m['claim'])+'</h3><p>'+e(m['method'])+' · vue '+e(m['page'])+' · à vérifier</p><pre>'+e(m['excerpt'])+'</pre><a href="'+e(rel(m['path']))+'">Scan original local</a> · <a href="'+e(m['url'])+'">Source en ligne</a>'+(' · <a href="'+e(rel(m['annotation']))+'">PDF surligné</a>' if m.get('annotation') else '')+('<p>Contrôle IA : '+e(m['review_ia']['verdict'])+' · '+e(m['review_ia'].get('motif',''))+'</p>' if m.get('review_ia') else '')+'</article>' for m in state['matches'].values())
+    hypotheses=''.join('<li>'+e(x['parent'])+' — mention littérale non vérifiée · <a href="'+e(rel(x['source']))+'">Scan</a><pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('parent_hypotheses',{}).values())
     indices=''.join('<li><a href="'+e(x['url'])+'">Relevé en ligne</a> · '+e(x['claim'])+'<pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('indices',{}).values())
     assets=''.join('<li><a href="'+e(rel(a['path']))+'">'+e(a['title'] or a['id'])+'</a> · '+e(a['pages'])+' page(s) · <a href="'+e(a['url'])+'">provenance</a></li>' for a in state['assets'].values())
     notices=''.join('<li><a href="'+e(x['url'])+'">'+e(x.get('title',''))+'</a> — '+e(x.get('status','notice'))+'</li>' for x in state['notices'].values())
     errors=''.join('<li>'+e(x['source'])+' : '+e(x['error'])+'</li>' for x in state['errors'][-200:])
-    (base/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Investigation documentaire</title><style>body{font:16px system-ui;max-width:1100px;margin:2em auto}article{border:1px solid #bbb;padding:1em;margin:1em 0}pre{white-space:pre-wrap}</style><h1>Nouvelles pièces recherchées sur Internet</h1><p>'+e(counts)+'</p><p>Un candidat n’est pas une preuve validée. Les notices HTML ne sont pas des pièces.</p><h2>Candidats documentaires</h2>'+ (matches or '<p>Aucun candidat nouveau pour le moment.</p>')+'<h2>Indices nominatifs (relevés, non originaux)</h2><ul>'+indices+'</ul><h2>Nouveaux scans et PDF (y compris non pertinents)</h2><ul>'+assets+'</ul><h2>Notices et liens repérés</h2><ul>'+notices+'</ul><h2>Incidents et limites</h2><ul>'+errors+'</ul>',encoding='utf-8')
+    (base/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Investigation documentaire</title><style>body{font:16px system-ui;max-width:1100px;margin:2em auto}article{border:1px solid #bbb;padding:1em;margin:1em 0}pre{white-space:pre-wrap}</style><h1>Nouvelles pièces recherchées sur Internet</h1><p>'+e(counts)+'</p><p>Un candidat n’est pas une preuve validée. Les notices HTML ne sont pas des pièces.</p><h2>Candidats documentaires</h2>'+ (matches or '<p>Aucun candidat nouveau pour le moment.</p>')+'<h2>Nouveaux parents candidats</h2><ul>'+hypotheses+'</ul><h2>Indices nominatifs (relevés, non originaux)</h2><ul>'+indices+'</ul><h2>Nouveaux scans et PDF (y compris non pertinents)</h2><ul>'+assets+'</ul><h2>Notices et liens repérés</h2><ul>'+notices+'</ul><h2>Incidents et limites</h2><ul>'+errors+'</ul>',encoding='utf-8')
     return counts
 
 def prior_hashes(root):
@@ -400,8 +423,16 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     sp=base/'state.json'
     state=read_json(sp,{'queries':{},'links':{},'assets':{},'matches':{},'notices':{},'errors':[],'monthly':{}})
     state.setdefault('indices',{});state.setdefault('readings',{})
+    state.setdefault('parent_hypotheses',{});state.setdefault('extra_queries',{});state.setdefault('url_assets',{});state.setdefault('old_duplicates',[])
     tree=read_json(root/'data/genealogie.json');old_report=read_json(root/'preuves/moteur/resultats.json',{}) or {}
     cs=targets(tree,old_report);by={c['id']:c for c in cs}
+    for h in state['parent_hypotheses'].values():
+        c=h.get('target')
+        if c and c['id'] not in by:cs.append(c);by[c['id']]=c
+    people={p['id']:p for p in tree['people']}
+    parents={}
+    for rel in tree.get('relations',[]):parents.setdefault(rel['child'],[]).append(people[rel['parent']]['n'])
+    page_cache={}
     print('Investigation Web :',len(cs),'actes historiques prioritaires ; aucun OCR des anciens fichiers.',flush=True)
     key=os.environ.get('TAVILY_API_KEY','').strip()
     if not offline and not key:raise ValueError('TAVILY_API_KEY absent : moteur de recherche web non connecté. Aucun faux résultat généré.')
@@ -419,19 +450,26 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
         nonlocal page_budget
         c=by.get(t['claim'])
         if not c:t['status']='obsolete';return
+        if t['url'] in state['old_duplicates']:
+            t['status']='doublon_ancien';return
+        if not t.get('asset') and t['url'] in state['url_assets']:
+            t['asset']=state['url_assets'][t['url']]
         if t.get('asset'):
             a=state['assets'][t['asset']]
         else:
             if offline:return
             if not allowed(t['url']):
                 t['status']='notice_externe';return
-            raw,ct,final=fetcher.fetch(t['url'])
+            if t['url'] in page_cache:raw,ct,final=page_cache[t['url']]
+            else:raw,ct,final=fetcher.fetch(t['url'])
             if doc_type(raw):
                 a=save_asset(root,state,hashes,raw,final,t,c)
-                if a is None:t['status']='doublon_ancien';return
-                t['asset']=a['sha256'];persist()
+                if a is None:
+                    state['old_duplicates'].extend([t['url'],final]);t['status']='doublon_ancien';return
+                t['asset']=a['sha256'];state['url_assets'][t['url']]=a['sha256'];state['url_assets'][final]=a['sha256'];persist()
                 print('Nouveau document:',a['path'],flush=True)
             else:
+                if len(raw)<2*1024*1024 and len(page_cache)<25:page_cache[t['url']]=(raw,ct,final)
                 if 'json' in ct.lower() or raw.lstrip().startswith(b'{'):
                     hits=iiif_links(json.loads(raw),final)
                 elif 'html' in ct.lower() or raw.lstrip().startswith(b'<'):
@@ -439,6 +477,10 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
                     for idx in index_rows(raw,final,c):
                         iid=sha((c['id']+'|'+final+'|'+idx['excerpt']).encode())[:24]
                         state['indices'][iid]=idx
+                        extra=state['extra_queries'].setdefault(c['id'],[])
+                        for ref in archive_references(idx['excerpt']):
+                            q=f'"{ref}" "{c["commune"]}" {c["year"]} archives registre numérisé'
+                            if q not in extra and len(extra)<4:extra.append(q)
                         for u in idx['links']:
                             if allowed(u) and re.search(r'/(?:facomponent|findingaid|notice|document|php)/',urlparse(u).path):
                                 hits.append({'url':u,'title':'Détail du relevé','excerpt':idx['excerpt'],'score':20,'via':final})
@@ -457,6 +499,16 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
             state['readings'][rid]=True
             for err in data['errors']:error(a['path'],err)
             for u in data['units']:
+                if not c['id'].startswith('piste:') and (u['method']!='ocr' or (u.get('confidence') or 0)>=65):
+                    for h in new_parent_mentions(c,u,parents.get(c['persons'][0],[])):
+                        hid=sha((c['persons'][0]+'|'+norm(h['parent'])).encode())[:24]
+                        if hid in state['parent_hypotheses']:continue
+                        provisional={**c,'id':'piste:'+hid,'kind':'filiation','names':[c['names'][0],h['parent']],
+                                     'persons':[c['persons'][0]],'initial_status':'hypothese'}
+                        h.update({'source':a['path'],'url':a['url'],'sha256':a['sha256'],'target':provisional})
+                        state['parent_hypotheses'][hid]=h;cs.insert(0,provisional);by[provisional['id']]=provisional
+                        state['extra_queries'][provisional['id']]=[f'"{h["parent"]}" "{c["commune"]}" {c["year"]} filiation mariage archives']
+                        print('NOUVELLE PISTE DE PARENT:',h['parent'],flush=True)
                 m=qualify(c,u)
                 if not m:continue
                 mid=sha((c['id']+'|'+a['sha256']+'|'+str(page)).encode())[:24]
@@ -484,9 +536,9 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
             # Identical requests are not billed again; cached results can serve several assertions.
             for c in cs:
                 qs=list(queries(c))
-                for variant in (0,2,1,3,4,5):
-                    if variant>=len(qs):continue
-                    q=qs[variant];qid=sha(q.encode())[:24]
+                ordered=state['extra_queries'].get(c['id'],[])+[qs[i] for i in (0,2,1,3,4,5) if i<len(qs)]
+                for q in ordered:
+                    qid=sha(q.encode())[:24]
                     if qid not in state['queries']:job=(qid,q,c);break
                     old=state['queries'][qid]
                     if old.get('status')=='done' and c['id'] not in old.get('claims',[]):
