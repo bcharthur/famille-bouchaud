@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **14 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **15 dossiers référencés, dont 14 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -15,7 +15,7 @@ flowchart TD
     L3["G3 · Michel Hilaire BOUCHAUD<br/>31/03/1943 – 19/12/2025 (dates enregistrées)"]
     L4["G4 · Ambroise BOUCHAUD<br/>12/05/1903 – 12/10/1977 (décès à confirmer)"]
     L5["G5 · Ambroise BOUCHAUD<br/>27/02/1868 – 28/05/1944 (décès à confirmer)"]
-    L6["G6 · Jean-Pierre BOUCHAUD / BOUCHAULT<br/>19/03/1832 (présumée) – 25/03/1903 (à confirmer)"]
+    L6["G6 · Jean-Pierre BOUCHAUD / BOUCHAULT<br/>19/03/1832 – 25/03/1903 (à confirmer)"]
     L7["G7 · Jean BOUCHAUD<br/>vers 1779 – 10/10/1856"]
     L8["G8 · Jean BOUCHAUD<br/>vers 1743 – septembre 1815 (jour à vérifier)"]
     L9["G9 · François BOUCHAUD / BOUCHAULT<br/>19/04/1706 – 26/10/1777 (sépulture à vérifier)"]
@@ -27,7 +27,7 @@ flowchart TD
     L3 -->|"Corroborée"| L4
     L4 -->|"Corroborée"| L5
     L5 -->|"Corroborée"| L6
-    L6 -.->|"Relevés / arbres, à confirmer"| L7
+    L6 -->|"Corroborée (capture lue)"| L7
     L7 ==>|"Documentée"| L8
     L8 ==>|"Documentée (baptême)"| L9
     L9 ==>|"Documentée"| L10
@@ -46,15 +46,17 @@ flowchart TD
 | 3 | **Michel Hilaire BOUCHAUD** | 31/03/1943 – 19/12/2025 (dates enregistrées) | Gilberte Celina ROUGEAU | Corroborée | — |
 | 4 | **Ambroise BOUCHAUD** | 12/05/1903 – 12/10/1977 (décès à confirmer) | Marguerite Ernestine MANSON | Corroborée — [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) | [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) |
 | 5 | **Ambroise BOUCHAUD** | 27/02/1868 – 28/05/1944 (décès à confirmer) | Germaine / Germanie Angèle BIGOT | Corroborée — [Matricule 1888](#piece-m1888-661) · [Succession 1903](#piece-s1903-73) | [Matricule 1923](#piece-m1923-936) · [Recensement 1936](#piece-r1936-16) · [Matricule 1888](#piece-m1888-661) · [Table des successions 1944](#piece-s1944-384) · [Succession 1903](#piece-s1903-73) |
-| 6 | **Jean-Pierre BOUCHAUD / BOUCHAULT** | 19/03/1832 (présumée) – 25/03/1903 (à confirmer) | Françoise ALLARD | Relevés / arbres, à confirmer | [Matricule 1888](#piece-m1888-661) · [Table des naissances 1832](#piece-t1832-jp) · [Succession 1903](#piece-s1903-73) |
-| 7 | **Jean BOUCHAUD** | vers 1779 – 10/10/1856 | Radegonde Victoire ARTAULT | Documentée — [Décès 1856](#piece-d1856-21) · [Contrat 1809 (relevé)](#piece-cm1809-14419) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Naissance Marie Anne 1819](#piece-n1819-0215) · [Naissance Radegonde 1821](#piece-n1821-0115) |
+| 6 | **Jean-Pierre BOUCHAUD / BOUCHAULT** | 19/03/1832 – 25/03/1903 (à confirmer) | Françoise ALLARD | Corroborée — [Naissance 1832](#piece-n1832-0320) | [Matricule 1888](#piece-m1888-661) · [Table des naissances 1832](#piece-t1832-jp) · [Succession 1903](#piece-s1903-73) · [Naissance 1832](#piece-n1832-0320) |
+| 7 | **Jean BOUCHAUD** | vers 1779 – 10/10/1856 | Radegonde Victoire ARTAULT | Documentée — [Décès 1856](#piece-d1856-21) · [Contrat 1809 (relevé)](#piece-cm1809-14419) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Naissance Marie Anne 1819](#piece-n1819-0215) · [Naissance Radegonde 1821](#piece-n1821-0115) · [Naissance 1832](#piece-n1832-0320) |
 | 8 | **Jean BOUCHAUD** | vers 1743 – septembre 1815 (jour à vérifier) | Jeanne SINVET / SAINVET / CESVET | Documentée — [Baptême 1743](#piece-b1743-0212) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Baptême 1743](#piece-b1743-0212) |
 | 9 | **François BOUCHAUD / BOUCHAULT** | 19/04/1706 – 26/10/1777 (sépulture à vérifier) | Louise-Anne ROULEAU | Documentée — [Baptême 1706](#piece-b1706-0420) | [Baptême 1706](#piece-b1706-0420) · [Baptême 1743](#piece-b1743-0212) |
 | 10 | **Charles BOUCHAULT** | vers 1675 – 11/05/1751 (identité du défunt à recouper) | Marie ROULLEAU | Hypothèse | [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511) · [Baptême 1706](#piece-b1706-0420) |
 | 11 | **Michel BOUCHAULT** | vers 1640 (hypothèse) – inconnue | Louise RAFFIN (hypothèse) | Hypothèse | — |
 | 12 | **Jacques BOUCHAULT** | Dates inconnues | Renée DELAISTRE (hypothèse) | Non établie | — |
 
-### Dernières découvertes — Jean, François et Charles
+### Dernières découvertes — Jean-Pierre, Jean, François et Charles
+
+- **Jean-Pierre BOUCHAUD** : né le 19 mars 1832 à 16 h, déclaré le 20 mars ; Jean Bouchaud et Radegonde Victoire Artault nommés parents. [Naissance 1832](#piece-n1832-0320). Capture lue, fichier à importer. Âge du père discordant à recouper.
 
 - **Jean BOUCHAUD** : baptisé le 12 février 1743 à Nesdes, fils de François et Anne Louise Roulleau, du village de Praille. [Baptême 1743](#piece-b1743-0212). Capture conservée dans le dépôt ; jour de naissance et identité avec le défunt de 1815 à recouper.
 
@@ -63,7 +65,7 @@ flowchart TD
 
 ### État des filiations de père en père
 
-Sur les 11 liens recensés : **3 documentés**, **3 corroborés**, **2 familiaux**, **1 collaboratif** et **2 hypothétiques**. Une preuve locale de parenté n'établit pas à elle seule une chaîne ininterrompue jusqu'à Arthur.
+Sur les 11 liens recensés : **3 documentés**, **4 corroborés**, **2 familiaux**, **0 collaboratif** et **2 hypothétiques**. Une preuve locale de parenté n'établit pas à elle seule une chaîne ininterrompue jusqu'à Arthur.
 
 | Personne | Ce que nous savons / ce qui manque |
 |---|---|
@@ -72,7 +74,7 @@ Sur les 11 liens recensés : **3 documentés**, **3 corroborés**, **2 familiaux
 | Michel Hilaire BOUCHAUD | Ambroise (1903) : témoignage familial et arbre concordants ; acte de naissance à obtenir. |
 | Ambroise BOUCHAUD | Matricule 936 nommant son père ; recensement de 1936 concordant. |
 | Ambroise BOUCHAUD | Matricule 661 et succession de Jean-Pierre. |
-| Jean-Pierre BOUCHAUD / BOUCHAULT | L'entrée du 20 mars 1832 ne nomme aucun parent ; acte intégral ou mariage à retrouver. |
+| Jean-Pierre BOUCHAUD / BOUCHAULT | Acte du 20 mars 1832 retrouvé : Jean Bouchaud et Radegonde Victoire Artault nommés ; âge du père discordant à recouper. [Naissance 1832](#piece-n1832-0320) |
 | Jean BOUCHAUD | Acte de décès nommant Jean et Jeanne ; contrat de mariage concordant. |
 | Jean BOUCHAUD | Baptême du 12/02/1743 à Nesdes retrouvé : François et Anne Louise nommés, village de Praille ; capture conservée et identité avec Jean décédé en 1815 à recouper. [Baptême 1743](#piece-b1743-0212) |
 | François BOUCHAUD / BOUCHAULT | Le baptême du 20/04/1706 nomme explicitement Charles et Marie Rouleau. |
@@ -80,7 +82,7 @@ Sur les 11 liens recensés : **3 documentés**, **3 corroborés**, **2 familiaux
 | Michel BOUCHAULT | Jacques et Renée Delaistre sont une hypothèse collaborative. |
 | Jacques BOUCHAULT | Aucun parent établi. |
 
-**Priorités documentaires :** acte de naissance de Jean-Pierre du 20 mars 1832 (ou mariage de 1859), mariage de Jean (1774) et décès (1815) pour recouper son identité, mariage de Charles avec Marie Rouleau avant avril 1706. Pour dépasser Charles, il faut établir ses parents ; Michel et Jacques ne sont pas encore des ancêtres démontrés.
+**Priorités documentaires :** mariage de Jean-Pierre (1859) et baptême de son père (vers 1779) pour consolider les identités, mariage de Jean (1774) et décès (1815) pour recouper son identité, mariage de Charles avec Marie Rouleau avant avril 1706. Pour dépasser Charles, il faut établir ses parents ; Michel et Jacques ne sont pas encore des ancêtres démontrés.
 
 ## Arbre principal
 
@@ -148,7 +150,7 @@ Les liens cliquables sont dans le tableau ci-dessous (le diagramme GitHub ne ser
 | Michel Hilaire BOUCHAUD (1943–2025) | — | Ambroise BOUCHAUD : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)<br>Marguerite Ernestine MANSON : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) |
 | Ambroise BOUCHAUD (1903–1977) | [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) | Ambroise BOUCHAUD : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)<br>Germaine / Germanie Angèle BIGOT : corroboré — [M1923-936](#piece-m1923-936) |
 | Ambroise BOUCHAUD (1868–1944) | [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16) | Jean-Pierre BOUCHAUD / BOUCHAULT : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)<br>Françoise ALLARD : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) |
-| Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903) | [T1832-JP](#piece-t1832-jp) · [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Radegonde Victoire ARTAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
+| Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903) | [Naissance 1832](#piece-n1832-0320) · [T1832-JP](#piece-t1832-jp) · [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) | Jean BOUCHAUD : corroboré — [Naissance 1832](#piece-n1832-0320)<br>Radegonde Victoire ARTAULT : corroborée — [Naissance 1832](#piece-n1832-0320) |
 | Jean BOUCHAUD (vers 1779–1856) | [N1819-0215](#piece-n1819-0215) · [N1821-0115](#piece-n1821-0115) · [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | Jean BOUCHAUD : documenté — [acte de décès](#piece-d1856-21) · [contrat relevé](#piece-cm1809-14419)<br>Jeanne SAIVET : documenté — mêmes pièces |
 | Jean BOUCHAUD (vers 1743–1815) | [Baptême 1743](#piece-b1743-0212) · [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | François BOUCHAUD : documenté — [Baptême 1743](#piece-b1743-0212)<br>Anne Louise ROULLEAU : documentée — [Baptême 1743](#piece-b1743-0212) |
 | François BOUCHAUD / BOUCHAULT (1706–1777) | [Baptême 1706](#piece-b1706-0420) · [Baptême 1743](#piece-b1743-0212) | Charles BOUCHAULT : documenté — [Baptême 1706](#piece-b1706-0420)<br>Marie ROULLEAU : documentée — [Baptême 1706](#piece-b1706-0420) |
@@ -169,7 +171,7 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
       - **Ambroise BOUCHAUD (1903–1977)** — lien avec l’enfant : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · pièces associées : [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)
         - **Ambroise BOUCHAUD (1868–1944)** — lien avec l’enfant : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) · pièces associées : [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16)
           - **Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903)** — lien avec l’enfant : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) · pièces associées : [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)
-            - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) · pièces associées : [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
+            - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : corroboré — [Naissance 1832](#piece-n1832-0320)
               - **Jean BOUCHAUD (vers 1743–1815)** — lien avec l’enfant : documenté — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **François BOUCHAUD / BOUCHAULT (1706–1777)** — lien avec l’enfant : documenté — [Baptême 1743](#piece-b1743-0212)
                   - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : documenté — [Baptême 1706](#piece-b1706-0420) · pièce associée : [Sépulture 1751, deux exemplaires](#piece-s1751-0511)
@@ -182,7 +184,7 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
               - **Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)** — lien avec l’enfant : documenté — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **Pierre SINVET** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
                 - **Marie-A. SUIRE** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
-            - **Radegonde Victoire ARTAULT (1789–1862)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+            - **Radegonde Victoire ARTAULT (1789–1862)** — lien avec l’enfant : corroboré — [Naissance 1832](#piece-n1832-0320)
               - **Jean ARTAULT (1762–1845)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
                 - **François ARTAULT (vers 1735–1803)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
                 - **Magdeleine DESCOUX (1732–1781)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
@@ -280,6 +282,20 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-n1832-0320"></a>
+
+### BOUCHAUD Jean-Pierre, 19/03/1832 - 25/03/1903 (à confirmer) - Naissance
+
+AD79 · Ménigoute · état civil, naissances 1832 · acte du 20 mars (n° 8, lecture probable) · vue 170/212 et suite (numéro de la seconde vue, cote et lien à compléter) · [Dossier](preuves/BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20-%2025-03-1903%20%28%C3%A0%20confirmer%29%20-%20Naissance/README.md)
+
+- Jean-Pierre BOUCHAUD, né le 19 mars 1832 à quatre heures du soir, déclaré le 20 mars à dix heures du matin.
+- Père Jean Bouchaud, cultivateur ; mère Radegonde Victoire Artault, épouse légitime. Filiation explicitement déclarée.
+- Domicile du père et lieu de naissance : Boucau (lecture probable), commune de Ménigoute.
+- L'âge du père semble être « quarante-trois ans » : divergence avec ses 39 ans en 1819 et 77 ans en 1856 (naissance vers 1779). Lecture et âge à recouper ; ne pas modifier la date de naissance du père sur ce seul indice.
+- Témoins Pierre [Billerot ?], domestique, et François Pin [lecture probable], maréchal âgé de 50 ans. Fin de l'acte sur le second fragment ; signature Pin et Denis Allard (lecture probable).
+
+**Limites :** Deux fragments de l'acte lus ; fichiers binaires à importer. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.
 
 <a id="piece-b1743-0212"></a>
 
@@ -429,7 +445,7 @@ Personnes associées : Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
 
 <a id="piece-t1832-jp"></a>
 
-### BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Naissance (table annuelle, acte manquant)
+### BOUCHAUD Jean-Pierre, 19/03/1832 - 25/03/1903 (à confirmer) - Naissance (table annuelle, acte manquant)
 
 [Ouvrir le dossier complet](preuves/BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20(pr%C3%A9sum%C3%A9e)%20-%2025-03-1903%20(%C3%A0%20confirmer)%20-%20Naissance%20(table%20annuelle%2C%20acte%20manquant)/README.md)
 
@@ -447,7 +463,7 @@ Personnes associées : Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
 
 <a id="piece-s1903-73"></a>
 
-### BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Succession 1903
+### BOUCHAUD Jean-Pierre, 19/03/1832 - 25/03/1903 (à confirmer) - Succession 1903
 
 [Ouvrir le dossier complet](preuves/BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20(pr%C3%A9sum%C3%A9e)%20-%2025-03-1903%20(%C3%A0%20confirmer)%20-%20Succession%201903/README.md) · PDF non disponible
 

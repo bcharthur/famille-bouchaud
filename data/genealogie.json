@@ -174,9 +174,10 @@
         "mil88",
         "preuveP09",
         "succ1903",
-        "ad79-t1832-jp"
+        "ad79-t1832-jp",
+        "ad79-n1832-0320"
       ],
-      "note": "Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay. Ses propres parents et naissance restent à vérifier. Table annuelle 1832 : entrée Jean Pierre Bouchaud au 20 mars (date d'acte) ; naissance le 19 mars encore à vérifier, parents non indiqués.",
+      "note": "Naissance le 19/03/1832 à 16 h, déclaration le 20/03 à 10 h, Ménigoute, vue 170/212 et suite. Parents Jean Bouchaud et Radegonde Victoire Artault, explicitement nommés. Capture lue, fichier à importer. Âge du père discordant à recouper. Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay ; acte de décès à obtenir.",
       "gen": 6,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=jean+pierre&type=fiche"
@@ -216,9 +217,10 @@
         "cm1809-14419",
         "danrob3-jean1779",
         "ad79-n1819-0215",
-        "ad79-n1821-0115"
+        "ad79-n1821-0115",
+        "ad79-n1832-0320"
       ],
-      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10). Acte n°21 : décès le 10/10/1856 à midi, 77 ans, naissance déclarée à Ménigoute ; Saint-Germier et 26/10/1779 restent à vérifier. Contrat du 14/10/1809 : relevé et cote obtenus, original non numérisé en ligne selon inventaire. Acte Marie Anne du 15/02/1819 : fermier, 39 ans ; acte Radegonde du 15/01/1821 : cultivateur. Les deux actes nomment l'épouse Radegonde Victoire Artault.",
+      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10). Acte n°21 : décès le 10/10/1856 à midi, 77 ans, naissance déclarée à Ménigoute ; Saint-Germier et 26/10/1779 restent à vérifier. Contrat du 14/10/1809 : relevé et cote obtenus, original non numérisé en ligne selon inventaire. Acte Marie Anne du 15/02/1819 : fermier, 39 ans ; acte Radegonde du 15/01/1821 : cultivateur. Les deux actes nomment l'épouse Radegonde Victoire Artault. Acte de naissance de Jean-Pierre (20/03/1832) : Jean Bouchaud et Radegonde Victoire Artault, époux, nommés parents. Résidence Boucau (lecture probable). Âge du père lu possiblement 43 ans, discordant avec les autres actes ; identité à recouper.",
       "gen": 7,
       "living": false
     },
@@ -237,9 +239,10 @@
         "deces1856-21",
         "cm1809-14419",
         "ad79-n1819-0215",
-        "ad79-n1821-0115"
+        "ad79-n1821-0115",
+        "ad79-n1832-0320"
       ],
-      "note": "",
+      "note": "Acte de naissance de Jean-Pierre (20/03/1832) : Jean Bouchaud et Radegonde Victoire Artault, époux, nommés parents. Résidence Boucau (lecture probable). Âge du père lu possiblement 43 ans, discordant avec les autres actes ; identité à recouper.",
       "gen": 7,
       "living": false
     },
@@ -1744,26 +1747,34 @@
     {
       "child": "jp1832",
       "parent": "jean1779",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "etienne",
-        "preuveP09"
+        "preuveP09",
+        "ad79-n1832-0320"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, fichier à importer. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
+      "proofs": [
+        "N1832-0320"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jp1832",
       "parent": "artault",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "etienne",
-        "preuveP09"
+        "preuveP09",
+        "ad79-n1832-0320"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, fichier à importer. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
+      "proofs": [
+        "N1832-0320"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jean1779",
@@ -3889,6 +3900,16 @@
       ],
       "note": "Capture du manuscrit lue ; capture conservée dans le dépôt. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.",
       "document_id": "B1743-0212"
+    },
+    {
+      "id": "ad79-n1832-0320",
+      "t": "Jean-Pierre Bouchaud — naissance du 19 mars 1832, acte du 20 mars",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · état civil, naissances 1832 · acte du 20 mars (n° 8, lecture probable) · vue 170/212 et suite (numéro de la seconde vue, cote et lien à compléter)",
+      "url": "",
+      "files": [],
+      "note": "Deux fragments de l'acte lus ; fichiers binaires à importer. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.",
+      "document_id": "N1832-0320"
     }
   ],
   "events": [
@@ -4305,7 +4326,7 @@
     {
       "date": "1832-03-20",
       "t": "Jean-Pierre Bouchaud — entrée de la table des naissances",
-      "detail": "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832. L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera.",
+      "detail": "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832. L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera. Acte du 20 mars désormais retrouvé (N1832-0320) ; naissance le 19 mars et parents nommés.",
       "persons": [
         "jp1832"
       ],
@@ -4348,6 +4369,24 @@
       "proofs": [
         "B1743-0212"
       ]
+    },
+    {
+      "date": "1832-03-19",
+      "t": "Naissance de Jean-Pierre BOUCHAUD",
+      "detail": "Jean-Pierre BOUCHAUD, né le 19 mars 1832 à quatre heures du soir, déclaré le 20 mars à dix heures du matin. Père Jean Bouchaud, cultivateur ; mère Radegonde Victoire Artault, épouse légitime. Filiation explicitement déclarée. Domicile du père et lieu de naissance : Boucau (lecture probable), commune de Ménigoute. L'âge du père semble être « quarante-trois ans » : divergence avec ses 39 ans en 1819 et 77 ans en 1856 (naissance vers 1779). Lecture et âge à recouper ; ne pas modifier la date de naissance du père sur ce seul indice. Témoins Pierre [Billerot ?], domestique, et François Pin [lecture probable], maréchal âgé de 50 ans. Fin de l'acte sur le second fragment ; signature Pin et Denis Allard (lecture probable).",
+      "persons": [
+        "jp1832",
+        "jean1779",
+        "artault"
+      ],
+      "src": [
+        "ad79-n1832-0320"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "N1832-0320"
+      ],
+      "documente_apres_import": true
     }
   ],
   "tasks": [
@@ -4627,6 +4666,15 @@
       "src": [
         "ad86-s1751-0511"
       ]
+    },
+    {
+      "t": "Âge discordant de Jean Bouchaud dans l'acte de naissance de Jean-Pierre",
+      "detail": "L'âge du père semble être « quarante-trois ans » : divergence avec ses 39 ans en 1819 et 77 ans en 1856 (naissance vers 1779). Lecture et âge à recouper ; ne pas modifier la date de naissance du père sur ce seul indice. Les autres actes citent la même épouse, Radegonde Victoire Artault, et une résidence concordante. Rechercher mariage de 1809 et baptême du père.",
+      "src": [
+        "ad79-n1832-0320",
+        "ad79-n1819-0215",
+        "deces1856-21"
+      ]
     }
   ],
   "claims": [
@@ -4732,9 +4780,16 @@
     {
       "person": "jp1832",
       "kind": "naissance",
-      "value": "19 mars 1832",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "19 mars 1832, 16 h, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "N1832-0320"
+      ],
+      "src": [
+        "ad79-n1832-0320"
+      ],
+      "note": "Acte intégral retrouvé en deux fragments ; fichier à importer.",
+      "documente_apres_import": true
     },
     {
       "person": "jp1832",
@@ -5155,15 +5210,16 @@
     {
       "person": "jp1832",
       "kind": "date_acte_naissance",
-      "value": "20 mars 1832 (entrée de table annuelle, acte intégral manquant)",
+      "value": "20 mars 1832, 10 h, Ménigoute",
       "status": "corrobore",
       "proofs": [
-        "T1832-JP"
+        "N1832-0320"
       ],
       "src": [
-        "ad79-t1832-jp"
+        "ad79-n1832-0320"
       ],
-      "note": "Ne confirme pas le jour de naissance ni la filiation."
+      "note": "Acte intégral retrouvé en deux fragments ; fichier à importer.",
+      "documente_apres_import": true
     },
     {
       "person": "charles",
