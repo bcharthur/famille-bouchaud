@@ -10,4 +10,33 @@ Lecture sélective : « Le dix neuf avril mil sept cent six est né et le jour s
 - Fils de Charles Bouchaud et de Marie Rouleau, son épouse.
 - Parrain François Bouchault et marraine Anne Galand (graphies à confirmer).
 
-**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+**Limites :** Capture du manuscrit conservée. Lecture de Prailles, de la paroisse [Nesdes ?], du nom du prêtre et des graphies des parrain et marraine à confirmer sur le second exemplaire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+
+## Transcription enrichie — 6 décembre 2026
+
+### Mention marginale
+
+> Baptême  
+> François  
+> Bouchaud
+
+### Transcription fournie par Arthur (lacunes conservées)
+
+> Le dix neuf avril mil sept cent [...] né [...] le jour suivant a
+> esté baptisé François fils de Charles Bouchaud et de Marie Rouleau
+> son espouse demeurant a Prailles p[aroi]sse de [...], le parrain a esté François
+> Bouchaud, et la maraine Anne Galand qui ont declaré ne scavoir
+> signer fors le soubsigné enquis. Bouchault
+> Marillet p[rê]tre
+
+### Lecture proposée à confronter au second exemplaire
+
+> Le dix neuf avril mil sept cent six est né et le jour suivant a esté baptisé François fils de Charles Bouchaud et de Marie Rouleau son espouse demeurant à Prailles p[aroi]sse de [Nesdes ?], le parrain a esté François Bouchaud et la maraine Anne Galand qui ont declaré ne scavoir signer fors le soubsigné enquis. Bouchault. [Marillet ?] p[rê]tre.
+
+Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi.
+
+Mention marginale : « Baptême François Bouchaud ». Signatures ou mentions finales : « Bouchault » et « Marillet » p[rê]tre (lecture probable). Le texte indique que les parrain et marraine ont déclaré ne savoir signer ; l'identité du signataire Bouchault reste à préciser.
+
+**Piste de recherche :** Rechercher le mariage de Charles Bouchaud et Marie Rouleau vers 1704, notamment à Nesdes, sans exclure Curzay-sur-Vonne et Sanxay ; confronter le baptême à l'exemplaire BMS 1706–1712, vue 4/65 (cote 9 E 305 1 4). La proximité géographique proposée de Praille et Nesdes est un indice, non une preuve autonome de résidence ou de filiation.
+
+Le PDF de consultation déjà conservé contient la lecture initiale ; la présente transcription textuelle est la mise à jour de référence. Les images et PDF existants ne sont pas modifiés.

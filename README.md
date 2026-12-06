@@ -214,9 +214,13 @@ AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · 
 
 - François est né le 19 avril 1706 et baptisé le lendemain, 20 avril 1706.
 - Fils de Charles Bouchaud et de Marie Rouleau, son épouse.
-- Parrain François Bouchault et marraine Anne Galand (graphies à confirmer).
+- Parrain François Bouchaud (variante Bouchault à vérifier) ; marraine Anne Galand (lecture probable).
+- Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi.
+- Mention marginale : « Baptême François Bouchaud ». Signatures ou mentions finales : « Bouchault » et « Marillet » p[rê]tre (lecture probable). Le texte indique que les parrain et marraine ont déclaré ne savoir signer ; l'identité du signataire Bouchault reste à préciser.
 
-**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+**Limites :** Capture du manuscrit conservée. Lecture de Prailles, de la paroisse [Nesdes ?], du nom du prêtre et des graphies des parrain et marraine à confirmer sur le second exemplaire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+
+**[Transcription intégrale proposée, signatures et pistes de recherche](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20(%C3%A0%20confirmer)%20-%20Bapt%C3%AAme/README.md#transcription-enrichie--6-décembre-2026)**
 
 **[Ouvrir la bibliothèque classée par NOM Prénom, naissance, décès et type d'acte](preuves/README.md)** · [Catalogue JSON](preuves/catalogue.json)
 

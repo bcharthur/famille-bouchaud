@@ -302,7 +302,7 @@
         "preuveP16",
         "ad86-b1706-0420"
       ],
-      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé. Manuscrit de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : naissance le 19/04/1706, baptême le 20/04/1706 ; prénom François, fils de Charles Bouchaud et Marie Rouleau. Capture lue, capture conservée dans le dépôt.",
+      "note": "Naissance le 19/04/1706, baptême le 20/04/1706, acte de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : François, fils de Charles Bouchaud et Marie Rouleau. Capture conservée. Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi. Sépulture du 26/10/1777 à vérifier ; prénom François Charles et année 1705 figurent dans des arbres secondaires, mais le baptême indique François et 1706. Relevés Krepla et Sabourault à recouper.",
       "gen": 9,
       "living": false
     },
@@ -340,7 +340,7 @@
         "preuveP18",
         "ad86-b1706-0420"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage.",
       "gen": 10,
       "living": false
     },
@@ -357,7 +357,7 @@
         "preuveP15",
         "ad86-b1706-0420"
       ],
-      "note": "",
+      "note": "Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage.",
       "gen": 10,
       "living": false
     },
@@ -3791,8 +3791,20 @@
       "files": [
         "preuves/BOUCHAUD François, 19-04-1706 - 26-10-1777 (à confirmer) - Baptême/acte-bapteme.png"
       ],
-      "note": "Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.",
-      "document_id": "B1706-0420"
+      "note": "Capture du manuscrit conservée. Lecture de Prailles, de la paroisse [Nesdes ?], du nom du prêtre et des graphies des parrain et marraine à confirmer sur le second exemplaire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte. Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi.",
+      "document_id": "B1706-0420",
+      "transcription": {
+        "marginal": "Baptême François Bouchaud",
+        "provided_by_user": "Le dix neuf avril mil sept cent [...] né [...] le jour suivant a\nesté baptisé François fils de Charles Bouchaud et de Marie Rouleau\nson espouse demeurant a Prailles p[aroi]sse de [...], le parrain a esté François\nBouchaud, et la maraine Anne Galand qui ont declaré ne scavoir\nsigner fors le soubsigné enquis. Bouchault\nMarillet p[rê]tre",
+        "proposed_reading": "Le dix neuf avril mil sept cent six est né et le jour suivant a esté baptisé François fils de Charles Bouchaud et de Marie Rouleau son espouse demeurant à Prailles p[aroi]sse de [Nesdes ?], le parrain a esté François Bouchaud et la maraine Anne Galand qui ont declaré ne scavoir signer fors le soubsigné enquis. Bouchault. [Marillet ?] p[rê]tre.",
+        "uncertain": [
+          "Prailles",
+          "Nesdes (paroisse)",
+          "Marillet (prêtre)",
+          "Graphie Bouchaud/Bouchault et identité du signataire"
+        ],
+        "note": "Transcription proposée et non définitive ; crochets signalent lacunes, développements ou lectures incertaines."
+      }
     }
   ],
   "events": [
@@ -3861,7 +3873,7 @@
     {
       "date": "1706-04-20",
       "t": "Baptême de François Bouchault",
-      "detail": "Né le 19 avril, baptisé le lendemain ; AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0",
+      "detail": "Né le 19 avril, baptisé le lendemain ; AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0 Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi. Mention marginale : « Baptême François Bouchaud ». Signatures ou mentions finales : « Bouchault » et « Marillet » p[rê]tre (lecture probable). Le texte indique que les parrain et marraine ont déclaré ne savoir signer ; l'identité du signataire Bouchault reste à préciser.",
       "persons": [
         "fr1706",
         "charles",
@@ -4323,10 +4335,10 @@
     },
     {
       "id": "T15",
-      "date": "1706-04-19",
-      "t": "Baptême François",
+      "date": "1706-04-20",
+      "t": "Recouper le baptême de François (second exemplaire)",
       "place": "Sanxay",
-      "detail": "BMS 1706–1712 vue 4/65."
+      "detail": "Premier exemplaire retrouvé (B1706-0420, vue 5/108). BMS 1706–1712 vue 4/65, cote 9 E 305 1 4 : relire Prailles, paroisse, parrain, marraine et signatures."
     },
     {
       "id": "T16",
@@ -4353,8 +4365,8 @@
       "id": "T19",
       "date": "vers 1704",
       "t": "Mariage Charles–Marie Roulleau",
-      "place": "Curzay-sur-Vonne (piste)",
-      "detail": "Trouver acte."
+      "place": "Nesdes / Curzay-sur-Vonne / Sanxay (pistes)",
+      "detail": "Rechercher le mariage de Charles Bouchaud et Marie Rouleau vers 1704, notamment à Nesdes, sans exclure Curzay-sur-Vonne et Sanxay ; confronter le baptême à l'exemplaire BMS 1706–1712, vue 4/65 (cote 9 E 305 1 4). La proximité géographique proposée de Praille et Nesdes est un indice, non une preuve autonome de résidence ou de filiation."
     },
     {
       "id": "T20",
@@ -4484,6 +4496,13 @@
         "bulletin15",
         "bulletin18",
         "bigot"
+      ]
+    },
+    {
+      "t": "Prailles / Nesdes — résidence de Charles Bouchaud et Marie Rouleau en 1706",
+      "detail": "Rechercher le mariage de Charles Bouchaud et Marie Rouleau vers 1704, notamment à Nesdes, sans exclure Curzay-sur-Vonne et Sanxay ; confronter le baptême à l'exemplaire BMS 1706–1712, vue 4/65 (cote 9 E 305 1 4). La proximité géographique proposée de Praille et Nesdes est un indice, non une preuve autonome de résidence ou de filiation.",
+      "src": [
+        "ad86-b1706-0420"
       ]
     }
   ],
