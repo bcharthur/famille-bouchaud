@@ -183,6 +183,7 @@ def campaign(root, rounds, budget, offline, retry_blocked=False, vision=False):
         try:
             v=transcribe(root,report)
             state['vision']={'documents':len(v['documents']),'errors':v['errors'],'model':v['model']}
+            report=analyse(root)
         except Exception as e:
             state['vision']={'documents':0,'errors':[{'error':str(e)}]}
             print('Agent vision indisponible :',e,flush=True)
