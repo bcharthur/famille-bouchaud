@@ -16,6 +16,8 @@ def execute(*args):
 
 def main(argv):
     mode, *extra = argv or ["investigation"]
+    if mode in ("missions", "import"):
+        return execute("-m", "genealogie.import_scan", mode, *extra)
     if mode == "doctor":
         return execute("-m", "genealogie", "doctor", *extra)
     if mode == "test":
@@ -58,7 +60,10 @@ def main(argv):
     if execute("-m", "genealogie", "doctor"):
         return 2
     print("=== Tests automatisés (aucune découverte historique) ===", flush=True)
-    if execute("-m", "unittest", "discover", "-s", "tests", "-v"):
+    # Capture fixture stdout to avoid confusing it with real campaign discoveries.
+    result = subprocess.run([PY, "-m", "unittest", "discover", "-s", "tests", "-v"], stdout=subprocess.PIPE, text=True)
+    if result.returncode:
+        print(result.stdout, file=sys.stderr)
         return 2
     print("=== Campagne réelle, bornée, sans modification de l'arbre ===", flush=True)
     # Remplacement du processus : SIGTERM arrive directement au moteur.

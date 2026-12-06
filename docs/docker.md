@@ -119,3 +119,39 @@ latest ne constituent pas un verrouillage reproductible bit à bit : fixer les
 digests et un lock Python après validation. Il faut encore qualifier le build
 réel, le GPU et une campagne sur Windows ; aucun succès historique n'est déduit
 d'un build ou de tests simulés.
+
+## Reprise après la campagne du 6 décembre 2026
+
+Le PDF Genea79_101 est une revue, conservée mais classée contexte. Les compteurs
+cumulés ne sont pas effacés ; chaque nouvelle campagne enregistre son delta.
+Les échecs de lecture sont enregistrés séparément. `--retry-blocked` permet
+également de reprendre les pages incomplètes enregistrées depuis cette version.
+Les échecs anciens ne sont pas rétroactivement reconstruits.
+
+Pour afficher les missions historiques sans Tavily :
+
+    docker compose run --rm outils missions
+
+Pour une campagne ciblée avec modèle local :
+
+    docker compose -f compose.yaml -f compose.gpu.yaml run --rm recherche investigation --target filiation:amb1868:jp1832 --budget 6 --max-pages 64
+
+Si un portail refuse l'automatisation, le formulaire public reste une piste
+de consultation humaine. Sources vérifiées au niveau du catalogue seulement :
+https://relevesdu79.fr/php/afficher.php (relevés avec cote/vue selon disponibilité),
+https://archives-deux-sevres-vienne.fr/ (portail officiel).
+Aucun acte nouveau n'a été vérifié à ce stade.
+
+Pour intégrer une copie obtenue légalement, déposer le scan dans
+preuves/a_importer, puis (remplacer les valeurs par la référence exacte) :
+
+    docker compose run --rm outils import --file preuves/a_importer/acte.pdf --url "https://URL-REELLE" --title "Titre du registre" --cote "COTE ET VUE" --claim filiation:amb1868:jp1832
+
+Puis lancer une campagne hors Web avec vision :
+
+    docker compose -f compose.yaml -f compose.gpu.yaml run --rm recherche investigation --offline --target filiation:amb1868:jp1832
+
+Le scan est conservé par empreinte, la provenance est déclarée et non vérifiée,
+et aucune conclusion n'est automatiquement intégrée à l'arbre. Ne pas lancer
+deux campagnes en même temps. Le mode ciblé ne recherche que la cible initiale
+et les éventuelles pistes parentales dérivées de cette cible.

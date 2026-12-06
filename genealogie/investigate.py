@@ -404,7 +404,7 @@ def save_asset(root,state,old_hashes,raw,url,hit,c):
 def read_page(root,asset,page,use_vision):
     base=root/'preuves/investigation/lectures';cache=base/(asset['id']+'-'+str(page)+'.json')
     cached=read_json(cache)
-    if cached and cached.get('units') and (not use_vision or cached.get('vision_attempted')):return cached
+    if cached and any(u.get('text','').strip() for u in cached.get('units',[])) and (not use_vision or cached.get('vision_attempted')):return cached
     path=inside(root,asset['path'])
     if sha(path.read_bytes())!=asset['sha256']:raise ValueError('Empreinte modifiée')
     units,errors=extract(path,max_pages=1,selected_pages=[page],timeout=60)
@@ -490,7 +490,7 @@ def report(root,state):
     matches=''.join('<article><h3>'+e(m['claim'])+'</h3><p>'+e(m['method'])+' · vue '+e(m['page'])+' · à vérifier</p><pre>'+e(m['excerpt'])+'</pre><a href="'+e(rel(m['path']))+'">Scan original local</a> · <a href="'+e(m['url'])+'">Source en ligne</a>'+(' · <a href="'+e(rel(m['annotation']))+'">PDF surligné</a>' if m.get('annotation') else '')+('<p>Contrôle IA : '+e(m['review_ia']['verdict'])+' · '+e(m['review_ia'].get('motif',''))+'</p>' if m.get('review_ia') else '')+'</article>' for m in state['matches'].values())
     hypotheses=''.join('<li>'+e(x['parent'])+' — mention littérale non vérifiée · <a href="'+e(rel(x['source']))+'">Scan</a><pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('parent_hypotheses',{}).values())
     indices=''.join('<li><a href="'+e(x['url'])+'">Relevé en ligne</a> · '+e(x['claim'])+'<pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('indices',{}).values())
-    assets=''.join('<li><a href="'+e(rel(a['path']))+'">'+e(a['title'] or a['id'])+'</a> · '+e(a['pages'])+' page(s) · <a href="'+e(a['url'])+'">provenance</a></li>' for a in state['assets'].values())
+    assets=''.join('<li><a href="'+e(rel(a['path']))+'">'+e(a['title'] or a['id'])+'</a> · '+e(a['pages'])+' page(s) · '+e(a.get('kind','inconnu'))+' · <a href="'+e(a['url'])+'">provenance</a></li>' for a in state['assets'].values())
     audit=''.join('<details><summary>'+e(v['query'])+' — '+e(len(v['results']))+' résultats</summary><ul>'+''.join('<li><a href="'+e(x['url'])+'">'+e(x['title'])+'</a> · '+e(x['reason'])+'</li>' for x in v['results'])+'</ul></details>' for v in state.get('search_audit',{}).values())
     catalogues=''.join('<li><a href="'+e(h['url'])+'">'+e(h['title'])+'</a> — '+e(h['commune'])+' · '+e(h['start'])+'–'+e(h['end'])+'</li>' for h in state.get('catalogue_hints',{}).values())
     notices=''.join('<li><a href="'+e(x['url'])+'">'+e(x.get('title',''))+'</a> — '+e(x.get('status','notice'))+'</li>' for x in state['notices'].values())
@@ -555,6 +555,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
     for t in state['links'].values():
         a=state['assets'].get(t.get('asset'),{})
         if secondary_document(t) or a.get('kind')=='contexte':t['status']='contexte_non_prioritaire'
+    # Retry only previously incomplete readings when explicitly requested.
     if retry_blocked:
         for t in state['links'].values():
             if t.get('claim') not in by or t.get('status')=='contexte_non_prioritaire':continue
@@ -645,7 +646,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
         while t['next_page']<=a['pages'] and page_budget>0:
             page=t['next_page'];rid=a['sha256']+':'+str(page)+':'+str(vision)
             cached=read_json(root/'preuves/investigation/lectures'/(a['id']+'-'+str(page)+'.json'),{}) or {}
-            needs_read=not cached.get('units') or (vision and not cached.get('vision_attempted'))
+            needs_read=not any(u.get('text','').strip() for u in cached.get('units',[])) or (vision and not cached.get('vision_attempted'))
             if needs_read:
                 page_budget-=1
                 print('Lire uniquement nouvelle pièce',a['id'],'page',page,'/',a['pages'],flush=True)
@@ -689,6 +690,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
             # Interleave large registers; continue from last page on next turn.
             if t['next_page']%5==1:break
         if t['next_page']>a['pages']:t['status']='analyse'
+    persist()
     for _ in range(rounds):
         progressed=False
         if not offline and api_count<budget and state['monthly'].get(month,0)<800:
@@ -749,8 +751,10 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
     write_json(sp,state);report(root,state)
     print('Delta de cette campagne :',json.dumps(delta,ensure_ascii=False),flush=True)
     print(json.dumps(counts,ensure_ascii=False,indent=2))
-    if not counts['nouveaux_pdf_images']:
-        print('BILAN : aucune pièce nouvelle téléchargée. Consulter les résultats bruts et les blocages.',flush=True)
+    if not delta['nouveaux_pdf_images']:
+        print('BILAN : aucun PDF/image supplémentaire lors de cette campagne.',flush=True)
+    if not delta['candidats']:
+        print('BILAN : aucun nouveau candidat documentaire ; aucune preuve démontrée.',flush=True)
     print('Rapport :',base/'index.html')
 
 def main(argv=None):
