@@ -5,7 +5,7 @@ from unittest.mock import patch, Mock
 import pymupdf
 from genealogie.investigate import (
     targets, queries, rank, allowed, links_from_html, iiif_links,
-    doc_type, save_asset, qualify, campaign, index_rows, surname, prioritize
+    doc_type, save_asset, qualify, campaign, index_rows, surname, prioritize, new_parent_mentions, archive_references
 )
 from genealogie.model import sha, read_json, write_json
 
@@ -78,6 +78,15 @@ class InvestigationTests(unittest.TestCase):
         self.assertEqual(m['status'],'candidat_a_verifier')
         self.assertIsNone(qualify(c,{**u,'text':'Jean BOUCHAUD et Pierre BOUCHAUD, 1870.'}))
         self.assertIsNone(qualify(c,{**u,'text':'Jean BOUCHAUD ne le 2 janvier 1870, fils de Louis BOUCHAUD.'}))
+
+    def test_new_parent_hypothesis_and_cote(self):
+        c=claim()
+        u={'page':1,'method':'pdf_text','text':'Jean BOUCHAUD ne le 2 janvier 1870, fils de Pierre BOUCHAUD et de Marie DUPONT.'}
+        found=new_parent_mentions(c,u,['Pierre BOUCHAUD'])
+        self.assertEqual([x['parent'] for x in found],['Marie DUPONT'])
+        self.assertEqual(found[0]['status'],'nouvelle_hypothese_non_validee')
+        self.assertEqual(new_parent_mentions(c,{**u,'text':u['text'].replace('1870','1871')},[]),[])
+        self.assertEqual(archive_references('Recensement cote 6 M 233 et 3 Q 19/482'),['6 M 233','3 Q 19/482'])
 
     def test_ai_cannot_invent_result(self):
         hits=[{'title':'A','url':'https://francearchives.gouv.fr/a'},{'title':'B','url':'https://francearchives.gouv.fr/b'}]
