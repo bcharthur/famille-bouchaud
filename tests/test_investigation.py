@@ -5,7 +5,7 @@ from unittest.mock import patch, Mock
 import pymupdf
 from genealogie.investigate import (
     targets, queries, rank, allowed, links_from_html, iiif_links,
-    doc_type, save_asset, qualify, campaign, index_rows, surname, prioritize, new_parent_mentions, archive_references
+    doc_type, save_asset, qualify, campaign, index_rows, surname, prioritize, new_parent_mentions, archive_references, location_catalogues
 )
 from genealogie.model import sha, read_json, write_json
 
@@ -41,6 +41,18 @@ class InvestigationTests(unittest.TestCase):
         good={'url':'https://francearchives.gouv.fr/fr/facomponent/test','title':'Ménigoute, naissances 1860 - 1880','excerpt':'registre'}
         bad={'url':'https://example.com','title':'Famille Bouchaud, histoire','excerpt':'patronyme'}
         self.assertGreater(rank(good,c),0);self.assertEqual(rank(bad,c),0)
+
+    def test_catalogue_and_commercial_filter(self):
+        c=claim()
+        site={'title':'Acte de naissance à Ménigoute 1870','url':'https://www.acte-de-naissance.fr/acte-de-naissance-menigoute','excerpt':'registre'}
+        self.assertEqual(rank(site,c),0)
+        site={'title':'Ménigoute : état civil et registres paroissiaux','url':'https://francearchives.gouv.fr/fr/location/123','excerpt':'Archives des Deux-Sèvres'}
+        self.assertGreater(rank(site,c),0)
+        site={'title':'Ménigoute : baptêmes 1667-1952','url':'https://francearchives.gouv.fr/fr/facomponent/test','excerpt':'registre paroissial'}
+        self.assertGreater(rank(site,c),0)
+        raw='url;libelle;geonames\nhttps://francearchives.gouv.fr/fr/location/123;Ménigoute (Deux-Sèvres, France);https://www.geonames.org/123\nhttps://francearchives.gouv.fr/fr/location/456;Ménigoute (Autre département, France);https://www.geonames.org/456\n'.encode()
+        found=location_catalogues(raw,['Ménigoute'])
+        self.assertEqual([x['url'] for x in found['Ménigoute']],['https://francearchives.gouv.fr/fr/location/123'])
 
     def test_allowlist_and_challenges(self):
         self.assertFalse(allowed('https://www.geneanet.org/registres/view/1120454'))
