@@ -196,6 +196,39 @@ services:
     command: ["review"]
     restart: "no"
 
+  actes:
+    profiles: [actes]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.browser
+    image: famille-bouchaud-browser:local
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    shm_size: 1gb
+    user: "${GENEALOGIE_UID:-1000}:${GENEALOGIE_GID:-1000}"
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+      - seccomp=./docker/seccomp-playwright.json
+    network_mode: service:ollama
+    depends_on:
+      ollama:
+        condition: service_healthy
+      model-init:
+        condition: service_completed_successfully
+    environment:
+      TAVILY_API_KEY: ${TAVILY_API_KEY:-}
+    volumes:
+      - ./data:/opt/app/data:ro
+      - ./config:/opt/app/config:ro
+      - ./preuves:/opt/app/preuves
+    entrypoint: ["python", "-m", "genealogie.actes"]
+    command: ["--limit", "5", "--steps", "12"]
+    stop_grace_period: 60s
+    restart: "no"
+
 networks:
   browser_net:
 
