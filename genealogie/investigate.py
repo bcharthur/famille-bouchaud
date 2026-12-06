@@ -23,6 +23,9 @@ ARCHIVE_HOSTS={
  'www.memoiredeshommes.sga.defense.gouv.fr','memoiredeshommes.defense.gouv.fr',
  'www.museedelaresistanceenligne.org','www.archives-nationales.culture.gouv.fr',
  'archive.org','www.archive.org','commons.wikimedia.org','upload.wikimedia.org'}
+DISCOVERY_DOMAINS=sorted(ARCHIVE_HOSTS | {'geneanet.org','filae.com','familysearch.org'})
+COMMERCIAL_DOMAINS={'acte-de-naissance.fr','acte-deces.fr','acte-de-mariage.fr'}
+SEARCH_REVISION='catalogues-v3'
 BIN={'.pdf','.jpg','.jpeg','.png','.tif','.tiff','.webp'}
 RECORD=r'naiss|baptem|mariag|union|deces|sepultur|etat civil|paroiss|recensement|matricul|contingent|succession|notair|contrat|registre|inventaire'
 EVENT={'naissance':'naissance baptême','filiation':'naissance baptême filiation',
@@ -39,6 +42,10 @@ def allowed(url):
     if not public_url(url):return False
     h=urlparse(url).hostname
     return h in ARCHIVE_HOSTS or bool(re.fullmatch(r'ia\d+\.us\.archive\.org',h))
+
+def domain_is(url,domains):
+    h=(urlparse(url).hostname or '').lower()
+    return any(h==d or h.endswith('.'+d) for d in domains)
 
 def clean_url(url):
     return urldefrag(url)[0]
@@ -99,9 +106,11 @@ def queries(c):
     event={'filiation':'naissance baptême','naissance':'naissance baptême','mariage':'mariage','deces':'décès sépulture'}[k]
     names=' '.join(dict.fromkeys(surname(x) for x in c['names']))
     date=c['date'] if exact_dates(c['date']) else str(y)
-    yield f'"{n}" "{p}" {date} {event} archives acte numérisé'
-    yield f'{names} "{p}" {y} {event} généalogie registre cote'
-    yield f'"{p}" {y} {event} registre {"paroissial" if y<1793 else "état civil"} archives Deux-Sèvres Vienne'
+    yield f'{n} {p} {y} {event} archives'
+    yield f'{p} {"registres paroissiaux BMS" if y<1793 else "état civil registres NMD"} Deux-Sèvres Vienne'
+    yield f'{n} {y} {" ".join(surname(x) for x in c["names"][1:])} Poitou généalogie'
+    yield f'{p} {y} registre état civil archives'
+    yield f'{names} {p} {y} {event}'
     if k=='filiation' and 1836<=y<=1906:
         census=next((v for v in (1836,1841,1846,1851,1856,1861,1866,1872,1876,1881,1886,1891,1896,1901,1906) if v>=y),None)
         if census:yield f'"{p}" recensement {census} archives population'
@@ -116,7 +125,8 @@ def search_web(query,key):
         s.trust_env=False
         with s.post('https://api.tavily.com/search',headers={'Authorization':'Bearer '+key},
             json={'query':query,'search_depth':'basic','max_results':8,'include_answer':False,
-                  'include_raw_content':False,'auto_parameters':False},timeout=(8,45),allow_redirects=False) as r:
+                  'include_raw_content':False,'auto_parameters':False,
+                  'include_domains':DISCOVERY_DOMAINS,'exclude_domains':sorted(COMMERCIAL_DOMAINS),'country':'france'},timeout=(8,45),allow_redirects=False) as r:
             if r.status_code!=200:raise RuntimeError('Tavily HTTP '+str(r.status_code))
             data=r.json()
     return [{'url':clean_url(x['url']),'title':str(x.get('title',''))[:500],
@@ -126,18 +136,25 @@ def rank(hit,c):
     """Aucun point pour le seul patronyme. Un registre non indexé peut être pertinent."""
     t=norm(hit.get('title','')+' '+hit.get('excerpt',''));title=norm(hit.get('title',''))
     place=norm(c['commune']);y=c['year']
-    if not re.search(RECORD,t):return 0
+    if domain_is(hit['url'],COMMERCIAL_DOMAINS):return 0
+    catalog=allowed(hit['url'])
+    restricted=domain_is(hit['url'],{'geneanet.org','filae.com','familysearch.org'})
+    if not (catalog or restricted):return 0
+    archival=bool(re.search(RECORD,t) or re.search(r'\b(?:bms|nmd|tables decennales|depouillements)\b',t))
+    if not archival and not restricted:return 0
     has_place=bool(re.search(r'\b'+re.escape(place)+r'\b',t))
     yrs=[int(v) for v in re.findall(r'\b(?:1[5-9]\d{2}|19\d{2}|20[012]\d)\b',t)]
-    range_ok=any(a<=y<=b and b-a<=120 for a,b in zip(yrs,yrs[1:]))
+    range_ok=any(a<=y<=b and 0<b-a<=400 for a,b in zip(yrs,yrs[1:]))
     date_ok=y in yrs or range_ok
     if 'recensement' in t:date_ok=any(y<=v<=y+18 for v in yrs)
     if 'matricul' in t or 'contingent' in t:date_ok=any(abs(v-y-20)<=2 for v in yrs)
     named=any(name_match(n,t) for n in c['names'])
-    if not ((has_place and date_ok) or (named and (has_place or date_ok))):return 0
+    if not ((has_place and (date_ok or catalog or archival)) or (named and date_ok)):return 0
+    if not archival and not (restricted and named and date_ok):return 0
     score=3*has_place+3*date_ok+4*named+2*bool(re.search(RECORD,title))
     if Path(urlparse(hit['url']).path).suffix.lower() in BIN:score+=3
-    if allowed(hit['url']):score+=2
+    if catalog:score+=4
+    if restricted and not archival:score-=1
     return score
 
 
@@ -388,6 +405,9 @@ def report(root,state):
     base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
     counts={'recherches':len(state['queries']),'notices':len(state['notices']),
       'nouveaux_pdf_images':len(state['assets']),'pieces_avec_candidat':len({m['sha256'] for m in state['matches'].values()}),
+      'resultats_web_bruts':sum(len(v['results']) for v in state.get('search_audit',{}).values()),
+      'resultats_ecartes':sum(x['score']==0 for v in state.get('search_audit',{}).values() for x in v['results']),
+      'liens_bloques':sum(t['status']=='blocked' for t in state['links'].values()),
       'candidats':len(state['matches']),'indices_nominals':len(state.get('indices',{})),'parents_candidats_nouveaux':len(state.get('parent_hypotheses',{})),'incidents':len(state['errors']),'liens_en_attente':sum(x['status']=='pending' for x in state['links'].values())}
     write_json(base/'resultats.json',{'counts':counts,**state})
     def e(v):return escape(str(v),quote=True)
@@ -396,9 +416,11 @@ def report(root,state):
     hypotheses=''.join('<li>'+e(x['parent'])+' — mention littérale non vérifiée · <a href="'+e(rel(x['source']))+'">Scan</a><pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('parent_hypotheses',{}).values())
     indices=''.join('<li><a href="'+e(x['url'])+'">Relevé en ligne</a> · '+e(x['claim'])+'<pre>'+e(x['excerpt'])+'</pre></li>' for x in state.get('indices',{}).values())
     assets=''.join('<li><a href="'+e(rel(a['path']))+'">'+e(a['title'] or a['id'])+'</a> · '+e(a['pages'])+' page(s) · <a href="'+e(a['url'])+'">provenance</a></li>' for a in state['assets'].values())
+    audit=''.join('<details><summary>'+e(v['query'])+' — '+e(len(v['results']))+' résultats</summary><ul>'+''.join('<li><a href="'+e(x['url'])+'">'+e(x['title'])+'</a> · '+e(x['reason'])+'</li>' for x in v['results'])+'</ul></details>' for v in state.get('search_audit',{}).values())
+    catalogues=''.join('<li><a href="'+e(h['url'])+'">'+e(h['title'])+'</a> — '+e(h['commune'])+' · '+e(h['start'])+'–'+e(h['end'])+'</li>' for h in state.get('catalogue_hints',{}).values())
     notices=''.join('<li><a href="'+e(x['url'])+'">'+e(x.get('title',''))+'</a> — '+e(x.get('status','notice'))+'</li>' for x in state['notices'].values())
     errors=''.join('<li>'+e(x['source'])+' : '+e(x['error'])+'</li>' for x in state['errors'][-200:])
-    (base/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Investigation documentaire</title><style>body{font:16px system-ui;max-width:1100px;margin:2em auto}article{border:1px solid #bbb;padding:1em;margin:1em 0}pre{white-space:pre-wrap}</style><h1>Nouvelles pièces recherchées sur Internet</h1><p>'+e(counts)+'</p><p>Un candidat n’est pas une preuve validée. Les notices HTML ne sont pas des pièces.</p><h2>Candidats documentaires</h2>'+ (matches or '<p>Aucun candidat nouveau pour le moment.</p>')+'<h2>Nouveaux parents candidats</h2><ul>'+hypotheses+'</ul><h2>Indices nominatifs (relevés, non originaux)</h2><ul>'+indices+'</ul><h2>Nouveaux scans et PDF (y compris non pertinents)</h2><ul>'+assets+'</ul><h2>Notices et liens repérés</h2><ul>'+notices+'</ul><h2>Incidents et limites</h2><ul>'+errors+'</ul>',encoding='utf-8')
+    (base/'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Investigation documentaire</title><style>body{font:16px system-ui;max-width:1100px;margin:2em auto}article{border:1px solid #bbb;padding:1em;margin:1em 0}pre{white-space:pre-wrap}</style><h1>Nouvelles pièces recherchées sur Internet</h1><p>'+e(counts)+'</p><p>Un candidat n’est pas une preuve validée. Les notices HTML ne sont pas des pièces.</p><h2>Candidats documentaires</h2>'+ (matches or '<p>Aucun candidat nouveau pour le moment.</p>')+'<h2>Nouveaux parents candidats</h2><ul>'+hypotheses+'</ul><h2>Indices nominatifs (relevés, non originaux)</h2><ul>'+indices+'</ul><h2>Nouveaux scans et PDF (y compris non pertinents)</h2><ul>'+assets+'</ul><h2>Notices et liens repérés</h2><ul>'+notices+'</ul><h2>Catalogues de départ (pas des actes)</h2><ul>'+catalogues+'</ul><h2>Audit des résultats bruts</h2>'+audit+'<h2>Incidents et limites</h2><ul>'+errors+'</ul>',encoding='utf-8')
     return counts
 
 def prior_hashes(root):
@@ -423,9 +445,19 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     sp=base/'state.json'
     state=read_json(sp,{'queries':{},'links':{},'assets':{},'matches':{},'notices':{},'errors':[],'monthly':{}})
     state.setdefault('indices',{});state.setdefault('readings',{})
+    state.setdefault('search_audit',{});state.setdefault('catalogue_hints',{})
     state.setdefault('parent_hypotheses',{});state.setdefault('extra_queries',{});state.setdefault('url_assets',{});state.setdefault('old_duplicates',[])
     tree=read_json(root/'data/genealogie.json');old_report=read_json(root/'preuves/moteur/resultats.json',{}) or {}
-    cs=targets(tree,old_report);by={c['id']:c for c in cs}
+    cs=targets(tree,old_report)
+    hints=read_json(root/'config/investigation-hints.json',{}) or {}
+    for c in cs:
+        for h in hints.get('locations',[]):
+            if c['persons'][0]==h['person'] and c['kind'] in h['kinds']:
+                c['commune']=h['commune']
+                c['date']=h['date']
+                c['year']=year_of(h['date'])
+                c['location_hypothesis']=h
+    by={c['id']:c for c in cs}
     for h in state['parent_hypotheses'].values():
         c=h.get('target')
         if c and c['id'] not in by:cs.append(c);by[c['id']]=c
@@ -442,6 +474,12 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
         state['queries']={k:v for k,v in state['queries'].items() if v.get('status')=='done'}
         for t in state['links'].values():
             if t['status']=='blocked':t['status']='pending'
+    if not offline:
+        for h in hints.get('catalogues',[]):
+            for c in cs:
+                if norm(c['commune'])==norm(h['commune']) and h['start']<=c['year']<=h['end']:
+                    state['catalogue_hints'][h['url']]={**h,'status':'catalogue non probant'}
+                    if allowed(h['url']):enqueue(state,{**h,'score':12},c,0)
     def persist():
         write_json(sp,state);report(root,state)
     def error(source,err):
@@ -536,9 +574,9 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
             # Identical requests are not billed again; cached results can serve several assertions.
             for c in cs:
                 qs=list(queries(c))
-                ordered=state['extra_queries'].get(c['id'],[])+[qs[i] for i in (0,2,1,3,4,5) if i<len(qs)]
+                ordered=state['extra_queries'].get(c['id'],[])+qs
                 for q in ordered:
-                    qid=sha(q.encode())[:24]
+                    qid=sha((SEARCH_REVISION+'|'+q).encode())[:24]
                     if qid not in state['queries']:job=(qid,q,c);break
                     old=state['queries'][qid]
                     if old.get('status')=='done' and c['id'] not in old.get('claims',[]):
@@ -555,13 +593,15 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
                 try:
                     hits=search_web(q,key)
                     selected=sorted(((rank(h,c),h) for h in hits),key=lambda x:-x[0])
+                    state['search_audit'][qid]={'claim':c['id'],'query':q,'results':[{'url':h['url'],'title':h['title'],'score':score,'reason':'retenu' if score else 'hors critères documentaires'} for score,h in selected]}
+                    print('  Résultats bruts:',len(hits),'retenus:',sum(score>0 for score,h in selected),flush=True)
                     ranked=[{**h,'score':score} for score,h in selected if score]
                     if vision:
                         try:ranked=prioritize(c,ranked)
                         except Exception as e:error('Agent archiviste',e)
                     for i,h in enumerate(ranked):
                         score=h['score']
-                        state['notices'][h['url']]={**h,'status':'piste web'}
+                        state['notices'][h['url']]={**h,'status':'notice à explorer' if allowed(h['url']) else 'catalogue ou arbre externe, accès manuel'}
                         if allowed(h['url']):enqueue(state,{**h,'score':score+max(0,8-i)},c,0)
                     state['queries'][qid]['status']='done'
                     state['queries'][qid]['hits']=len(hits)
@@ -580,7 +620,10 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
             except Exception as e:t['status']='error';error(t['url'],e)
             persist();progressed=True
         if not progressed or page_budget<=0 or fetcher.calls>=120:break
-    print(json.dumps(report(root,state),ensure_ascii=False,indent=2))
+    counts=report(root,state)
+    print(json.dumps(counts,ensure_ascii=False,indent=2))
+    if not counts['nouveaux_pdf_images']:
+        print('BILAN : aucune pièce nouvelle téléchargée. Consulter les résultats bruts et les blocages.',flush=True)
     print('Rapport :',base/'index.html')
 
 def main(argv=None):
