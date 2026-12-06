@@ -3,8 +3,8 @@
   "updated": "2026-12-06",
   "root": "arthur",
   "statuses": {
-    "documente": "Document original explicite",
-    "corrobore": "Sources concordantes, acte à contrôler",
+    "documente": "Original vérifié et conservé (aucun actuellement)",
+    "corrobore": "Indication concordante, original à retrouver",
     "familial": "Témoignage familial",
     "collaboratif": "Arbre / transcription collaborative",
     "hypothese": "Hypothèse non démontrée",
@@ -1416,9 +1416,7 @@
         "marg"
       ],
       "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant.",
-      "proofs": [
-        "P08"
-      ]
+      "proofs": []
     },
     {
       "child": "michel",
@@ -1430,35 +1428,29 @@
         "marg"
       ],
       "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant.",
-      "proofs": [
-        "P08"
-      ]
+      "proofs": []
     },
     {
       "child": "amb1903",
       "parent": "amb1868",
-      "status": "documente",
+      "status": "corrobore",
       "src": [
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession.",
-      "proofs": [
-        "P01"
-      ]
+      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle.",
+      "proofs": []
     },
     {
       "child": "amb1903",
       "parent": "bigot",
-      "status": "documente",
+      "status": "corrobore",
       "src": [
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession.",
-      "proofs": [
-        "P01"
-      ]
+      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle.",
+      "proofs": []
     },
     {
       "child": "amb1868",
@@ -1469,10 +1461,7 @@
         "mil88"
       ],
       "note": "Original ancien peu lisible, acte à contrôler.",
-      "proofs": [
-        "P04",
-        "P07"
-      ]
+      "proofs": []
     },
     {
       "child": "amb1868",
@@ -1483,10 +1472,7 @@
         "mil88"
       ],
       "note": "Original ancien peu lisible, acte à contrôler.",
-      "proofs": [
-        "P04",
-        "P07"
-      ]
+      "proofs": []
     },
     {
       "child": "jp1832",
@@ -1498,9 +1484,7 @@
         "preuveP09"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P09"
-      ]
+      "proofs": []
     },
     {
       "child": "jp1832",
@@ -1512,9 +1496,7 @@
         "preuveP09"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P09"
-      ]
+      "proofs": []
     },
     {
       "child": "jean1779",
@@ -1526,9 +1508,7 @@
         "preuveP10"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P10"
-      ]
+      "proofs": []
     },
     {
       "child": "jean1779",
@@ -1540,9 +1520,7 @@
         "preuveP10"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P10"
-      ]
+      "proofs": []
     },
     {
       "child": "jean1742",
@@ -1554,10 +1532,7 @@
         "preuveP12"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P11",
-        "P12"
-      ]
+      "proofs": []
     },
     {
       "child": "jean1742",
@@ -1569,10 +1544,7 @@
         "preuveP12"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P11",
-        "P12"
-      ]
+      "proofs": []
     },
     {
       "child": "fr1706",
@@ -1585,10 +1557,7 @@
         "preuveP15"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P14",
-        "P15"
-      ]
+      "proofs": []
     },
     {
       "child": "fr1706",
@@ -1601,10 +1570,7 @@
         "preuveP15"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P14",
-        "P15"
-      ]
+      "proofs": []
     },
     {
       "child": "charles",
@@ -1616,9 +1582,7 @@
         "preuveP18"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P18"
-      ]
+      "proofs": []
     },
     {
       "child": "charles",
@@ -1630,9 +1594,7 @@
         "preuveP18"
       ],
       "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": [
-        "P18"
-      ]
+      "proofs": []
     },
     {
       "child": "mic1640",
@@ -1663,9 +1625,7 @@
         "marg"
       ],
       "note": "",
-      "proofs": [
-        "P05"
-      ]
+      "proofs": []
     },
     {
       "child": "marguerite",
@@ -1676,9 +1636,7 @@
         "marg"
       ],
       "note": "",
-      "proofs": [
-        "P05"
-      ]
+      "proofs": []
     },
     {
       "child": "clement",
@@ -2515,10 +2473,7 @@
       "src": [
         "marg"
       ],
-      "proofs": [
-        "P05",
-        "P06"
-      ]
+      "proofs": []
     },
     {
       "a": "amb1868",
@@ -2529,9 +2484,7 @@
       "src": [
         "pcharge"
       ],
-      "proofs": [
-        "P06"
-      ]
+      "proofs": []
     },
     {
       "a": "jp1832",
@@ -2542,9 +2495,7 @@
       "src": [
         "etienne"
       ],
-      "proofs": [
-        "P09"
-      ]
+      "proofs": []
     },
     {
       "a": "jean1779",
@@ -2555,9 +2506,7 @@
       "src": [
         "pcharge"
       ],
-      "proofs": [
-        "P10"
-      ]
+      "proofs": []
     },
     {
       "a": "jean1742",
@@ -2568,9 +2517,7 @@
       "src": [
         "pcharge"
       ],
-      "proofs": [
-        "P12"
-      ]
+      "proofs": []
     },
     {
       "a": "fr1706",
@@ -2581,9 +2528,7 @@
       "src": [
         "robert"
       ],
-      "proofs": [
-        "P15"
-      ]
+      "proofs": []
     },
     {
       "a": "charles",
@@ -2605,9 +2550,7 @@
       "src": [
         "robert"
       ],
-      "proofs": [
-        "P18"
-      ]
+      "proofs": []
     },
     {
       "a": "jacques",
@@ -2711,47 +2654,28 @@
     {
       "id": "mil23",
       "t": "Fiche matricule d’Ambroise (1903)",
-      "type": "original",
+      "type": "original référencé, non conservé",
       "ref": "AD79, R 759, Niort, classe 1923, vue 516/588, matricule 936",
       "url": "https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137",
-      "files": [
-        "militaire/ambroise-1903.png",
-        "militaire/ambroise-1903-etat-civil.png",
-        "militaire/ambroise-1903-services.png",
-        "militaire/ambroise-1903-detail-bas.png",
-        "militaire/ambroise-1903-detail-etat.png",
-        "militaire/ambroise-1903-detail-haut.png",
-        "originaux/221601.png",
-        "originaux/221746.png"
-      ],
+      "files": [],
       "note": "Fils d’Ambroise et de Bigot Germanie Angèle ; cultivateur ; mention 5 frères ; arrivé au corps le 2 mars 1940."
     },
     {
       "id": "succ44",
       "t": "Succession d’Ambroise (1868)",
-      "type": "original",
+      "type": "original référencé, non conservé",
       "ref": "AD79, 3 Q 19/482, vue 32, entrée 384, folio 33",
       "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
-      "files": [
-        "fiscal/3_q_19_482_32.jpg",
-        "fiscal/ambroise-1944-detail.png",
-        "originaux/221631.png",
-        "originaux/221723.png"
-      ],
+      "files": [],
       "note": "Cultivateur, 76 ans, Ménigoute, 28 mai 1944, veuf de Bigot Germaine Angèle. Le numéro de vue cité anciennement et celui du fichier ne sont pas équivalents."
     },
     {
       "id": "mil88",
       "t": "Fiche matricule d’Ambroise (1868)",
-      "type": "original",
+      "type": "original référencé, non conservé",
       "ref": "AD79, classe 1888, R 646-2, vue 254, matricule 661",
       "url": "https://www.geneanet.org/registres/view/1141645/254?individu_filter=31668531",
-      "files": [
-        "militaire/ambroise-1868.png",
-        "militaire/ambroise-1868-etat-civil.png",
-        "militaire/ambroise-1868-detail-2.png",
-        "militaire/ambroise-1868-detail-3.png"
-      ],
+      "files": [],
       "note": "Scan difficile à lire ; vérifier les noms des parents sur l’acte de naissance. Service militaire, mais mobilisation en 1914 non établie."
     },
     {
@@ -2760,11 +2684,7 @@
       "type": "collaboratif",
       "ref": "Fiches individuelles ; sources AD79/AD86 indiquées",
       "url": "https://gw.geneanet.org/pchargelegue",
-      "files": [
-        "geneanet/arbre-ambroise-1868.png",
-        "geneanet/arbre-michel.png",
-        "geneanet/marguerite-manson.png"
-      ],
+      "files": [],
       "note": "Filiations proposées, pas des actes originaux. Personne masquée probablement Michel selon le témoignage familial."
     },
     {
@@ -2773,9 +2693,7 @@
       "type": "collaboratif",
       "ref": "Fiche Geneanet ; mention marginale de naissance citée",
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche",
-      "files": [
-        "geneanet/marguerite-manson.png"
-      ],
+      "files": [],
       "note": "Mariage 29 octobre 1926 à Ménigoute. Décès donné le 14 juillet 2002, tandis que l’index précédemment relevé donne 2001. Ne pas trancher avant acte."
     },
     {
@@ -2784,11 +2702,7 @@
       "type": "index",
       "ref": "Geneanet, Deux-Sèvres",
       "url": "",
-      "files": [
-        "geneanet/mariages-index.png",
-        "geneanet/mariage-vignette-1.png",
-        "geneanet/mariage-vignette-2.png"
-      ],
+      "files": [],
       "note": "Vignettes floues : non transcrites. Variante MAUSON dans l’index."
     },
     {
@@ -2893,13 +2807,10 @@
     {
       "id": "herald",
       "t": "Armorial général du Poitou",
-      "type": "original",
+      "type": "original référencé, non conservé",
       "ref": "BnF, Français 32255 selon recherche antérieure, folio 699, troisième écu",
       "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1114757/f30.image",
-      "files": [
-        "heraldique/IMG_3729.webp",
-        "heraldique/IMG_3730.webp"
-      ],
+      "files": [],
       "note": "Lecture probable : N… femme de M… du Bouchaud. Index 926 à recouper. Attribution familiale non démontrée."
     },
     {
@@ -3052,9 +2963,7 @@
       "type": "index",
       "ref": "Recherche.csv, fourni le 5 décembre 2026",
       "url": "",
-      "files": [
-        "recherches/Recherche.csv"
-      ],
+      "files": [],
       "note": "Candidats et homonymes ; pas une preuve de parenté."
     },
     {
@@ -3063,13 +2972,8 @@
       "type": "rapport",
       "ref": "15 PDF et fichiers de suivi ; historique, partiellement dépassé",
       "url": "",
-      "files": [
-        "recherches/Dossier_genealogique_Bouchaud.zip",
-        "recherches/dossier-2026-12-04/01_synthese/Rapport_genealogique_Bouchaud.pdf",
-        "recherches/dossier-2026-12-04/04_suivi/sources.csv",
-        "recherches/dossier-2026-12-04/04_suivi/pieces_a_obtenir.csv"
-      ],
-      "note": "Comptes rendus et non fac-similés ; les nouvelles pièces prévalent."
+      "files": [],
+      "note": "Ancien dossier de synthèse retiré de la version active ; ne constitue pas un acte."
     },
     {
       "id": "form",
@@ -3077,12 +2981,7 @@
       "type": "capture",
       "ref": "Geneanet, 5 décembre 2026",
       "url": "",
-      "files": [
-        "geneanet/saisie-parents-olivier.png",
-        "geneanet/saisie-parents-michel.png",
-        "geneanet/indices-premium.png",
-        "recherches/indices-html.txt"
-      ],
+      "files": [],
       "note": "Indices masqués aléatoirement : aucune donnée secrète déchiffrée."
     },
     {
@@ -3091,9 +2990,7 @@
       "type": "relevé collaboratif",
       "ref": "Geneanet · Régis Chauvineau (etienne2) · fiche individuelle",
       "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&p=jean+pierre",
-      "files": [
-        "dossiers/P09.pdf"
-      ],
+      "files": [],
       "note": "Né le 19 mars 1832 à Ménigoute, cultivateur ; mariage avec Françoise Allard le 17 mai 1859. Parents : Jean Bouchaud et Radegonde Victoire Artault ; décès le 25 mars 1903. Limites : Fiche collaborative ; acte de mariage original non détenu."
     },
     {
@@ -3102,9 +2999,7 @@
       "type": "relevé collaboratif",
       "ref": "Geneanet · Régis Chauvineau · fiche individuelle",
       "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&oc=5&p=jean",
-      "files": [
-        "dossiers/P10.pdf"
-      ],
+      "files": [],
       "note": "Naissance proposée le 26 octobre 1779 à Saint-Germier ; laboureur. Mariage avec Radegonde Victoire Artault le 7 novembre 1809 ; parents Jean Bouchaud et Jeanne Sainvet/Cesvet. Limites : Date de naissance nouvelle, à vérifier sur le baptême. Acte original non détenu."
     },
     {
@@ -3113,9 +3008,7 @@
       "type": "relevé collaboratif",
       "ref": "AD86 · Nesdes · BMS 1718–1760 · vue 56/122 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
-      "files": [
-        "dossiers/P11.pdf"
-      ],
+      "files": [],
       "note": "Jean Bouchault, fils de François Bouchault et Anne Louise Roulleau. Le généalogiste indique avoir une copie du baptême. Limites : Scan original non consulté ; cette date remplace une estimation seulement après vérification."
     },
     {
@@ -3124,9 +3017,7 @@
       "type": "relevé collaboratif",
       "ref": "AD79 · Saint-Germier · BMS 1770–1792 · vue 39/195 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
-      "files": [
-        "dossiers/P12.pdf"
-      ],
+      "files": [],
       "note": "Parents de l’époux : François Bouchault et Louise Rouleau ; de l’épouse : Pierre Cesvet et Marie Anne Suire. Témoins indiqués : père de l’époux, oncle Pierre Bouchault, frères François Pierre et Jacques, père de l’épouse, oncle Pierre Bernard et cousin Pierre Rouleau. Limites : Relevé de l’auteur, pas lecture personnelle de l’original ; ne pas résoudre l’ambiguïté « François Pierre » sans le scan."
     },
     {
@@ -3135,9 +3026,7 @@
       "type": "relevé collaboratif",
       "ref": "AD79 · Ménigoute · D 1803–1816 · vue 165/176 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean",
-      "files": [
-        "dossiers/P13.pdf"
-      ],
+      "files": [],
       "note": "La fiche donne un décès le 22 septembre 1815 ; la référence de l’acte indique le 23 septembre. Jeanne Saivet est signalée vivante. Limites : Ancienne date 21 septembre dans notre arbre : ne pas trancher avant l’acte ; distinguer décès et déclaration."
     },
     {
@@ -3146,9 +3035,7 @@
       "type": "relevé collaboratif",
       "ref": "AD86 · Sanxay · BMS 1706–1714 · vue 5/108 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
-      "files": [
-        "dossiers/P14.pdf"
-      ],
+      "files": [],
       "note": "François Bouchaud, fils de Charles Bouchaud et Marie Roulleau. Autre référence Sabourault : BMS 1706–1712 vue 4/65. Limites : Le prénom François est celui relevé par Krepla ; François Charles apparaît dans un autre arbre. Scan original non détenu."
     },
     {
@@ -3157,9 +3044,7 @@
       "type": "relevé collaboratif",
       "ref": "AD86 · Sanxay · BMS 1737–1744 · vue 18/83 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
-      "files": [
-        "dossiers/P15.pdf"
-      ],
+      "files": [],
       "note": "Parents de François : Charles Bouchaud et Marie Roulleau. Parents de Louise Anne : André Roulleau et Anne Pasquier. Limites : Autre référence antérieure : vue 20/83. Vérifier la pagination et l’acte original."
     },
     {
@@ -3168,9 +3053,7 @@
       "type": "relevé collaboratif",
       "ref": "AD86 · Sanxay · BMS 1776–1782 · vue 10/101 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=francois",
-      "files": [
-        "dossiers/P16.pdf"
-      ],
+      "files": [],
       "note": "Sépulture de François Bouchaud ; présence signalée de François, Jean, Pierre et Louis Bouchaud. Limites : Le relevé laisse incertain le lien exact des présents. Original non consulté."
     },
     {
@@ -3179,9 +3062,7 @@
       "type": "relevé collaboratif",
       "ref": "AD86 · Sanxay · BMS 1748–1760 · vue 43/136 · relevé Krepla",
       "url": "https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles",
-      "files": [
-        "dossiers/P17.pdf"
-      ],
+      "files": [],
       "note": "Charles Bouchaud, métayer ; âge estimé 76 ans, soit naissance vers 1675. Limites : Le relevé ne cite ni parents ni conjoint ; l’auteur indique ne pas avoir les actes de naissance et mariage. Autre référence BMS 1745–1751 vue 102/103."
     },
     {
@@ -3190,9 +3071,7 @@
       "type": "relevé collaboratif",
       "ref": "Geneanet · Régis Chauvineau · fiche individuelle",
       "url": "https://gw.geneanet.org/etienne2?lang=es&n=bouchaud+bouchault&p=michel",
-      "files": [
-        "dossiers/P18.pdf"
-      ],
+      "files": [],
       "note": "Décès proposé le 31 janvier 1710 à Sanxay ; note « Petit Forson ». Naissance donnée en 1645 (anciennement estimée vers 1640) ; union vers 1670 avec Louise Raffin. Limites : Sources de type imports GEDCOM, non actes. Le lien Michel–Charles reste hypothétique ; celui avec Jacques et Renée Delaistre aussi."
     },
     {
@@ -3201,9 +3080,7 @@
       "type": "index",
       "ref": "GénéaFrance · index du fichier des décès",
       "url": "https://geneafrance.net/france/deces/?deces=23171278",
-      "files": [
-        "dossiers/P19.pdf"
-      ],
+      "files": [],
       "note": "Naissance : 28 janvier 1908 à Fomperron. Décès indexé : 14 juillet 2001 à Ménigoute. Limites : L’arbre Chargelegue et la mémoire familiale donnent 2002. Deux sites réutilisant l’INSEE ne sont pas deux preuves indépendantes. Copie intégrale à obtenir."
     },
     {
@@ -3212,9 +3089,7 @@
       "type": "index",
       "ref": "AD79 · R 913 · Niort · vue 378",
       "url": "https://www.geneanet.org/registres/view/1679580/378?individu_filter=43194782",
-      "files": [
-        "dossiers/P21.pdf"
-      ],
+      "files": [],
       "note": "Index nominatif Louis Hilaire Manson vérifié. Limites : Le document original doit être lu pour établir ses parents et son parcours ; la liste de prisonniers est une source distincte."
     },
     {
@@ -3223,9 +3098,7 @@
       "type": "index",
       "ref": "AD79 · R 635-1 · Parthenay · vue 36",
       "url": "https://www.geneanet.org/registres/view/1141586/36?individu_filter=40747715",
-      "files": [
-        "dossiers/P22.pdf"
-      ],
+      "files": [],
       "note": "Nom Firmin Bouchaud dans l’index du registre. Limites : Homonyme possible : aucun rattachement familial établi. Vérifier identité et classe sur le scan."
     },
     {
@@ -3234,9 +3107,7 @@
       "type": "référence",
       "ref": "Genea86 · liste des registres de la Vienne",
       "url": "https://www.genea86.org/vienne_lregistres.php?lettre=S",
-      "files": [
-        "dossiers/P23.pdf"
-      ],
+      "files": [],
       "note": "Mariages paroissiaux relevés dès 1671 ; contrats de mariage dès 1654. Notaires : Jean Coyreau, René Roger et Vadier. Limites : Un catalogue de fonds n’est pas une preuve de parenté ; consulter les actes nominatifs."
     },
     {
@@ -3418,10 +3289,9 @@
       "src": [
         "mil23"
       ],
-      "status": "documente",
-      "proofs": [
-        "P03"
-      ]
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Canonnier 2e classe ; promotion le 26 novembre 1923 ; certificat de bonne conduite accordé en 1924. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "date": "1940-03-02",
@@ -3433,10 +3303,9 @@
       "src": [
         "mil23"
       ],
-      "status": "documente",
-      "proofs": [
-        "P03"
-      ]
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Mobilisation pendant la guerre attestée ; combats, captivité et résistance inconnus. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "date": "1941-01-11",
@@ -3475,10 +3344,9 @@
       "src": [
         "succ44"
       ],
-      "status": "documente",
-      "proofs": [
-        "P02"
-      ]
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Ménigoute, 76 ans, neuf jours avant le débarquement. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "date": "1963",
@@ -3748,70 +3616,56 @@
       "person": "amb1903",
       "kind": "naissance",
       "value": "12 mai 1903, Ménigoute",
-      "status": "documente",
-      "proofs": [
-        "P01"
-      ],
-      "note": "Date mentionnée dans le matricule, pas acte de naissance civil."
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Date mentionnée dans le matricule, pas acte de naissance civil. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "person": "amb1903",
       "kind": "militaire",
       "value": "Service 1923 et rappel 1940",
-      "status": "documente",
-      "proofs": [
-        "P03"
-      ],
-      "note": "Ne prouve pas une participation à des combats."
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Ne prouve pas une participation à des combats. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "person": "amb1868",
       "kind": "naissance",
       "value": "27 février 1868",
       "status": "corrobore",
-      "proofs": [
-        "P04"
-      ],
+      "proofs": [],
       "note": "Scan partiellement lisible ; naissance à vérifier."
     },
     {
       "person": "amb1868",
       "kind": "deces",
       "value": "28 mai 1944",
-      "status": "documente",
-      "proofs": [
-        "P02"
-      ],
-      "note": "Table de succession ; acte civil non détenu."
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Table de succession ; acte civil non détenu. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "person": "bigot",
       "kind": "deces",
       "value": "Avant le 28 mai 1944",
-      "status": "documente",
-      "proofs": [
-        "P02"
-      ],
-      "note": "Veuvage attesté ; date exacte inconnue."
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Veuvage attesté ; date exacte inconnue. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "person": "amb1868",
       "kind": "statut",
       "value": "Veuf de Bigot Germaine Angèle au décès",
-      "status": "documente",
-      "proofs": [
-        "P02"
-      ],
-      "note": "Ne démontre pas la date du mariage."
+      "status": "corrobore",
+      "proofs": [],
+      "note": "Ne démontre pas la date du mariage. Ancienne lecture à vérifier sur un document original à récupérer ; aucune pièce conservée dans la bibliothèque actuelle."
     },
     {
       "person": "marguerite",
       "kind": "naissance",
       "value": "28 janvier 1908, Fomperron",
       "status": "corrobore",
-      "proofs": [
-        "P19"
-      ],
+      "proofs": [],
       "note": "Index, original à obtenir."
     },
     {
@@ -3819,10 +3673,7 @@
       "kind": "deces",
       "value": "14 juillet 2001 ou 2002",
       "status": "contradiction",
-      "proofs": [
-        "P05",
-        "P19"
-      ],
+      "proofs": [],
       "note": "Divergence non résolue."
     },
     {
@@ -3830,90 +3681,70 @@
       "kind": "naissance",
       "value": "19 mars 1832",
       "status": "collaboratif",
-      "proofs": [
-        "P09"
-      ]
+      "proofs": []
     },
     {
       "person": "jp1832",
       "kind": "deces",
       "value": "25 mars 1903",
       "status": "collaboratif",
-      "proofs": [
-        "P09"
-      ]
+      "proofs": []
     },
     {
       "person": "jean1779",
       "kind": "naissance",
       "value": "26 octobre 1779 (proposé)",
       "status": "collaboratif",
-      "proofs": [
-        "P10"
-      ]
+      "proofs": []
     },
     {
       "person": "jean1742",
       "kind": "naissance",
       "value": "Baptême 12 février 1743",
       "status": "collaboratif",
-      "proofs": [
-        "P11"
-      ]
+      "proofs": []
     },
     {
       "person": "jean1742",
       "kind": "deces",
       "value": "21, 22 ou 23 septembre 1815",
       "status": "contradiction",
-      "proofs": [
-        "P13"
-      ]
+      "proofs": []
     },
     {
       "person": "fr1706",
       "kind": "naissance",
       "value": "Baptême 19 avril 1706",
       "status": "collaboratif",
-      "proofs": [
-        "P14"
-      ]
+      "proofs": []
     },
     {
       "person": "fr1706",
       "kind": "deces",
       "value": "Sépulture 26 octobre 1777",
       "status": "collaboratif",
-      "proofs": [
-        "P16"
-      ]
+      "proofs": []
     },
     {
       "person": "charles",
       "kind": "deces",
       "value": "Sépulture 11 mai 1751",
       "status": "collaboratif",
-      "proofs": [
-        "P17"
-      ]
+      "proofs": []
     },
     {
       "person": "mic1640",
       "kind": "deces",
       "value": "31 janvier 1710 (proposé)",
       "status": "collaboratif",
-      "proofs": [
-        "P18"
-      ]
+      "proofs": []
     },
     {
       "person": "louis1913",
       "kind": "militaire",
       "value": "Index matricule nominatif",
       "status": "collaboratif",
-      "proofs": [
-        "P21"
-      ]
+      "proofs": []
     },
     {
       "person": "louis1913",

@@ -22,3 +22,9 @@
 
 - Bibliothèque locale Cytoscape.js 3.35.0 : graphe ascendance/descendance/famille, déplacement, zoom, recherche, aperçu agrandi et justificatifs de chaque liaison.
 - Aucun changement des données généalogiques ni des documents.
+
+## Remise à zéro documentaire et arbre de type ascendant
+
+- Retrait complet des anciennes pièces et synthèses du dossier preuves actif ; catalogue vide. Anciennes qualifications documentées rétrogradées. Historique préservé.
+- 69 relevés transmis et lien vers l'arbre Geneanet enregistrés comme pistes, sans rattachement automatique.
+- Disposition par générations horizontales, ancêtres en haut, pan/zoom Cytoscape. Aucun nouvel acte ni personne ajoutée.

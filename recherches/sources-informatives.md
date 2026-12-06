@@ -1,0 +1,6 @@
+# Sources informatives transmises le 6 décembre 2026
+
+- [Relevés du 79, page 250749](https://www.relevesdu79.fr/php/affiactv3.php?limite=250749) : 69 lignes copiées par Arthur, disponibles dans `relevesdu79-250749.csv`. Les graphies, dates incomplètes et mois républicains sont conservés sans correction. Les références de ligne ne sont pas des cotes d'archives. Les lignes 19 et 30 semblent concerner Louis Bouchaud × Jeanne Rigoumier/Rigommier ; 4 et 29 Pierre Bouchaud × Marie Anne Artaud/Artault. Ce sont des pistes, non des doublons certains. La ligne 5 (Celeste Baillard) reste à rapprocher prudemment des variantes de l'arbre. Les autres noms, y compris les homonymes anciens, ne sont pas raccordés automatiquement.
+- [Geneanet, ascendance d'Ambroise Bouchaud (1903)](https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=ambroise&oc=2&type=tree) : arbre collaboratif et référence de disposition graphique fournie par Arthur. Ne constitue pas un acte.
+
+Les anciens relevés du projet sont conservés dans les références de recherche, mais le nouveau tableau fourni ne confirme pas à lui seul tous les résultats antérieurs (notamment Jean × Artault). Aucune nouvelle filiation établie, aucun acte original acquis.

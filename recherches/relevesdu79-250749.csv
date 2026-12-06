@@ -1,0 +1,70 @@
+ctr;type;commune_ou_notaire;jour;mois;annee;nom;prenom;nom_conjoint;prenom_conjoint
+1;mariage;St Hilaire la Palud;11;11;1788;BALANGER;Jean;BOUCHAUD;Françoise Noël
+2;contrats de mariage;xMe BRUNET Jacques;;;;BARRITAULT;Pierre;BOUCHAUD;Jeanne
+3;mariage;Mazières sur Béronne;23;12;1874;BONNIN;Jean;BONNIN;Marie
+4;contrats de mariage;xMe PELISSON Pierre Joseph;;;;BOUCHAUD;Pierre;ARTAUD;Marie Anne
+5;contrats de mariage;xMe PELISSON Pierre François Auguste;;;1851;BOUCHAUD;Pierre;BAILLARD;Celeste
+6;contrats de mariage;xMe VIOLETTE Daniel;;;;BOUCHAUD;René;BIRAUD;Catherine
+7;contrats de mariage;xMe CHERIER Pierre;;;1785;BOUCHAUD;Louis;CLERVILLE;Marie
+8;mariage;Mazières sur Béronne;08;01;1812;BOUCHAUD;Pierre;CORDEAU;Magdelaine
+9;contrats de mariage;xMe TASTEREAU Pierre le fils;;;;BOUCHAUD;Charles;DESCHAMPS;Françoise
+10;contrats de mariage;xMe CHERIER Pierre;;;1786;BOUCHAUD;François;DESCOUT;Marie
+11;contrats de mariage;xMe PROUSTIERES Charles;;;;BOUCHAUD;Daniel;GAULT;Louise
+12;contrats de mariage;xMe GUILLON Emery;;;;BOUCHAUD;Jacques;GRANET;Jeanne
+13;contrats de mariage;xMe FAVRE François;;;;BOUCHAUD;Georges;GUILLOT;Suzanne
+14;contrats de mariage;xMe TEXIER Pierre;;;;BOUCHAUD;François;MARCHE;Marie
+15;contrats de mariage;xMe TEXIER Pierre;;;1630;BOUCHAUD;François;MARCHE;Marie
+16;contrats de mariage;xMe ROBERT Jacques;;;;BOUCHAUD;Samuel;MIGAULT;Jeanne
+17;contrats de mariage;xMe CAILLON Pierre;;;1750;BOUCHAUD;Samuel;MOUSSET;Suzanne
+18;contrats de mariage;xMe BYARD Guillaume;;;1742;BOUCHAUD;Pierre;PAIN;Marie Anne
+19;contrats de mariage;xMe PELISSON Pierre Joseph;;;1813;BOUCHAUD;Louis;RIGOUMIER;Jeanne
+20;contrats de mariage;xMe LAMARQUE René;;;;BOUCHAUD;Jacques;THOREAU;Marie Françoise
+21;mariage;Mazières sur Béronne;06;02;1810;BOUCHAUD;Louis;FESTY;Marie
+22;mariage;Louin;24;11;1887;BOUCHAUD;Auguste Clément;GAILLARD;Joséphine Marceline
+23;mariage;Mazières sur Béronne;21;02;1873;BOUCHAUD;Hippolyte;PRIEUR;Marie
+24;mariage;Mazières sur Béronne;27;10;1806;BOUCHAUD;Jean;MARTEAU;Jeanne
+25;mariage;St Hilaire la Palud;26;PLUV;05;BOUCHAUD;François;AUDOUIN;Marie
+26;mariage;Mazières sur Béronne;21;01;1868;BOUCHAUD;Louis;AUTAIN;Marie Christine
+27;mariage;Mazières sur Béronne;18;06;1862;BOUCHAUD;Jacques;FAVRIOUX;Magdelaine
+28;mariage;St Hilaire la Palud;17;11;1793;BOUCHAUD;Pierre;BERNARD;Louize
+29;contrats de mariage;xMe PELISSON Pierre Joseph;17;09;1817;BOUCHAUD;Pierre;ARTAULT;Marie Anne
+30;contrats de mariage;xMe PELISSON Pierre Joseph;14;04;1813;BOUCHAUD;Louis;RIGOMMIER;Jeanne
+31;contrats de mariage;xMe TEXIER Pierre;;;1664;BOUHIN;Simon;BOUCHAUD;Louise
+32;contrats de mariage;xMe PELISSON Pierre François Auguste;;;;BRAULT;Pierre;BOUCHAUD;Marie Anne
+33;mariage;Louin;06;07;1654;BRECHOUARD;François;BOUCHAUD;Jeanne
+34;contrats de mariage;xMe CHERIER Pierre;;;1786;CHARPANTIER;François;BOUCHAUD;Magdeleine
+35;contrats de mariage;xMe TASTEREAU François;;;;COLLON;Isaac;BOUCHAUD;Magdeleine
+36;mariage;Mazières sur Béronne;04;04;1826;DALIDET;Louis;PIQUEREAU;Agathe
+37;mariage;Mazières sur Béronne;04;06;1850;DANIAUX;Jean Pierre;FENIOUX;Marie
+38;contrats de mariage;xMe TEXIER Rolland;;;1635;DESCHAMPS;Pierre;BOUCHAUD;Marie
+39;contrats de mariage;xMe MOYNE Jean le père;;;;DOMAIN;Pierre;BOUCHAUD;Louise
+40;contrats de mariage;xMe BYARD René père;;;;DUPOND;Jean;BOUCHAUD;Magdeleine
+41;naissance;Frontenay-Rohan-Rohan;06;08;1673;EMERY;Anne;;
+42;naissance;Frontenay-Rohan-Rohan;23;02;1731;FLANDRIN;Pierre;;
+43;naissance;Frontenay-Rohan-Rohan;03;09;1732;FLANDRIN;Clémence;;
+44;naissance;Frontenay-Rohan-Rohan;16;10;1733;FLANDRIN;Marie Thérèse;;
+45;naissance;Frontenay-Rohan-Rohan;25;10;1735;FLANDRIN;Françoise Honorée;;
+46;naissance;Frontenay-Rohan-Rohan;25;12;1736;FLANDRIN;Catherine Jeanne;;
+47;naissance;Frontenay-Rohan-Rohan;26;10;1738;FLANDRIN;Jean;;
+48;décès;Frontenay-Rohan-Rohan;07;09;1738;FLANDRIN;Marie Thérèse;;
+49;décès;Frontenay-Rohan-Rohan;11;07;1742;FLANDRIN;Françoise;;
+50;décès;Frontenay-Rohan-Rohan;23;01;1737;FLAUNDRIN;Jeanne Catherine;;
+51;contrats de mariage;xMe BYARD Louis;;;;FOUCAULT;Pierre;BOUCHAUD;Marie
+52;contrats de mariage;xMe FAVRE François;;;;GAIGNARD;Jean;BOUCHAUD;Marie
+53;contrats de mariage;xMe PELISSON Pierre François Auguste;;;;GAULT;Pierre;BOUCHAUD;Victoire
+54;mariage;Boussais;11;10;1695;GODET;Jean;MORILLON;Magdelaine
+55;mariage;Luzay;16;01;1837;GUERIN;Pierre;GUERIN;Radegonde
+56;contrats de mariage;xMe PELISSON Pierre Joseph;;;;GUIGNARD;François;BOUCHAUD;Elisabeth
+57;contrats de mariage;xMe SAUZE Jean;;;;LOMBARD;Pierre;BOUCHAUD;Suzanne
+58;contrats de mariage;xMe VIOLETTE Daniel;;;;MAINDRON;Jean;BOUCHAUD;Marie Anne
+59;contrats de mariage;xMe CHERIER Pierre;;;;MENETEAU;Pierre;BOUCHAUD;Marie
+60;contrats de mariage;xMe PELISSON Pierre Joseph;15;01;1815;MONNEREAU;Julle;PROUST;Louise
+61;naissance;St Hilaire la Palud;29;BRUM;06;MOUNIER;Françoise;;
+62;mariage;St Hilaire la Palud;23;NIVO;05;MOUNIER;Jean;BOUCHAUD;Jeanne
+63;contrats de mariage;xMe BIRAUD Jean;;;;PASQUIER;Berthelomé;BOUCHAUD;Marye
+64;contrats de mariage;xMe CHERIER Pierre;;;03;PHELIX;Louis;BOUCHAUD;Anne
+65;contrats de mariage;xMe TEXIER Pierre;;;1639;PHILIPPON;Jean;BOUCHAUD;Louise
+66;contrats de mariage;xMe SAUZE Jean;;;;PINAUDEAU;Louis;BOUCHAUD;Marie
+67;contrats de mariage;xMe CHERIER Pierre;;;1787;PROUX;Louis;BOUCHAUD;Louise
+68;contrats de mariage;xMe PELISSON Pierre François Auguste;;;;QUINTARD;Magloire;BOUCHAUD;Louise
+69;décès;Sansais;08;02;1772;TARDY;Marguerite;;
