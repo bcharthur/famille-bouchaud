@@ -1,0 +1,17 @@
+# N'envoyer au moteur Docker que les sources nécessaires.
+**
+!requirements.txt
+!genealogie/
+!genealogie/**
+!tests/
+!tests/**
+!docker/
+!docker/**
+!scripts/
+!scripts/**
+!index.html
+!app.js
+!style.css
+!Famille_Bouchaud.html
+**/__pycache__/
+**/*.pyc

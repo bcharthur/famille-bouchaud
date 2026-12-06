@@ -4,3 +4,8 @@ Thumbs.db
 
 .venv/
 preuves/moteur/cache/
+
+# Secrets locaux de Docker Compose
+.env
+.env.*
+!.env.example

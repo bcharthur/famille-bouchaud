@@ -1,0 +1,11 @@
+# NVIDIA sous Docker Desktop/WSL2. Le service Python reste sur CPU ;
+# Ollama exploite le GPU pour l'inférence locale.
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
