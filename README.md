@@ -50,3 +50,9 @@ Ne jamais rendre le dépôt public ni activer un hébergement public : l'arbre c
 L'accueil présente l'ascendance complète, sur 4, 8 ou 15 générations. Cliquer sur un ancêtre ouvre sa fiche. La bibliothèque PDF propose une recherche et un filtre par qualité de source, des aperçus des images annotées lorsque disponibles et un lecteur PDF avec téléchargement. Les 23 dossiers existants restent différenciés : 3 originaux catalogués, 1 partiel, autres relevés/index/contexte. Aucun document neuf n'est créé pour remplir la galerie.
 
 Sous Windows : `Start-Process .\index.html` depuis le dépôt. Aucun Docker ni serveur.
+
+## Graphe interactif (Cytoscape.js)
+
+Le nouvel accueil utilise Cytoscape.js 3.35.0, fourni localement dans `vendor/` sous licence MIT. Aucun CDN, aucune installation Node et aucune transmission de l'arbre à un service externe. L'ascendance, la descendance et la vue de toute la famille sont navigables à la souris, à la molette, au tactile et au clavier. Sélectionner une personne ou une liaison affiche les pièces disponibles dans le panneau latéral ; une pièce associée n'est pas forcément une preuve de parenté. Les unions déclarées apparaissent dans la vue famille entière. Les liens généalogiques vont de l'enfant vers le parent. Les niveaux de l'ascendance correspondent à la distance minimale depuis la racine choisie, non à une datation historique. Les 91 personnes, 100 filiations et 18 unions sont inchangées. Les 23 dossiers PDF restent accessibles. Si la bibliothèque ne peut pas être chargée, une vue en liste reste disponible.
+
+Commandes Windows : `git pull --ff-only`, puis `Start-Process .\index.html`. Utiliser Tout afficher pour adapter le zoom, Centrer pour revenir à la sélection, Plein écran pour agrandir le graphe. Les flèches du clavier déplacent le graphe lorsqu'il est focalisé ; + et - ajustent le zoom, 0 adapte la vue. Échap ferme le lecteur PDF ou quitte le mode agrandi.

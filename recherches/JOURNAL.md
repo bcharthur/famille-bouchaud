@@ -17,3 +17,8 @@
 
 - Vue d'ascendance multigénération, bibliothèque PDF filtrable, aperçus et lecteur.
 - Aucun changement des faits, aucune nouvelle pièce originale.
+
+## 6 décembre 2026 — navigation graphique
+
+- Bibliothèque locale Cytoscape.js 3.35.0 : graphe ascendance/descendance/famille, déplacement, zoom, recherche, aperçu agrandi et justificatifs de chaque liaison.
+- Aucun changement des données généalogiques ni des documents.
