@@ -30,3 +30,8 @@ Ouvrir `preuves/index.html`, ou utiliser le nouvel onglet du portail. Le catalog
 
 ## Moteur Python de recherche et de preuves
 Voir [docs/moteur.md](docs/moteur.md). Installer `requirements.txt`, puis `python -m genealogie doctor` et `python -m genealogie run --offline`. Le rapport interactif est `preuves/moteur/index.html`.
+
+## Docker (Windows / Linux)
+
+Voir [docs/docker.md](docs/docker.md) pour le lancement complet avec Ollama, OCR,
+Tavily, GPU NVIDIA optionnel, rapports Web locaux et reprise persistante.

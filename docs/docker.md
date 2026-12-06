@@ -90,6 +90,7 @@ tout de même le modèle ; pour ne pas télécharger Ollama, utiliser outils/web
 - preuves/ : montage persistant en écriture pour le moteur (original et sorties
   restent sur le PC). Le serveur Web les monte en lecture seule.
 - volume models : poids Ollama persistants, non versionnés.
+- Le HTML autonome, qui embarque l'arbre, est monté en lecture seule et exclu du contexte de build, comme les données et preuves.
 - .env : ignoré par Git, exclu de l'image, envoyé uniquement au service recherche
   par interpolation Compose ; les administrateurs Docker peuvent lire son
   environnement. Ne pas partager les sorties de docker compose config / inspect.

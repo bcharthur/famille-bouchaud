@@ -75,6 +75,7 @@ services:
     volumes:
       - ./data:/opt/app/data:ro
       - ./preuves:/opt/app/preuves:ro
+      - ./Famille_Bouchaud.html:/opt/app/Famille_Bouchaud.html:ro
     ports:
       - "127.0.0.1:${GENEALOGIE_PORT:-8766}:8080"
     healthcheck:
