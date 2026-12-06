@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "root": "arthur",
   "statuses": {
     "documente": "Document original explicite",
@@ -1370,7 +1370,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "arthur",
@@ -1379,7 +1380,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "olivier",
@@ -1388,7 +1390,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "olivier",
@@ -1397,7 +1400,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "michel",
@@ -1408,7 +1412,10 @@
         "pcharge",
         "marg"
       ],
-      "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant."
+      "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant.",
+      "proofs": [
+        "P08"
+      ]
     },
     {
       "child": "michel",
@@ -1419,7 +1426,10 @@
         "pcharge",
         "marg"
       ],
-      "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant."
+      "note": "Personne masquée non identifiable sur capture seule ; témoignage familial concordant.",
+      "proofs": [
+        "P08"
+      ]
     },
     {
       "child": "amb1903",
@@ -1429,7 +1439,10 @@
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession."
+      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession.",
+      "proofs": [
+        "P01"
+      ]
     },
     {
       "child": "amb1903",
@@ -1439,7 +1452,10 @@
         "mil23",
         "succ44"
       ],
-      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession."
+      "note": "Filiation explicite dans matricule 936 ; rattachement au couple concordant avec succession.",
+      "proofs": [
+        "P01"
+      ]
     },
     {
       "child": "amb1868",
@@ -1449,7 +1465,11 @@
         "pcharge",
         "mil88"
       ],
-      "note": "Original ancien peu lisible, acte à contrôler."
+      "note": "Original ancien peu lisible, acte à contrôler.",
+      "proofs": [
+        "P04",
+        "P07"
+      ]
     },
     {
       "child": "amb1868",
@@ -1459,7 +1479,11 @@
         "pcharge",
         "mil88"
       ],
-      "note": "Original ancien peu lisible, acte à contrôler."
+      "note": "Original ancien peu lisible, acte à contrôler.",
+      "proofs": [
+        "P04",
+        "P07"
+      ]
     },
     {
       "child": "jp1832",
@@ -1470,7 +1494,10 @@
         "etienne",
         "preuveP09"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P09"
+      ]
     },
     {
       "child": "jp1832",
@@ -1481,7 +1508,10 @@
         "etienne",
         "preuveP09"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P09"
+      ]
     },
     {
       "child": "jean1779",
@@ -1492,7 +1522,10 @@
         "etienne",
         "preuveP10"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P10"
+      ]
     },
     {
       "child": "jean1779",
@@ -1503,7 +1536,10 @@
         "etienne",
         "preuveP10"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P10"
+      ]
     },
     {
       "child": "jean1742",
@@ -1514,7 +1550,11 @@
         "preuveP11",
         "preuveP12"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P11",
+        "P12"
+      ]
     },
     {
       "child": "jean1742",
@@ -1525,7 +1565,11 @@
         "preuveP11",
         "preuveP12"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P11",
+        "P12"
+      ]
     },
     {
       "child": "fr1706",
@@ -1537,7 +1581,11 @@
         "preuveP14",
         "preuveP15"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P14",
+        "P15"
+      ]
     },
     {
       "child": "fr1706",
@@ -1549,7 +1597,11 @@
         "preuveP14",
         "preuveP15"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P14",
+        "P15"
+      ]
     },
     {
       "child": "charles",
@@ -1560,7 +1612,10 @@
         "preuveP17",
         "preuveP18"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P18"
+      ]
     },
     {
       "child": "charles",
@@ -1571,7 +1626,10 @@
         "preuveP17",
         "preuveP18"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté."
+      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
+      "proofs": [
+        "P18"
+      ]
     },
     {
       "child": "mic1640",
@@ -1580,7 +1638,8 @@
       "src": [
         "robert"
       ],
-      "note": "Très incertain, point d’interrogation de l’auteur."
+      "note": "Très incertain, point d’interrogation de l’auteur.",
+      "proofs": []
     },
     {
       "child": "mic1640",
@@ -1589,7 +1648,8 @@
       "src": [
         "robert"
       ],
-      "note": "Très incertain, point d’interrogation de l’auteur."
+      "note": "Très incertain, point d’interrogation de l’auteur.",
+      "proofs": []
     },
     {
       "child": "marguerite",
@@ -1599,7 +1659,10 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": [
+        "P05"
+      ]
     },
     {
       "child": "marguerite",
@@ -1609,7 +1672,10 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": [
+        "P05"
+      ]
     },
     {
       "child": "clement",
@@ -1619,7 +1685,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "clement",
@@ -1629,7 +1696,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bizard",
@@ -1639,7 +1707,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bizard",
@@ -1649,7 +1718,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bigot",
@@ -1659,7 +1729,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bigot",
@@ -1669,7 +1740,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bigot1840",
@@ -1679,7 +1751,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bigot1840",
@@ -1689,7 +1762,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "desnoux",
@@ -1699,7 +1773,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "desnoux",
@@ -1709,7 +1784,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard",
@@ -1719,7 +1795,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard",
@@ -1729,7 +1806,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louis1851",
@@ -1739,7 +1817,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louis1851",
@@ -1749,7 +1828,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "moreau",
@@ -1759,7 +1839,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "moreau",
@@ -1769,7 +1850,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "reneB",
@@ -1779,7 +1861,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "reneB",
@@ -1789,7 +1872,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "rossard",
@@ -1799,7 +1883,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "rossard",
@@ -1809,7 +1894,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "artault",
@@ -1819,7 +1905,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "artault",
@@ -1829,7 +1916,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "sinvet",
@@ -1839,7 +1927,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "sinvet",
@@ -1849,7 +1938,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "artault1762",
@@ -1859,7 +1949,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "artault1762",
@@ -1869,7 +1960,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bouet",
@@ -1879,7 +1971,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "bouet",
@@ -1889,7 +1982,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard1811",
@@ -1899,7 +1993,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard1811",
@@ -1909,7 +2004,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "coutant",
@@ -1919,7 +2015,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "coutant",
@@ -1929,7 +2026,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard1776",
@@ -1939,7 +2037,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "allard1776",
@@ -1949,7 +2048,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "berthome",
@@ -1959,7 +2059,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "berthome",
@@ -1969,7 +2070,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "coutant1781",
@@ -1979,7 +2081,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "coutant1781",
@@ -1989,7 +2092,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "brunet",
@@ -1999,7 +2103,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "brunet",
@@ -2009,7 +2114,8 @@
         "pcharge",
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "augustin",
@@ -2018,7 +2124,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "augustin",
@@ -2027,7 +2134,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "fr1862",
@@ -2036,7 +2144,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "fr1862",
@@ -2045,7 +2154,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "alexandrine",
@@ -2054,7 +2164,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "alexandrine",
@@ -2063,7 +2174,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "alex1866",
@@ -2072,7 +2184,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "alex1866",
@@ -2081,7 +2194,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "theophile",
@@ -2090,7 +2204,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "theophile",
@@ -2099,7 +2214,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "antonin",
@@ -2108,7 +2224,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "antonin",
@@ -2117,7 +2234,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "celine",
@@ -2126,7 +2244,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "celine",
@@ -2135,7 +2254,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "mlmanson",
@@ -2144,7 +2264,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "mlmanson",
@@ -2153,7 +2274,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "moise",
@@ -2162,7 +2284,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "moise",
@@ -2171,7 +2294,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louis1913",
@@ -2180,7 +2304,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louis1913",
@@ -2189,7 +2314,8 @@
       "src": [
         "marg"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "aime",
@@ -2199,7 +2325,8 @@
         "marg",
         "aim"
       ],
-      "note": "Correspondance militaire probable."
+      "note": "Correspondance militaire probable.",
+      "proofs": []
     },
     {
       "child": "aime",
@@ -2209,7 +2336,8 @@
         "marg",
         "aim"
       ],
-      "note": "Correspondance militaire probable."
+      "note": "Correspondance militaire probable.",
+      "proofs": []
     },
     {
       "child": "louis1750",
@@ -2218,7 +2346,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louis1750",
@@ -2227,7 +2356,8 @@
       "src": [
         "pcharge"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louise1671",
@@ -2236,7 +2366,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "louise1671",
@@ -2245,7 +2376,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "jeanne1677",
@@ -2254,7 +2386,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "jeanne1677",
@@ -2263,7 +2396,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "fr1691",
@@ -2272,7 +2406,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "fr1691",
@@ -2281,7 +2416,8 @@
       "src": [
         "robert"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "proustmic",
@@ -2290,7 +2426,8 @@
       "src": [
         "proust"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "proustmic",
@@ -2299,7 +2436,8 @@
       "src": [
         "proust"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "proustjac",
@@ -2308,7 +2446,8 @@
       "src": [
         "proust"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "proustjac",
@@ -2317,7 +2456,8 @@
       "src": [
         "proust"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "sainvet",
@@ -2326,7 +2466,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     },
     {
       "child": "sainvet",
@@ -2335,7 +2476,8 @@
       "src": [
         "fam"
       ],
-      "note": ""
+      "note": "",
+      "proofs": []
     }
   ],
   "unions": [
@@ -2347,7 +2489,8 @@
       "status": "familial",
       "src": [
         "fam"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "michel",
@@ -2357,7 +2500,8 @@
       "status": "familial",
       "src": [
         "fam"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "amb1903",
@@ -2367,6 +2511,10 @@
       "status": "corrobore",
       "src": [
         "marg"
+      ],
+      "proofs": [
+        "P05",
+        "P06"
       ]
     },
     {
@@ -2377,6 +2525,9 @@
       "status": "corrobore",
       "src": [
         "pcharge"
+      ],
+      "proofs": [
+        "P06"
       ]
     },
     {
@@ -2387,6 +2538,9 @@
       "status": "collaboratif",
       "src": [
         "etienne"
+      ],
+      "proofs": [
+        "P09"
       ]
     },
     {
@@ -2397,6 +2551,9 @@
       "status": "collaboratif",
       "src": [
         "pcharge"
+      ],
+      "proofs": [
+        "P10"
       ]
     },
     {
@@ -2407,6 +2564,9 @@
       "status": "collaboratif",
       "src": [
         "pcharge"
+      ],
+      "proofs": [
+        "P12"
       ]
     },
     {
@@ -2417,6 +2577,9 @@
       "status": "collaboratif",
       "src": [
         "robert"
+      ],
+      "proofs": [
+        "P15"
       ]
     },
     {
@@ -2427,7 +2590,8 @@
       "status": "hypothese",
       "src": [
         "robert"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "mic1640",
@@ -2437,6 +2601,9 @@
       "status": "hypothese",
       "src": [
         "robert"
+      ],
+      "proofs": [
+        "P18"
       ]
     },
     {
@@ -2447,7 +2614,8 @@
       "status": "hypothese",
       "src": [
         "robert"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "clement",
@@ -2457,7 +2625,8 @@
       "status": "collaboratif",
       "src": [
         "marg"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "clement",
@@ -2467,7 +2636,8 @@
       "status": "collaboratif",
       "src": [
         "marg"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "louis1750",
@@ -2477,7 +2647,8 @@
       "status": "collaboratif",
       "src": [
         "pcharge"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "louise1671",
@@ -2487,7 +2658,8 @@
       "status": "collaboratif",
       "src": [
         "robert"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "jeanne1677",
@@ -2497,7 +2669,8 @@
       "status": "collaboratif",
       "src": [
         "robert"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "fr1691",
@@ -2507,7 +2680,8 @@
       "status": "collaboratif",
       "src": [
         "robert"
-      ]
+      ],
+      "proofs": []
     },
     {
       "a": "simone",
@@ -2517,7 +2691,8 @@
       "status": "collaboratif",
       "src": [
         "proust"
-      ]
+      ],
+      "proofs": []
     }
   ],
   "sources": [
@@ -3071,7 +3246,8 @@
       "src": [
         "topo79"
       ],
-      "status": "hypothese"
+      "status": "hypothese",
+      "proofs": []
     },
     {
       "date": "1630-03-13",
@@ -3084,7 +3260,8 @@
       "src": [
         "proust"
       ],
-      "status": "collaboratif"
+      "status": "collaboratif",
+      "proofs": []
     },
     {
       "date": "1668-10-16",
@@ -3096,7 +3273,8 @@
       "src": [
         "robert"
       ],
-      "status": "hypothese"
+      "status": "hypothese",
+      "proofs": []
     },
     {
       "date": "1695-10-03",
@@ -3108,7 +3286,8 @@
       "src": [
         "robert"
       ],
-      "status": "hypothese"
+      "status": "hypothese",
+      "proofs": []
     },
     {
       "date": "1696",
@@ -3118,7 +3297,8 @@
       "src": [
         "herald"
       ],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     },
     {
       "date": "1706-04-19",
@@ -3130,7 +3310,8 @@
       "src": [
         "robert"
       ],
-      "status": "collaboratif"
+      "status": "collaboratif",
+      "proofs": []
     },
     {
       "date": "1789-03-01",
@@ -3144,7 +3325,8 @@
         "cahierM",
         "cahierF"
       ],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     },
     {
       "date": "1812",
@@ -3154,7 +3336,8 @@
         "jean1779"
       ],
       "src": [],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     },
     {
       "date": "1870",
@@ -3164,7 +3347,8 @@
         "jp1832"
       ],
       "src": [],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     },
     {
       "date": "1914",
@@ -3177,7 +3361,8 @@
       "src": [
         "mil88"
       ],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     },
     {
       "date": "1918-07-21",
@@ -3190,7 +3375,8 @@
         "aim",
         "aim2"
       ],
-      "status": "corrobore"
+      "status": "corrobore",
+      "proofs": []
     },
     {
       "date": "1923-05-12",
@@ -3202,7 +3388,10 @@
       "src": [
         "mil23"
       ],
-      "status": "documente"
+      "status": "documente",
+      "proofs": [
+        "P03"
+      ]
     },
     {
       "date": "1940-03-02",
@@ -3214,7 +3403,10 @@
       "src": [
         "mil23"
       ],
-      "status": "documente"
+      "status": "documente",
+      "proofs": [
+        "P03"
+      ]
     },
     {
       "date": "1941-01-11",
@@ -3226,7 +3418,8 @@
       "src": [
         "louiswar"
       ],
-      "status": "corrobore"
+      "status": "corrobore",
+      "proofs": []
     },
     {
       "date": "1943-03-31",
@@ -3239,7 +3432,8 @@
         "fam",
         "michel"
       ],
-      "status": "corrobore"
+      "status": "corrobore",
+      "proofs": []
     },
     {
       "date": "1944-05-28",
@@ -3251,7 +3445,10 @@
       "src": [
         "succ44"
       ],
-      "status": "documente"
+      "status": "documente",
+      "proofs": [
+        "P02"
+      ]
     },
     {
       "date": "1963",
@@ -3261,7 +3458,8 @@
         "michel"
       ],
       "src": [],
-      "status": "contexte"
+      "status": "contexte",
+      "proofs": []
     }
   ],
   "tasks": [
@@ -3512,6 +3710,179 @@
         "bulletin15",
         "bulletin18",
         "bigot"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "person": "amb1903",
+      "kind": "naissance",
+      "value": "12 mai 1903, Ménigoute",
+      "status": "documente",
+      "proofs": [
+        "P01"
+      ],
+      "note": "Date mentionnée dans le matricule, pas acte de naissance civil."
+    },
+    {
+      "person": "amb1903",
+      "kind": "militaire",
+      "value": "Service 1923 et rappel 1940",
+      "status": "documente",
+      "proofs": [
+        "P03"
+      ],
+      "note": "Ne prouve pas une participation à des combats."
+    },
+    {
+      "person": "amb1868",
+      "kind": "naissance",
+      "value": "27 février 1868",
+      "status": "corrobore",
+      "proofs": [
+        "P04"
+      ],
+      "note": "Scan partiellement lisible ; naissance à vérifier."
+    },
+    {
+      "person": "amb1868",
+      "kind": "deces",
+      "value": "28 mai 1944",
+      "status": "documente",
+      "proofs": [
+        "P02"
+      ],
+      "note": "Table de succession ; acte civil non détenu."
+    },
+    {
+      "person": "bigot",
+      "kind": "deces",
+      "value": "Avant le 28 mai 1944",
+      "status": "documente",
+      "proofs": [
+        "P02"
+      ],
+      "note": "Veuvage attesté ; date exacte inconnue."
+    },
+    {
+      "person": "amb1868",
+      "kind": "statut",
+      "value": "Veuf de Bigot Germaine Angèle au décès",
+      "status": "documente",
+      "proofs": [
+        "P02"
+      ],
+      "note": "Ne démontre pas la date du mariage."
+    },
+    {
+      "person": "marguerite",
+      "kind": "naissance",
+      "value": "28 janvier 1908, Fomperron",
+      "status": "corrobore",
+      "proofs": [
+        "P19"
+      ],
+      "note": "Index, original à obtenir."
+    },
+    {
+      "person": "marguerite",
+      "kind": "deces",
+      "value": "14 juillet 2001 ou 2002",
+      "status": "contradiction",
+      "proofs": [
+        "P05",
+        "P19"
+      ],
+      "note": "Divergence non résolue."
+    },
+    {
+      "person": "jp1832",
+      "kind": "naissance",
+      "value": "19 mars 1832",
+      "status": "collaboratif",
+      "proofs": [
+        "P09"
+      ]
+    },
+    {
+      "person": "jp1832",
+      "kind": "deces",
+      "value": "25 mars 1903",
+      "status": "collaboratif",
+      "proofs": [
+        "P09"
+      ]
+    },
+    {
+      "person": "jean1779",
+      "kind": "naissance",
+      "value": "26 octobre 1779 (proposé)",
+      "status": "collaboratif",
+      "proofs": [
+        "P10"
+      ]
+    },
+    {
+      "person": "jean1742",
+      "kind": "naissance",
+      "value": "Baptême 12 février 1743",
+      "status": "collaboratif",
+      "proofs": [
+        "P11"
+      ]
+    },
+    {
+      "person": "jean1742",
+      "kind": "deces",
+      "value": "21, 22 ou 23 septembre 1815",
+      "status": "contradiction",
+      "proofs": [
+        "P13"
+      ]
+    },
+    {
+      "person": "fr1706",
+      "kind": "naissance",
+      "value": "Baptême 19 avril 1706",
+      "status": "collaboratif",
+      "proofs": [
+        "P14"
+      ]
+    },
+    {
+      "person": "fr1706",
+      "kind": "deces",
+      "value": "Sépulture 26 octobre 1777",
+      "status": "collaboratif",
+      "proofs": [
+        "P16"
+      ]
+    },
+    {
+      "person": "charles",
+      "kind": "deces",
+      "value": "Sépulture 11 mai 1751",
+      "status": "collaboratif",
+      "proofs": [
+        "P17"
+      ]
+    },
+    {
+      "person": "mic1640",
+      "kind": "deces",
+      "value": "31 janvier 1710 (proposé)",
+      "status": "collaboratif",
+      "proofs": [
+        "P18"
+      ]
+    },
+    {
+      "person": "louis1913",
+      "kind": "militaire",
+      "value": "Index matricule nominatif",
+      "status": "collaboratif",
+      "proofs": [
+        "P21"
       ]
     }
   ]

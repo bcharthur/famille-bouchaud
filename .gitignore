@@ -1,11 +1,5 @@
-__pycache__/
-.DS_Store
-Thumbs.db
-
-.venv/
-preuves/moteur/cache/
-
-# Secrets locaux de Docker Compose
 .env
 .env.*
-!.env.example
+*.clixml
+__pycache__/
+.venv/

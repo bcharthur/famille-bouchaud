@@ -1,3 +1,3 @@
-# Pièces justificatives
+# Pièces documentaires
 
-Les chemins sont déclarés dans data/genealogie.json. Extraire le ZIP complémentaire fourni dans la conversation à la racine du clone. Ne pas publier ces pièces. Conserver les originaux sans retouche.
+Consulter `catalogue.json` et l'arbre à la racine. Les PDF de `dossiers/` ont des statuts différents : un PDF n'est pas nécessairement un original. Les fichiers sources restent séparés des annotations. Les anciennes synthèses de `recherches/` et les ouvrages de `contexte/` ne constituent pas des preuves de parenté. Les anciennes annotations sont conservées, non revalidées dans cette réorganisation.

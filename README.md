@@ -1,37 +1,46 @@
-# Famille Bouchaud — archives privées
+# Famille Bouchaud — arbre généalogique et archives privées
 
-Dossier généalogique de travail au 5 décembre 2026. **Ne pas publier le dépôt ni activer un site public** : personnes vivantes, données d'état civil et reproductions d'archives. Les droits de réutilisation des images doivent être vérifiés avant diffusion.
+**Source de vérité : ce dépôt privé.** Le projet est un dossier généalogique documentaire, pas un moteur de recherche automatisé. Depuis le 6 décembre 2026, les recherches sont menées dans les échanges avec ChatGPT et avec les documents transmis par Arthur. Docker, Ollama, Tavily, Playwright, Python, les workflows et leurs résultats techniques ne font plus partie du projet actif.
 
-## Consultation
-Cloner le dépôt puis ouvrir `index.html` dans le navigateur. Aucun serveur ni dépendance externe. Le site offre un arbre ascendant navigable, les fiches individuelles avec parents/enfants/conjoints, un répertoire filtrable, une chronologie, les sources et une liste de recherches à cocher. Pour accéder à toutes les branches, cliquer sur les personnes dans les fiches.
+## Consulter
 
-## Données
-- `data/genealogie.json` : source de vérité modifiable ; personnes, relations typées, unions, sources, événements, pistes, actes recherchés.
-- `data/genealogie.js` : copie générée pour permettre l'ouverture hors ligne (file://). Après modification du JSON : `python scripts/build.py`.
-- `preuves/` : fichiers d'archives originaux et captures, à importer à partir du ZIP de pièces fourni dans la conversation. Les liens existent déjà dans les fiches. Le connecteur GitHub utilisé ne permet pas de transférer directement les octets des pièces du conteneur ; voir `preuves/README.md`.
-- `docs/methode.md` : règles de preuve et contradictions.
-- `scripts/build.py` : validation des identifiants, relations, sources, cycles ; génération du JS et signalement des pièces absentes.
+Ouvrir [index.html](index.html) dans un navigateur après un clone ou un téléchargement du dépôt. Aucun serveur, installation, compte IA, clé API ou compilation nécessaire. La vue contient les personnes de l'arbre existant, leurs parents, enfants, conjoints, les statuts de chaque liaison et des liens relatifs vers les PDF. Le catalogue distingue les originaux, scans incomplets, index, relevés et documents de contexte.
 
-## Niveaux de preuve
-Documenté (document explicite), corroboré, familial, collaboratif, hypothèse, contexte. Une source de type original peut être un scan d'un acte, et non une preuve de toutes les affirmations. Les dates et filiations anciennes proviennent principalement de Geneanet ; vérifier les originaux. Aucun rattachement héraldique démontré.
+## Organisation
 
-## Import des preuves
-Extraire le ZIP des pièces **à la racine du clone** : il contient le dossier `preuves/`. Puis :
-```powershell
-git add preuves
-git commit -m "Ajouter les pièces justificatives originales"
-git push origin main
-```
-Ne pas publier le dépôt. Le HTML est conçu pour la consultation locale.
+- `index.html` : vue HTML autonome, données intégrées.
+- `data/genealogie.json` : personnes, filiations, unions, sources, événements et faits individualisés.
+- `preuves/catalogue.json` : registre des dossiers PDF, cotes, faits, limites et images.
+- `preuves/originaux/`, `preuves/militaire/`, `preuves/fiscal/` : fichiers sources existants ; ne jamais écraser un original.
+- `preuves/annotations/`, `preuves/dossiers/` : images annotées et PDF justificatifs ou fiches de recherche, selon leur statut.
+- `recherches/` : références à vérifier, liste Geneanet importée non fusionnée et journal.
+- `preuves/recherches/` et `preuves/contexte/` : documentation antérieure conservée, distincte des preuves de parenté.
 
-## Dossier de preuves (V2)
-Ouvrir `preuves/index.html`, ou utiliser le nouvel onglet du portail. Le catalogue et les références sont versionnés. Importer `Famille_Bouchaud_Preuves_V2.zip` à la racine pour les images et PDF ; voir `docs/preuves.md`.
+## Règles des prochaines recherches
 
+1. Rechercher un acte précis (naissance/baptême, décès/sépulture, mariage, contrat notarié, matricule militaire, succession). Utiliser les archives, catalogues et sources publiques accessibles dans leurs conditions d'utilisation. Ne pas contourner les protections.
+2. Enregistrer le document réellement obtenu, avec sa provenance, cote, registre, vue/page, date de consultation, droits et empreinte SHA-256 lorsque possible. Conserver les octets source séparément.
+3. Lire le passage et transcrire fidèlement, en indiquant les lacunes par [illisible] et les incertitudes. Si le document est manuscrit, souligner ou surligner exactement les zones vérifiées sur une copie de la page, jamais sur l'original. En cas de doute, ne pas inventer le texte ou la position.
+4. Produire un PDF annoté lisible contenant la reproduction de la source, les passages repérés, la transcription et une courte justification. Pour une image, créer un PDF dérivé et conserver l'image source. Une fiche rédigée sans original n'est jamais un acte.
+5. Relier la preuve à **chaque fait précis** : date et lieu de naissance, décès, union, filiation enfant-parent, métier, état matrimonial, service militaire. Ne pas assimiler un contrat au mariage célébré, ni un matricule à un acte de naissance. L'original peut étayer un fait indirectement, avec limites.
+6. Mettre à jour ensemble `data/genealogie.json`, `preuves/catalogue.json` et les données embarquées dans `index.html`. Attribuer des identifiants stables, ne pas fusionner des homonymes sans justification, conserver les contradictions. Vérifier tous les liens avant publication sur Git.
+7. Inscrire au journal les documents réellement ajoutés, les faits démontrés, les limites et les recherches négatives. Pas de nouvelle preuve : le dire explicitement.
 
-## Moteur Python de recherche et de preuves
-Voir [docs/moteur.md](docs/moteur.md). Installer `requirements.txt`, puis `python -m genealogie doctor` et `python -m genealogie run --offline`. Le rapport interactif est `preuves/moteur/index.html`.
+## Statuts
 
-## Docker (Windows / Linux)
+| Statut | Signification |
+|---|---|
+| documente | Fait précis appuyé par un document original identifié et lisible ; lien vers pièce requis |
+| corrobore | Sources concordantes mais original à contrôler |
+| familial | Témoignage familial, distinct d'un acte |
+| collaboratif | Arbre/relevé/index, piste de recherche |
+| hypothese | Lien ou fait non établi |
+| contradiction | Sources incompatibles, pas d'arbitrage sans preuve |
+| inconnu | Aucun justificatif individualisé |
+| contexte | Ne prouve aucune filiation |
 
-Voir [docs/docker.md](docs/docker.md) pour le lancement complet avec Ollama, OCR,
-Tavily, GPU NVIDIA optionnel, rapports Web locaux et reprise persistante.
+Le catalogue historique comporte 23 dossiers PDF dont P01, P02 et P03 enregistrés comme originaux probants ; P04 partiellement lisible. Les autres sont relevés, index ou contexte. Les qualifications historiques sont reprises sans nouvelle certification des pixels ou des annotations. Les 91 personnes de l'arbre sont conservées ; les 108 lignes Geneanet constituent des hypothèses distinctes, pas 108 personnes nouvelles avérées. Aucune nouvelle pièce originale n'a été acquise lors de la simplification.
+
+## Confidentialité
+
+Ne jamais rendre le dépôt public ni activer un hébergement public : l'arbre contient des informations de personnes vivantes. Ne pas envoyer de secrets ni de documents non communicables. L'historique Git reste conservé pour permettre la restauration ; le nouveau contenu actif ne comporte plus de moteur. Les recherches sont faites au fil des demandes, sans promesse de tâche en arrière-plan.
