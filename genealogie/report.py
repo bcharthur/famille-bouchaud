@@ -4,7 +4,7 @@ import html, json, os, re, textwrap
 from pathlib import Path
 from collections import Counter
 from urllib.parse import quote
-import fitz
+import pymupdf as fitz
 from PIL import Image, ImageOps
 from reportlab.lib import colors
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
