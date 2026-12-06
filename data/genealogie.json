@@ -346,9 +346,10 @@
         "preuveP18",
         "ad86-b1706-0420",
         "ad86-s1751-0511",
-        "ad86-p1697-1230"
+        "ad86-p1697-1230",
+        "ad86-m1715-0617"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, capture conservée dans le dépôt. Identité avec le père de François à recouper ; ni parents ni épouse nommés. Lecture enrichie du 06/12/2026 : décès probablement à La Paragère (Sanxay), signature probablement Roudier, curé de Sanxay. Ces lectures restent à recouper. Aucun domicile certain, aucune propriété ni circonstance de voyage établis. Second exemplaire lu le 06/12/2026 (collection communale 4338, vue 43/136) : date, âge, métier, La Paragère et Roudier concordants. Identité avec le père de François non démontrée par les sépultures. Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier. Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie. Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, capture conservée dans le dépôt. Identité avec le père de François à recouper ; ni parents ni épouse nommés. Lecture enrichie du 06/12/2026 : décès probablement à La Paragère (Sanxay), signature probablement Roudier, curé de Sanxay. Ces lectures restent à recouper. Aucun domicile certain, aucune propriété ni circonstance de voyage établis. Second exemplaire lu le 06/12/2026 (collection communale 4338, vue 43/136) : date, âge, métier, La Paragère et Roudier concordants. Identité avec le père de François non démontrée par les sépultures. Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier. Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie. Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique. Charles Bouchault cité parmi proches parents et amis au mariage de François le 17/06/1715 ; identité et degré de parenté à établir.",
       "gen": 10,
       "living": false
     },
@@ -373,16 +374,17 @@
       "id": "mic1640",
       "n": "Michel BOUCHAULT",
       "b": "vers 1640",
-      "d": "",
+      "d": "avant 1715-06-17",
       "job": "",
       "place": "Nesdes / Benassay (pistes)",
       "src": [
         "robert",
         "preuveP17",
         "preuveP18",
-        "ad86-s1710-0131"
+        "ad86-s1710-0131",
+        "ad86-m1715-0617"
       ],
-      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler. Etienne2 propose 1645, décès 31/01/1710 à Sanxay (Petit Forson), union vers 1670. Source GEDCOM, non acte ; hypothèse maintenue. P18. Signature M. Bouchault au mariage de Louise en 1694 : attribution à Michel hypothétique (M1694-1123). Acte du 31/01/1710 retrouvé (S1710-0131) : lecture Michèle Baucault/Boucault et « est morte » au féminin. Attribution du décès à Michel contestée, aucune date de décès validée. Personne candidate distincte sans lien familial. Second exemplaire, collection communale 4332, vue 56/108, concordant sur Michèle et « est morte ». Décès de 1710 non retenu comme celui de Michel.",
+      "note": "Date estimée ; parrain 1668 et témoin 1695 possibles ; identité à contrôler. Etienne2 propose 1645, décès 31/01/1710 à Sanxay (Petit Forson), union vers 1670. Source GEDCOM, non acte ; hypothèse maintenue. P18. Signature M. Bouchault au mariage de Louise en 1694 : attribution à Michel hypothétique (M1694-1123). Acte du 31/01/1710 retrouvé (S1710-0131) : lecture Michèle Baucault/Boucault et « est morte » au féminin. Attribution du décès à Michel contestée, aucune date de décès validée. Personne candidate distincte sans lien familial. Second exemplaire, collection communale 4332, vue 56/108, concordant sur Michèle et « est morte ». Décès de 1710 non retenu comme celui de Michel. Explicitement père de François dans l’acte du 17/06/1715, qualifié feu : décédé avant cette date ; date exacte inconnue. Son identification comme père de Charles reste indirecte.",
       "gen": 11,
       "living": false
     },
@@ -396,9 +398,10 @@
       "src": [
         "robert",
         "preuveP17",
-        "preuveP18"
+        "preuveP18",
+        "ad86-m1715-0617"
       ],
-      "note": "",
+      "note": "Explicitement mère de François dans le mariage du 17/06/1715 ; filiation avec Charles non démontrée.",
       "gen": 11,
       "living": false
     },
@@ -1277,9 +1280,10 @@
       "job": "",
       "place": "",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "note": "",
+      "note": "Mariage le 17 juin 1715 à Sanxay de François Bouchault et Susanne Roulleau. François est fils de feu Michel Bouchault et de Louise Raffin : filiation explicitement énoncée. Michel est décédé avant le mariage. Susanne est fille de Louis Roulleau et de Catherine [Breger ?], patronyme à vérifier.",
       "gen": null,
       "living": false
     },
@@ -1321,9 +1325,10 @@
       "job": "",
       "place": "",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "note": "",
+      "note": "Mariage le 17 juin 1715 à Sanxay de François Bouchault et Susanne Roulleau. François est fils de feu Michel Bouchault et de Louise Raffin : filiation explicitement énoncée. Michel est décédé avant le mariage. Susanne est fille de Louis Roulleau et de Catherine [Breger ?], patronyme à vérifier.",
       "gen": null,
       "living": false
     },
@@ -1897,10 +1902,13 @@
       "src": [
         "robert",
         "preuveP17",
-        "preuveP18"
+        "preuveP18",
+        "ad86-m1715-0617"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Indice indirect : Charles cité parmi les proches parents et amis de François, fils de Michel et Louise Raffin. Le degré de parenté et l’identité de Charles ne sont pas explicités. Hypothèse maintenue.",
+      "proofs": [
+        "M1715-0617"
+      ]
     },
     {
       "child": "charles",
@@ -1909,10 +1917,13 @@
       "src": [
         "robert",
         "preuveP17",
-        "preuveP18"
+        "preuveP18",
+        "ad86-m1715-0617"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Indice indirect : Charles cité parmi les proches parents et amis de François, fils de Michel et Louise Raffin. Le degré de parenté et l’identité de Charles ne sont pas explicités. Hypothèse maintenue.",
+      "proofs": [
+        "M1715-0617"
+      ]
     },
     {
       "child": "mic1640",
@@ -2722,22 +2733,30 @@
     {
       "child": "fr1691",
       "parent": "mic1640",
-      "status": "hypothese",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Parents nommés explicitement dans le mariage, capture lue ; fichier à importer.",
+      "proofs": [
+        "M1715-0617"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "fr1691",
       "parent": "raffin",
-      "status": "hypothese",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "note": "",
-      "proofs": []
+      "note": "Parents nommés explicitement dans le mariage, capture lue ; fichier à importer.",
+      "proofs": [
+        "M1715-0617"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "proustmic",
@@ -3076,11 +3095,15 @@
       "b": "raffin",
       "date": "",
       "place": "",
-      "status": "hypothese",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "proofs": []
+      "proofs": [
+        "M1715-0617"
+      ],
+      "note": "Parents de François nommés dans son mariage ; date et acte de leur propre union inconnus."
     },
     {
       "a": "jacques",
@@ -3159,13 +3182,17 @@
     {
       "a": "fr1691",
       "b": "suzroul",
-      "date": "",
-      "place": "",
-      "status": "collaboratif",
+      "date": "1715-06-17",
+      "place": "Sanxay",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-m1715-0617"
       ],
-      "proofs": []
+      "proofs": [
+        "M1715-0617"
+      ],
+      "note": "Mariage original lu, fichier à importer."
     },
     {
       "a": "simone",
@@ -4013,6 +4040,16 @@
         ],
         "note": "Transcription proposée, partiellement modernisée. La lecture féminine est un indice sérieux, non une exclusion définitive. Deuxième exemplaire concordant ; attribution masculine non retenue."
       }
+    },
+    {
+      "id": "ad86-m1715-0617",
+      "t": "Mariage François Bouchault et Susanne Roulleau, 17 juin 1715",
+      "type": "capture lue",
+      "ref": "AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à compléter)",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta19e7351bf597eeb2/daogrp/0/1/idsearch:RECH_779b5a71535e00350aa4a77e5d7cca08?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta19e7351bf597eeb2%2Fcanvas%2F0%2F18&vx=1749.87&vy=-2492.34&vr=0&vz=6.31506",
+      "files": [],
+      "note": "Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.",
+      "document_id": "M1715-0617"
     }
   ],
   "events": [
@@ -4551,6 +4588,26 @@
       "proofs": [
         "S1710-0131"
       ]
+    },
+    {
+      "date": "1715-06-17",
+      "t": "Mariage François BOUCHAUD × Suzanne ROULLEAU",
+      "detail": "Mariage le 17 juin 1715 à Sanxay de François Bouchault et Susanne Roulleau. François est fils de feu Michel Bouchault et de Louise Raffin : filiation explicitement énoncée. Michel est décédé avant le mariage. Susanne est fille de Louis Roulleau et de Catherine [Breger ?], patronyme à vérifier. Charles Bouchault est cité en tête des proches parents et amis ; signature C. Bouchault probable. Sa qualité de frère n’est pas précisée. Ne pas confondre François, époux de Suzanne, avec François né en 1706, époux de Louise-Anne Roulleau.",
+      "persons": [
+        "fr1691",
+        "suzroul",
+        "mic1640",
+        "raffin",
+        "charles"
+      ],
+      "src": [
+        "ad86-m1715-0617"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "M1715-0617"
+      ],
+      "documente_apres_import": true
     }
   ],
   "tasks": [
@@ -4727,7 +4784,7 @@
       "date": "1710-01-31",
       "t": "Sépulture Michel Bouchault (piste)",
       "place": "Sanxay, Petit Forson",
-      "detail": "Deux exemplaires lus, vue 32/65 et 56/108 ; attribution à Michel non retenue. Fichiers conservés. Chercher le mariage de François Bouchault et Suzanne Roulleau le 17 juin 1715 à Sanxay (vue 18/131 selon relevé collaboratif), ainsi que le mariage de Charles avant avril 1706."
+      "detail": "Deux exemplaires lus, vue 32/65 et 56/108 ; attribution à Michel non retenue. Fichiers conservés. Chercher le mariage de François Bouchault et Suzanne Roulleau le 17 juin 1715 à Sanxay (vue 18/131 selon relevé collaboratif), ainsi que le mariage de Charles avant avril 1706. Mariage de François retrouvé : Michel qualifié feu le 17/06/1715. Chercher son décès avant cette date, sans retenir l’acte féminin de 1710."
     },
     {
       "id": "T26",
@@ -4861,6 +4918,13 @@
       "detail": "Une autre capture transmise montre une sépulture de Marie Boucault le 5 février 1710, âgée de vingt et cinq ans, en présence d'Antoine Boucault (lecture probable). Le numéro de vue propre à cette capture n'est pas confirmé. Aucun lien de parenté n'est exprimé avec Michèle, Michel ou Charles. Les graphies ne suffisent pas à établir une identité ou une parenté.",
       "src": [
         "ad86-s1710-0131"
+      ]
+    },
+    {
+      "t": "Charles au mariage de François en 1715",
+      "detail": "Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date. Comparer les signatures de 1697 et 1715 et rechercher mariage Charles–Marie Rouleau.",
+      "src": [
+        "ad86-m1715-0617"
       ]
     }
   ],
@@ -5423,6 +5487,19 @@
       "src": [
         "ad86-s1751-0511"
       ]
+    },
+    {
+      "person": "mic1640",
+      "kind": "borne_deces",
+      "value": "Décédé avant le 17 juin 1715 (mention feu)",
+      "status": "corrobore",
+      "proofs": [
+        "M1715-0617"
+      ],
+      "src": [
+        "ad86-m1715-0617"
+      ],
+      "documente_apres_import": true
     }
   ]
 }

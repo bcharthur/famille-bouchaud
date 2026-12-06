@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **19 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **20 dossiers référencés, dont 19 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -20,7 +20,7 @@ flowchart TD
     L8["G8 · Jean BOUCHAUD<br/>vers 1743 – septembre 1815 (jour à vérifier)"]
     L9["G9 · François BOUCHAUD / BOUCHAULT<br/>19/04/1706 – 26/10/1777 (sépulture à vérifier)"]
     L10["G10 · Charles BOUCHAULT<br/>vers 1675 – 11/05/1751 (identité du défunt à recouper)"]
-    L11["G11 · Michel BOUCHAULT<br/>vers 1640 (hypothèse) – inconnue"]
+    L11["G11 · Michel BOUCHAULT<br/>vers 1640 (hypothèse) – avant 17/06/1715"]
     L12["G12 · Jacques BOUCHAULT<br/>Dates inconnues"]
     L1 -->|"Témoignage familial"| L2
     L2 -->|"Témoignage familial"| L3
@@ -31,7 +31,7 @@ flowchart TD
     L7 ==>|"Documentée"| L8
     L8 ==>|"Documentée (baptême)"| L9
     L9 ==>|"Documentée"| L10
-    L10 -.->|"Hypothèse"| L11
+    L10 -.->|"Hypothèse étayée indirectement"| L11
     L11 -.->|"Hypothèse"| L12
     classDef proven fill:#e1f3e8,stroke:#278057,color:#163d2b
     classDef tentative fill:#fff3d8,stroke:#bd8a33,color:#52390e
@@ -50,8 +50,8 @@ flowchart TD
 | 7 | **Jean BOUCHAUD** | vers 1779 – 10/10/1856 | Radegonde Victoire ARTAULT | Documentée — [Décès 1856](#piece-d1856-21) · [Contrat 1809 (relevé)](#piece-cm1809-14419) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Naissance Marie Anne 1819](#piece-n1819-0215) · [Naissance Radegonde 1821](#piece-n1821-0115) · [Naissance 1832](#piece-n1832-0320) |
 | 8 | **Jean BOUCHAUD** | vers 1743 – septembre 1815 (jour à vérifier) | Jeanne SINVET / SAINVET / CESVET | Documentée — [Baptême 1743](#piece-b1743-0212) | [Contrat 1809 (relevé)](#piece-cm1809-14419) · [Décès 1856](#piece-d1856-21) · [Baptême 1743](#piece-b1743-0212) |
 | 9 | **François BOUCHAUD / BOUCHAULT** | 19/04/1706 – 26/10/1777 (sépulture à vérifier) | Louise-Anne ROULEAU | Documentée — [Baptême 1706](#piece-b1706-0420) | [Baptême 1706](#piece-b1706-0420) · [Baptême 1743](#piece-b1743-0212) |
-| 10 | **Charles BOUCHAULT** | vers 1675 – 11/05/1751 (identité du défunt à recouper) | Marie ROULLEAU | Hypothèse | [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511) · [Baptême 1706](#piece-b1706-0420) |
-| 11 | **Michel BOUCHAULT** | vers 1640 (hypothèse) – inconnue | Louise RAFFIN (hypothèse) | Hypothèse | — |
+| 10 | **Charles BOUCHAULT** | vers 1675 – 11/05/1751 (identité du défunt à recouper) | Marie ROULLEAU | Hypothèse étayée indirectement — [Mariage 1715](#piece-m1715-0617) | [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511) · [Baptême 1706](#piece-b1706-0420) · [Mariage 1715](#piece-m1715-0617) |
+| 11 | **Michel BOUCHAULT** | vers 1640 (hypothèse) – inconnue | Louise RAFFIN (hypothèse) | Hypothèse | — [Mariage 1715](#piece-m1715-0617) |
 | 12 | **Jacques BOUCHAULT** | Dates inconnues | Renée DELAISTRE (hypothèse) | Non établie | — |
 
 ### Dernières découvertes — Jean-Pierre, Jean, François et Charles
@@ -63,15 +63,17 @@ flowchart TD
 - **François BOUCHAUD** : né le 19 avril 1706, baptisé le 20 avril à Saint-Pierre de Sanxay. Le manuscrit nomme ses parents Charles Bouchaud et Marie Rouleau, son épouse. Résidence à Prailles, paroisse possiblement de Nesdes (lecture à confirmer). [Acte original](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/acte-bapteme.png) · [PDF](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/dossier.pdf) · [Baptême 1706](#piece-b1706-0420).
 - **Charles BOUCHAUD / BOUCHAULT** : le défunt de Sanxay, métayer d'environ 76 ans, est décédé le 11 mai 1751. Deux exemplaires concordants (9 E 305 2 1, vue 102/103 et collection communale 4338, vue 43/136) renforcent les lectures La Paragère et Roudier, curé de Sanxay. [Vue 102](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture.png) · [Vue 43](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture-exemplaire-2.png) · [PDF initial](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf) · [Sépulture 1751 (deux exemplaires)](#piece-s1751-0511). Les deux actes ne nomment aucun parent ni conjoint : l'identité avec le père de François reste à consolider.
 
-### Indices du XVIIe siècle
+### Indices du XVIIe siècle et mariage de 1715
 
-- [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131) : les deux exemplaires concordent sur la lecture féminine ; attribution à Michel non retenue. La date de décès de Michel reste inconnue.
+- **[Mariage 1715](#piece-m1715-0617)** : François, époux de Suzanne, est explicitement fils de feu Michel Bouchault et Louise Raffin. Charles figure parmi les proches parents et amis, sans degré de parenté précisé. La date de décès de Michel est antérieure au 17 juin 1715.
+
+- [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131) : les deux exemplaires concordent sur la lecture féminine ; attribution à Michel non retenue. La date exacte de décès de Michel reste inconnue (avant le 17/06/1715).
 
 - [Mariage de Louise en 1694](#piece-m1694-1123) : signature M. Bouchault, attribution à Michel incertaine.
 - [Mariage de Jeanne en 1697](#piece-m1697-1119) : signature Bouchault, identité incertaine.
 - [Parrainage de Charles en 1697](#piece-p1697-1230) : homonyme possible, pas de filiation explicite.
 
-La filiation Charles–Michel reste hypothétique. Les registres présentent des dommages (« pages brûlées ») ; aucune disparition précise d'acte n'est démontrée.
+La filiation Charles–Michel reste hypothétique mais bénéficie d’un indice indirect majeur : le mariage du 17 juin 1715. Les registres présentent des dommages (« pages brûlées ») ; aucune disparition précise d'acte n'est démontrée.
 
 ### État des filiations de père en père
 
@@ -88,8 +90,8 @@ Sur les 11 liens recensés : **4 documentés**, **3 corroborés**, **2 familiaux
 | Jean BOUCHAUD | Acte de décès nommant Jean et Jeanne ; contrat de mariage concordant. |
 | Jean BOUCHAUD | Baptême du 12/02/1743 à Nesdes retrouvé : François et Anne Louise nommés, village de Praille ; capture conservée et identité avec Jean décédé en 1815 à recouper. [Baptême 1743](#piece-b1743-0212) |
 | François BOUCHAUD / BOUCHAULT | Le baptême du 20/04/1706 nomme explicitement Charles et Marie Rouleau. |
-| Charles BOUCHAULT | Les sépultures de 1751 ne nomment pas les parents ; Michel et Louise Raffin restent présumés. |
-| Michel BOUCHAULT | Jacques et Renée Delaistre sont une hypothèse collaborative. [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131). |
+| Charles BOUCHAULT | Les sépultures de 1751 ne nomment pas les parents ; Michel et Louise Raffin restent présumés ; [Mariage 1715](#piece-m1715-0617) apporte un indice indirect. |
+| Michel BOUCHAULT | Père de François et décédé avant le 17/06/1715 selon [Mariage 1715](#piece-m1715-0617). Jacques et Renée Delaistre sont une hypothèse collaborative. [Sépulture du 31/01/1710 — attribution contestée](#piece-s1710-0131). |
 | Jacques BOUCHAULT | Aucun parent établi. |
 
 **Priorités documentaires :** mariage de Jean-Pierre (1859) et baptême de son père (vers 1779) pour consolider les identités, mariage de Jean (1774) et décès (1815) pour recouper son identité, mariage de Charles avec Marie Rouleau avant avril 1706. Pour dépasser Charles, il faut établir ses parents ; Michel et Jacques ne sont pas encore des ancêtres démontrés.
@@ -101,7 +103,7 @@ Lignée Bouchaud, avec les parents et conjoints figurant dans l’ascendance enr
 ```mermaid
 flowchart TD
     jacques["Jacques BOUCHAULT"]
-    mic1640["Michel BOUCHAULT (vers 1640–?)"]
+    mic1640["Michel BOUCHAULT (vers 1640–avant 1715)"]
     charles["Charles BOUCHAULT (vers 1675–1751)"]
     fr1706["François BOUCHAUD / BOUCHAULT (1706–1777)"]
     jean1742["Jean BOUCHAUD (vers 1743–1815)"]
@@ -292,6 +294,20 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-m1715-0617"></a>
+
+### BOUCHAUD François, vers 1691 - décès à confirmer - Mariage 1715
+
+AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à compléter) · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta19e7351bf597eeb2/daogrp/0/1/idsearch:RECH_779b5a71535e00350aa4a77e5d7cca08?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta19e7351bf597eeb2%2Fcanvas%2F0%2F18&vx=1749.87&vy=-2492.34&vr=0&vz=6.31506) · [Dossier](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/README.md)
+
+- Mariage le 17 juin 1715 à Sanxay de François Bouchault et Susanne Roulleau.
+- François est fils de feu Michel Bouchault et de Louise Raffin : filiation explicitement énoncée. Michel est décédé avant le mariage.
+- Susanne est fille de Louis Roulleau et de Catherine [Breger ?], patronyme à vérifier.
+- Charles Bouchault est cité en tête des proches parents et amis ; signature C. Bouchault probable. Sa qualité de frère n’est pas précisée.
+- Ne pas confondre François, époux de Suzanne, avec François né en 1706, époux de Louise-Anne Roulleau.
+
+**Limites :** Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.
 
 <a id="piece-s1710-0131"></a>
 
