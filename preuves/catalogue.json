@@ -149,5 +149,53 @@
     "local": false,
     "status": "a_importer",
     "finalStatus": "partiel"
+  },
+  {
+    "id": "R1936-16",
+    "title": "Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche",
+    "type": "recensement",
+    "ref": "AD79 · 6 M 233 · vue 16/19 · individus 884–900",
+    "date": "1936",
+    "url": "https://www.geneanet.org/registres/view/1120447/16",
+    "persons": [
+      "amb1903",
+      "marguerite",
+      "amb1868",
+      "alex1866",
+      "yvonne1905",
+      "pierre1915",
+      "marcel1898",
+      "jacqueline1928",
+      "monique1930",
+      "paulette1926",
+      "marcelle1930",
+      "moise1933",
+      "marie1927"
+    ],
+    "facts": [
+      "Bois-Pouvreau, maison 252, ménage 242, individus 889–896 : Ambroise (1903), chef, cultivateur, patron ; épouse Marguerite Manson (1908) ; Paulette (1926), Marcelle (1930), Moïse (1933) ; Ambroise (1868), père ; deux domestiques agricoles employés par Bouchaud.",
+      "Maison 251, ménage 241 : Marcel Chauvière (1898), chef ; Yvonne Bouchaud (1905), épouse ; Jacqueline (1928), Monique (1930), filles ; Pierre Bouchaud (1915), domestique agricole chez Chauvière.",
+      "La Roche : Alexandre Bouchaud (1866), chef d'un ménage distinct (243) ; Marie Bouchaud (1927), petite-fille du chef du ménage Chabot (244)."
+    ],
+    "limit": "Le statut patron démontre une activité indépendante, pas un titre de propriété. Les parents d'Yvonne, Pierre et Marie ne sont pas explicitement donnés. Les filles et fils sont désignés par rapport au chef du ménage ; la maternité reste à vérifier. Les prénoms et toponymes difficiles sont signalés dans le rapport. Aucun rapprochement Moïse/Michel.",
+    "images": [
+      {
+        "path": "R1936-16/6_m_233_16.jpg",
+        "annotated": "R1936-16/annote.png"
+      },
+      {
+        "path": "R1936-16/foyer-chauviere.png"
+      },
+      {
+        "path": "R1936-16/bois-pouvreau.png"
+      },
+      {
+        "path": "R1936-16/la-roche.png"
+      }
+    ],
+    "pdf": "R1936-16/dossier.pdf",
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
   }
 ]

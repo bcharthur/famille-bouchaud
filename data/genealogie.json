@@ -95,9 +95,10 @@
         "mil23",
         "inseeA",
         "marg",
-        "pcharge"
+        "pcharge",
+        "rec1936-menigoute-16"
       ],
-      "note": "Matricule 936, vue 516 : filiation et naissance déclarées. Rappel en 1940 ; combats non établis.",
+      "note": "Matricule 936, vue 516 : filiation et naissance déclarées. Rappel en 1940 ; combats non établis. Recensement 1936 : patron au Bois-Pouvreau, deux domestiques agricoles.",
       "gen": 4,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=2&p=ambroise&type=fiche"
@@ -114,7 +115,8 @@
         "marg",
         "inseeM",
         "marindex",
-        "preuveP19"
+        "preuveP19",
+        "rec1936-menigoute-16"
       ],
       "note": "Année du décès contradictoire : 2001 index précédemment relevé, 2002 Geneanet et souvenir du père. Contrôle GénéaFrance confirme 2001 comme année indexée (P19) ; 2002 reste dans l’arbre. Acte original nécessaire.",
       "gen": 4,
@@ -133,9 +135,10 @@
         "pcharge",
         "mil23",
         "marindex",
-        "succ1903"
+        "succ1903",
+        "rec1936-menigoute-16"
       ],
-      "note": "Matricule 661, vue 179 : date de naissance et filiation lisibles. Résidences Moulin Neuf (1903) et Bois-Pouvreau (1944) ; propriété non démontrée.",
+      "note": "Matricule 661, vue 179 : date de naissance et filiation lisibles. Résidences Moulin Neuf (1903) et Bois-Pouvreau (1944) ; propriété non démontrée. Recensé au Bois-Pouvreau dès 1936, père du chef du ménage.",
       "gen": 5,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&oc=1&p=ambroise&type=tree"
@@ -1047,7 +1050,8 @@
       "src": [
         "pcharge",
         "bulletin18",
-        "succ1903"
+        "succ1903",
+        "rec1936-menigoute-16"
       ],
       "note": "Mention de 1918 : identité à contrôler.",
       "gen": null,
@@ -1373,6 +1377,132 @@
       "note": "Prénom non communiqué.",
       "gen": null,
       "living": false
+    },
+    {
+      "id": "yvonne1905",
+      "n": "Yvonne BOUCHAUD",
+      "b": "1905",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Épouse de Marcel Chauvière, ménage 241. Parents inconnus ; parenté avec Pierre ou Ambroise à rechercher.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "pierre1915",
+      "n": "Pierre BOUCHAUD",
+      "b": "1915",
+      "d": "",
+      "job": "Domestique agricole",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Employé de Marcel Chauvière en 1936. Aucune filiation indiquée.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "marcel1898",
+      "n": "Marcel CHAUVIÈRE",
+      "b": "1898",
+      "d": "",
+      "job": "Cultivateur, patron (1936)",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Chef du ménage 241 ; époux d'Yvonne.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "jacqueline1928",
+      "n": "Jacqueline CHAUVIÈRE",
+      "b": "1928",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Fille du chef du ménage 241 ; mère à vérifier.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "monique1930",
+      "n": "Monique CHAUVIÈRE",
+      "b": "1930",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Fille du chef du ménage 241 ; mère à vérifier.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "paulette1926",
+      "n": "Paulette BOUCHAUD",
+      "b": "1926",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Fille du chef de ménage Ambroise (1903) ; maternité à confirmer par acte.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "marcelle1930",
+      "n": "Marcelle BOUCHAUD",
+      "b": "1930",
+      "d": "",
+      "job": "",
+      "place": "Ménigoute",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Fille du chef de ménage Ambroise (1903) ; maternité à confirmer par acte.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "moise1933",
+      "n": "Moïse BOUCHAUD",
+      "b": "1933",
+      "d": "",
+      "job": "",
+      "place": "Vasles",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Fils du chef de ménage Ambroise (1903) ; maternité à confirmer. Distinct de Michel et de Moïse Manson dans l'arbre tant que l'identité n'est pas établie.",
+      "gen": null,
+      "living": null
+    },
+    {
+      "id": "marie1927",
+      "n": "Marie BOUCHAUD",
+      "b": "1927",
+      "d": "",
+      "job": "",
+      "place": "Fomperron",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Petite-fille du chef du ménage Chabot n°244 à La Roche ; parents inconnus.",
+      "gen": null,
+      "living": null
     }
   ],
   "relations": [
@@ -1446,11 +1576,13 @@
       "status": "corrobore",
       "src": [
         "mil23",
-        "succ44"
+        "succ44",
+        "rec1936-menigoute-16"
       ],
-      "note": "Filiation explicitement inscrite au matricule 936. Acte civil à obtenir.",
+      "note": "Filiation explicitement inscrite au matricule 936. Acte civil à obtenir. Le recensement de 1936 désigne Ambroise père comme père du chef.",
       "proofs": [
-        "M1923-936"
+        "M1923-936",
+        "R1936-16"
       ],
       "documente_apres_import": true
     },
@@ -2506,6 +2638,71 @@
       ],
       "note": "",
       "proofs": []
+    },
+    {
+      "child": "paulette1926",
+      "parent": "amb1903",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
+      "documente_apres_import": true
+    },
+    {
+      "child": "marcelle1930",
+      "parent": "amb1903",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
+      "documente_apres_import": true
+    },
+    {
+      "child": "moise1933",
+      "parent": "amb1903",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
+      "documente_apres_import": true
+    },
+    {
+      "child": "jacqueline1928",
+      "parent": "marcel1898",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
+      "documente_apres_import": true
+    },
+    {
+      "child": "monique1930",
+      "parent": "marcel1898",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
+      "documente_apres_import": true
     }
   ],
   "unions": [
@@ -2538,9 +2735,13 @@
       "place": "Ménigoute",
       "status": "corrobore",
       "src": [
-        "marg"
+        "marg",
+        "rec1936-menigoute-16"
       ],
-      "proofs": []
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Couple confirmé par le recensement de 1936 ; date exacte du mariage à vérifier par acte."
     },
     {
       "a": "amb1868",
@@ -2710,6 +2911,21 @@
         "proust"
       ],
       "proofs": []
+    },
+    {
+      "a": "yvonne1905",
+      "b": "marcel1898",
+      "date": "",
+      "place": "",
+      "status": "corrobore",
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "note": "Épouse au recensement de 1936 ; date et lieu du mariage inconnus.",
+      "documente_apres_import": true
     }
   ],
   "sources": [
@@ -3220,6 +3436,16 @@
       "files": [],
       "note": "Déclaration complète, vues 103 droite et 104 gauche.",
       "document_id": "S1903-73"
+    },
+    {
+      "id": "rec1936-menigoute-16",
+      "t": "Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche",
+      "type": "reproduction lue, fichiers à importer",
+      "ref": "AD79 · 6 M 233 · vue 16/19 · individus 884–900",
+      "url": "https://www.geneanet.org/registres/view/1120447/16",
+      "files": [],
+      "note": "Le statut patron démontre une activité indépendante, pas un titre de propriété. Les parents d'Yvonne, Pierre et Marie ne sont pas explicitement donnés. Les filles et fils sont désignés par rapport au chef du ménage ; la maternité reste à vérifier. Les prénoms et toponymes difficiles sont signalés dans le rapport. Aucun rapprochement Moïse/Michel.",
+      "document_id": "R1936-16"
     }
   ],
   "events": [
@@ -3474,6 +3700,64 @@
       ],
       "status": "corrobore",
       "documente_apres_import": true
+    },
+    {
+      "date": "1936",
+      "t": "Foyer Bouchaud au Bois-Pouvreau",
+      "detail": "Maison 252, ménage 242, trois enfants et Ambroise père ; deux domestiques agricoles.",
+      "persons": [
+        "amb1903",
+        "marguerite",
+        "amb1868",
+        "paulette1926",
+        "marcelle1930",
+        "moise1933"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "status": "corrobore",
+      "documente_apres_import": true
+    },
+    {
+      "date": "1936",
+      "t": "Foyer Chauvière-Bouchaud",
+      "detail": "Maison 251, ménage 241 ; Pierre domestique agricole, pas de filiation connue.",
+      "persons": [
+        "marcel1898",
+        "yvonne1905",
+        "jacqueline1928",
+        "monique1930",
+        "pierre1915"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "status": "corrobore",
+      "documente_apres_import": true
+    },
+    {
+      "date": "1936",
+      "t": "Bouchaud à La Roche",
+      "detail": "Alexandre dans son ménage distinct ; Marie petite-fille du chef du ménage Chabot.",
+      "persons": [
+        "alex1866",
+        "marie1927"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "proofs": [
+        "R1936-16"
+      ],
+      "status": "corrobore",
+      "documente_apres_import": true
     }
   ],
   "tasks": [
@@ -3658,6 +3942,20 @@
       "t": "Baptême Jean Bouchault",
       "place": "Nesdes",
       "detail": "BMS 1718–1760, vue 56/122, P11."
+    },
+    {
+      "id": "T-rec1936-yvonne-pierre",
+      "date": "1905–1915",
+      "t": "Retrouver les actes de naissance d’Yvonne et Pierre Bouchaud",
+      "place": "Ménigoute",
+      "detail": "Déterminer les parents et le lien éventuel avec les deux Ambroise ; ne pas supposer une fratrie."
+    },
+    {
+      "id": "T-rec1936-moises",
+      "date": "1933",
+      "t": "Vérifier Moïse Bouchaud",
+      "place": "Vasles",
+      "detail": "Vérifier l'acte de naissance et un éventuel prénom usuel distinct ; ne pas fusionner avec Michel sans preuve."
     }
   ],
   "pistes": [
@@ -3993,6 +4291,221 @@
       ],
       "status": "corrobore",
       "note": "Déclaration de 1903 lue, déclaration détaillée de 1944 non retrouvée."
+    },
+    {
+      "person": "yvonne1905",
+      "kind": "naissance",
+      "value": "1905, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "pierre1915",
+      "kind": "naissance",
+      "value": "1915, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "marcel1898",
+      "kind": "naissance",
+      "value": "1898, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "jacqueline1928",
+      "kind": "naissance",
+      "value": "1928, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "monique1930",
+      "kind": "naissance",
+      "value": "1930, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "paulette1926",
+      "kind": "naissance",
+      "value": "1926, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "marcelle1930",
+      "kind": "naissance",
+      "value": "1930, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "moise1933",
+      "kind": "naissance",
+      "value": "1933, Vasles",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "marie1927",
+      "kind": "naissance",
+      "value": "1927, Fomperron",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Année et commune déclarées au recensement ; pas un acte civil."
+    },
+    {
+      "person": "amb1903",
+      "kind": "statut",
+      "value": "1936 : cultivateur, patron au Bois-Pouvreau",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Deux domestiques agricoles déclarent Bouchaud comme employeur. Ne prouve pas la propriété de la ferme.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "amb1868",
+      "kind": "residence",
+      "value": "1936 : Bois-Pouvreau, dans le foyer de son fils",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Désigné père du chef du ménage 242.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "amb1903",
+      "kind": "residence",
+      "value": "1936 : Bois-Pouvreau, maison 252, ménage 242",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Chef du ménage.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "marguerite",
+      "kind": "residence",
+      "value": "1936 : Bois-Pouvreau, maison 252",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Épouse du chef.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "pierre1915",
+      "kind": "statut",
+      "value": "1936 : domestique agricole chez Marcel Chauvière",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Ménage 241, parenté avec Yvonne non indiquée.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "yvonne1905",
+      "kind": "residence",
+      "value": "1936 : ménage 241, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Épouse de Marcel Chauvière.",
+      "documente_apres_import": true
+    },
+    {
+      "person": "alex1866",
+      "kind": "residence",
+      "value": "1936 : La Roche, ménage 243",
+      "status": "corrobore",
+      "proofs": [
+        "R1936-16"
+      ],
+      "src": [
+        "rec1936-menigoute-16"
+      ],
+      "note": "Chef de ménage distinct du ménage Chabot 244. Année et commune de naissance concordantes.",
+      "documente_apres_import": true
     }
   ]
 }
