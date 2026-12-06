@@ -1,0 +1,182 @@
+"""Cabinet local : hypothèses sourcées, missions et collecte ciblée de relevés.
+Les arbres collaborateurs, relevés et notices ne deviennent jamais des preuves originales.
+"""
+from __future__ import annotations
+import argparse, re
+from collections import defaultdict
+from html import escape
+from pathlib import Path
+from urllib.parse import urlparse, parse_qs, urlencode
+from .model import norm, sha, read_json, write_json, year_of, now
+from .auto import campaign_lock
+
+SOURCE='https://gw.geneanet.org/pchargelegue?m=LIST_IND&sz=500&pg=32'
+VARIANTS={'bouchaud','bouchault','bouchaut','bouchau','boucheau'}
+
+def namekey(s):
+    n=norm(s)
+    return ' '.join(sorted('bouchaud' if x in VARIANTS else x for x in n.split()))
+
+def parse_list(text):
+    out=[]
+    for i,line in enumerate(text.splitlines(),1):
+        m=re.search(r'\[(BOUCHAUD [^\]]+)\]\((https://gw\.geneanet\.org/pchargelegue\?[^)]+)\)(.*)',line)
+        if not m:continue
+        label,url,rest=m.groups()
+        url=url.replace(r'\&','&')
+        q=parse_qs(urlparse(url).query)
+        # Exact profile identity, including occurrence, not merely a name.
+        if not q.get('p') or q.get('n')!=['bouchaud']:continue
+        ident='gn-'+sha(urlencode({'n':q['n'][0],'p':q['p'][0],'oc':q.get('oc',['0'])[0]}).encode())[:16]
+        rest=rest.replace(r'\~','~').strip().strip(',.')
+        dates=re.match(r'(~?\d{4})-(\d{4})?',rest)
+        birth=int(dates[1].lstrip('~')) if dates else None
+        death=int(dates[2]) if dates and dates[2] else None
+        parents=[]
+        pm=re.search(r'(?:fils|fille)\s+d[eu’\']\s*(.+?)(?=,\s*(?:mari|avec|relation)|$)',rest)
+        if pm:
+            parents=[x.strip() for x in re.split(r'\s+et\s+',pm[1],maxsplit=1) if '?' not in x]
+        unions=[]
+        for um in re.finditer(r'mari(?:é|ée)\s+(?:en|vers)\s+(\d{4})\s+avec\s+([^,]+)',rest):
+            if '?' not in um[2]:unions.append({'year':int(um[1]),'spouse':um[2].strip(),'approx':'vers '+um[1] in um[0]})
+        if not unions:
+            u=re.search(r'(?:^|,\s*)avec\s+([^,]+)',rest)
+            if u and '?' not in u[1]:unions.append({'year':None,'spouse':u[1].strip(),'approx':True})
+        out.append({'id':ident,'name':label,'birth':birth,'death':death,'approx_birth':bool(dates and dates[1].startswith('~')),'parents':parents,'unions':unions,'url':url,'line':i,'status':'hypothese_collaborative','source_excerpt':rest})
+    return out
+
+def graph(rows,tree):
+    by=defaultdict(list)
+    for r in rows:by[namekey(r['name'])].append(r)
+    base=defaultdict(list)
+    for p in tree.get('people',[]):
+        if p.get('living') or not year_of(p.get('b')) or year_of(p.get('b'))>1926:continue
+        for n in p['n'].split(' / '):base[namekey(n)].append(p)
+    for r in rows:
+        possible=[p['id'] for p in base[namekey(r['name'])] if r['birth'] and abs(year_of(p.get('b'))-r['birth'])<=1]
+        r['tree_candidates']=list(dict.fromkeys(possible))
+    relations=[];missions=[]
+    for r in rows:
+        historical=bool(r['birth'] and r['birth']<=1926)
+        for i,parent in enumerate(r['parents']):
+            other=next((x for x in r['parents'] if x!=parent),None)
+            candidates=[]
+            for p in by[namekey(parent)]:
+                if p['id']==r['id']:continue
+                if r['birth'] and p['birth'] and not 12<=r['birth']-p['birth']<=75:continue
+                if other and not any(namekey(u['spouse'])==namekey(other) for u in p['unions']):continue
+                candidates.append(p['id'])
+            rid=sha((r['id']+'|parent|'+str(i)).encode())[:20]
+            relations.append({'id':rid,'child':r['id'],'parent_label':parent,'parent_candidates':candidates,'status':'hypothese_collaborative','source':r['url']})
+            if historical:missions.append({'id':rid,'person_id':r['id'],'kind':'filiation','year':r['birth'],'names':[r['name'],parent],'strategy':['naissance ou baptême','mariage de la personne','actes de fratrie'],'priority':0 if r['tree_candidates'] else 2,'status':'original_a_trouver'})
+        for u in r['unions']:
+            if not u['year'] or u['year']>1926:continue
+            mid=sha((r['id']+'|union|'+str(u['year'])+'|'+u['spouse']).encode())[:20]
+            missions.append({'id':mid,'person_id':r['id'],'kind':'mariage','year':u['year'],'names':[r['name'],u['spouse']],'strategy':['acte de mariage','contrat notarié'],'priority':0 if r['tree_candidates'] else 2,'status':'original_a_trouver'})
+        for kind,year in [('naissance',r['birth']),('deces',r['death'])]:
+            if historical and year and year<=1926:
+                missions.append({'id':sha((r['id']+'|'+kind).encode())[:20],'person_id':r['id'],'kind':kind,'year':year,'names':[r['name']],'strategy':['registre paroissial ou état civil'],'priority':1 if r['tree_candidates'] else 3,'status':'original_a_trouver'})
+    return {'people':rows,'relations':relations,'missions':sorted(missions,key=lambda m:(m['priority'],m['year'],m['id']))}
+
+def connect_clues(graph,known):
+    for clue in known['items']:
+        match=[p for p in graph['people'] if namekey(p['name'])==namekey(clue['person']) and p['birth']==clue['birth']]
+        if len(match)!=1:continue
+        p=match[0]
+        clue['person_id']=p['id']
+        clue['id']=sha((clue['url']+'|'+clue['date']+'|'+clue['person']).encode())[:20]
+        clue['status']='releve_observe_non_original'
+        for m in graph['missions']:
+            if m['person_id']==p['id'] and m['kind']=='mariage' and m['year']==clue['year'] and namekey(m['names'][1])==namekey(clue['spouse']):
+                m['clue_id']=clue['id'];m['status']='releve_identifie_original_manquant';m['priority']=-1
+        # A collateral contract is a potential parent corroboration, not a proof.
+        for rel in graph['relations']:
+            if rel['child']==p['id']:
+                rel.setdefault('pistes',[]).append(clue['id'])
+    graph['clues']=known['items'];graph['catalogue']=known['catalogue']
+    graph['missions'].sort(key=lambda m:(m['priority'],m['year'],m['id']))
+    return graph
+
+def write_report(root,g):
+    folder=root/'preuves/cabinet';folder.mkdir(parents=True,exist_ok=True)
+    write_json(folder/'graphe.json',g)
+    def e(v):return escape(str(v),quote=True)
+    def a(url,label):return '<a rel="noreferrer" href="'+e(url)+'">'+e(label)+'</a>'
+    lookup={p['id']:p for p in g['people']}
+    observations=read_json(folder/'observations.json',{}) or {}
+    cards=[]
+    for c in g['clues']:
+        ob=observations.get(c.get('id'),{})
+        cap=ob.get('capture')
+        cards.append('<article><h3>'+e(c['person'])+' × '+e(c['spouse'])+'</h3><p>'+e(c['date'])+' · '+e(c['notary'])+'</p><p>'+a(c['url'],'Relevé public')+' · '+e(ob.get('status','relevé repéré ; capture locale non exécutée'))+'</p>'+('<p><a href="'+e(cap)+'">Capture de la ligne du relevé (non original)</a></p>' if cap else '')+'<p>Original absent. '+e(g['catalogue']['reference'])+' : cote de la table, pas de la minute.</p></article>')
+    rows=[]
+    for r in g['relations']:
+        p=lookup[r['child']]
+        names='; '.join(lookup[x]['name']+' ('+str(lookup[x]['birth'] or '?')+')' for x in r['parent_candidates'])
+        rows.append('<tr><td>'+a(p['url'],p['name'])+' '+e(p['birth'] or '?')+'</td><td>'+e(r['parent_label'])+'</td><td>'+e(names or 'identité non résolue')+'</td><td>hypothèse</td></tr>')
+    missions=''.join('<tr><td>'+e(m['kind'])+'</td><td>'+e(' × '.join(m['names']))+'</td><td>'+e(m['year'])+'</td><td>'+e(m['status'])+'</td><td>'+e(' → '.join(m['strategy']))+'</td></tr>' for m in g['missions'])
+    source_people=''.join('<tr><td>'+a(p['url'],p['name'])+'</td><td>'+e(p['birth'] or '?')+'</td><td>'+e(p['death'] or '?')+'</td><td>'+e(' / '.join(p['parents']))+'</td><td>'+e('; '.join(str(u['year'] or '?')+' '+u['spouse'] for u in p['unions']))+'</td></tr>' for p in g['people'])
+    html='<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="30"><title>Cabinet généalogique</title><style>body{font:15px system-ui;max-width:1250px;margin:2em auto;padding:0 1em;color:#20242a}table{width:100%;border-collapse:collapse}td,th{padding:.5em;border-bottom:1px solid #ddd;text-align:left}article{padding:1em;border:1px solid #ccc;margin:1em 0}h1,h2{color:#243b55}</style><h1>Cabinet généalogique — hypothèses et justificatifs</h1><p>'+e(len(g['people']))+' fiches · '+e(len(g['relations']))+' relations déclarées · '+e(len(g['missions']))+' missions · '+e(len(g['clues']))+' relevés identifiés · 0 originaux nouveaux validés</p><p>Source : '+a(SOURCE,'Liste Geneanet fournie')+'. Aucun arbre officiel modifié. Les homonymes gardent des identifiants distincts.</p><h2>Dossiers documentaires</h2>'+''.join(cards)+'<p>'+a(g['catalogue']['url'],'Inventaire FranceArchives')+' — '+a(g['catalogue']['observed_at'],'Référence de la table')+'</p><h2>Missions de recherche</h2><table><tr><th>Acte</th><th>Personnes</th><th>Année</th><th>État</th><th>Stratégie</th></tr>'+missions+'</table><h2>Filiations hypothétiques</h2><table><tr><th>Enfant</th><th>Parent indiqué</th><th>Profils candidats</th><th>Statut</th></tr>'+''.join(rows)+'</table><h2>Fiches importées</h2><table><tr><th>Profil</th><th>Naissance</th><th>Décès</th><th>Parents</th><th>Unions</th></tr>'+source_people+'</table>'
+    tmp=folder/'index.tmp';tmp.write_text(html,encoding='utf-8');tmp.replace(folder/'index.html')
+
+def matches_row(text,clue):
+    n=norm(text)
+    if not re.search(r'\b'+str(clue['year'])+r'\b',n) or 'contrat' not in n:return False
+    if not all(x in n.split() for x in ('pelisson','pierre','joseph')):return False
+    given=norm(clue['person']).split()[0]
+    if not re.search(r'\b'+re.escape(given)+r'\b',n):return False
+    if not any(re.search(r'\b'+re.escape(norm(v))+r'\b',n) for v in clue['variants']):return False
+    return any(all(x in n.split() for x in norm(v).split()) for v in clue.get('spouse_variants',[clue['spouse']]))
+
+def collect(root,g):
+    from playwright.sync_api import sync_playwright
+    from .browser import Navigator
+    folder=root/'preuves/cabinet';caps=folder/'captures';caps.mkdir(exist_ok=True)
+    observations=read_json(folder/'observations.json',{}) or {}
+    with sync_playwright() as pw:
+        browser=pw.chromium.launch(headless=True,chromium_sandbox=True)
+        nav=Navigator(browser,root)
+        try:
+            groups=defaultdict(list)
+            for c in g['clues']:
+                if c.get('id') and observations.get(c['id'],{}).get('status')!='releve_capture':groups[c['url']].append(c)
+            for url,clues in groups.items():
+                print('ARCHIVISTE :',url,flush=True)
+                try:
+                    nav.navigate(url)
+                    rows=nav.page.locator('tr')
+                    texts=rows.all_inner_texts()
+                    for c in clues:
+                        candidates=[i for i,t in enumerate(texts) if matches_row(t,c)]
+                        # Only leaf table rows, never a containing table with multiple acts.
+                        candidates=[i for i in candidates if rows.nth(i).locator('tr').count()==0]
+                        if len(candidates)!=1:
+                            observations[c['id']]={'status':'ligne absente ou ambiguë','matches':len(candidates),'at':now()}
+                            continue
+                        row=rows.nth(candidates[0]);fn=c['id']+'.png'
+                        row.screenshot(path=str(caps/fn),timeout=12000)
+                        observations[c['id']]={'status':'releve_capture','capture':'captures/'+fn,'url':nav.page.url,'sha256':sha((caps/fn).read_bytes()),'at':now(),'original':False}
+                        print('RELEVE CAPTURE (non original) :',c['person'],c['date'],flush=True)
+                except Exception as exc:
+                    for c in clues:
+                        if observations.get(c['id'],{}).get('status')!='releve_capture':
+                            observations[c['id']]={'status':'acces impossible','error':str(exc)[:400],'at':now()}
+                    print('INCIDENT :',str(exc)[:400],flush=True)
+                write_json(folder/'observations.json',observations);write_report(root,g)
+        finally:nav.close();browser.close()
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--root',default='.')
+    p.add_argument('--collect',action='store_true')
+    a=p.parse_args();root=Path(a.root).resolve()
+    folder=root/'preuves/cabinet';folder.mkdir(parents=True,exist_ok=True)
+    with campaign_lock(folder):
+        rows=parse_list((root/'config/pchargelegue-bouchaud.md').read_text(encoding='utf-8'))
+        g=connect_clues(graph(rows,read_json(root/'data/genealogie.json')),read_json(root/'config/cabinet-clues.json'))
+        write_report(root,g)
+        print('Cabinet:',len(g['people']),'fiches;',len(g['relations']),'filiations;',len(g['missions']),'missions;',len(g['clues']),'relevés',flush=True)
+        if a.collect:collect(root,g)
+        print('Rapport :',folder/'index.html',flush=True)
+
+if __name__=='__main__':main()

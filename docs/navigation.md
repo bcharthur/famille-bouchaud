@@ -49,3 +49,26 @@ Documentation Playwright : https://playwright.dev/python/docs/docker
 Profil seccomp officiel : https://github.com/microsoft/playwright/blob/main/utils/docker/seccomp_profile.json
 
 Source nominative réellement observée : https://www.relevesdu79.fr/php/affiactv3.php?limite=200088 (contrat de mariage Louis Bouchaud / Jeanne Rigoumier, Ménigoute, 1813). Ce relevé n'établit aucun rattachement à la famille. La page est une piste pour les missions historiques compatibles, non une nouvelle preuve.
+
+## Cabinet orienté arbre (06/12/2026)
+
+Import de la liste de 108 profils fournie par le mainteneur, sans aspirer Geneanet.
+Les identifiants Geneanet conservent les homonymes et les unions sont des hypothèses.
+Le service cabinet produit un graphe des filiations, missions et trois dossiers
+notariaux reliés aux fiches, puis tente une capture ciblée de chaque ligne publique
+avec Chromium. Les captures sont des relevés secondaires, pas des actes originaux.
+La cote 19 J 157 désigne la table des contrats Pélisson (an IV–1829), pas les minutes.
+L'accès à la notice et aux originaux reste à vérifier. Le cabinet ne publie ni ne modifie
+l'arbre principal. Il n'est pas encore un agent généraliste de recherche visuelle ni
+un laboratoire HTR. L'accès aux sites reste soumis à leurs restrictions.
+
+    docker compose --profile cabinet up -d --build web cabinet
+    docker compose logs -f cabinet
+
+Rapport : http://localhost:8766/preuves/cabinet/index.html
+
+Pour le plan uniquement, sans requête réseau :
+
+    docker compose run --rm cabinet
+
+(utiliser explicitement `docker compose run --rm cabinet --root /opt/app` pour remplacer la commande --collect).
