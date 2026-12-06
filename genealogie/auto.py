@@ -94,6 +94,12 @@ def discover_parents(root, tree, report):
         except (OSError,ValueError,KeyError):valid=False
         if valid:
             units.append((s,{'text':tr['text'],'page':tr.get('page',1),'method':'transcription'}))
+    # AI transcriptions are additional unverified leads, never upgraded to proof.
+    for v in (read_json(root/'preuves/moteur/vision.json',{}) or {}).get('documents',[]):
+        s=next((x for x in report.get('documents',[]) if x.get('path')==v.get('source') and x.get('sha256')==v.get('sha256') and x.get('kind')=='original'),None)
+        try:valid=bool(s and sha(inside(root,s['path']).read_bytes())==s['sha256'])
+        except (OSError,ValueError,KeyError):valid=False
+        if valid:units.append((s,{'text':v['text'],'page':v['page'],'method':'vision_locale'}))
     # Strict patterns: two or three named tokens; reject bracketed or implicit names.
     named=r"[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’-]+(?:[ \t]+[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'’-]+){1,3}"
     pattern=re.compile(r'\b(?:fils|fille)\s+de\s+('+named+r')\s+et\s+de\s+('+named+r')(?=[,.;\n]|$)')
@@ -107,6 +113,7 @@ def discover_parents(root, tree, report):
                 for name in m.groups():
                     if name_match(name,child['n']) or any(name_match(name,n) for n in related.get(child['id'],[])):continue
                     ident=sha((child['id']+'|'+norm(name)+'|'+s['sha256']+'|'+str(u['page'])).encode())[:24]
+                    if ident in result:continue
                     result[ident]={'id':ident,'child':child['id'],'parent_mention':name,
                         'status':'hypothese_a_verifier','place_hint':locality(child.get('place')),
                         'source':s['path'],'sha256':s['sha256'],'page':u['page'],
@@ -125,12 +132,12 @@ def save_report(base,state):
     tasks=list(state['tasks'].values()); counts={}
     for t in tasks:counts[t['status']]=counts.get(t['status'],0)+1
     summary={'updated':now(),'counts':counts,'candidates':list(state['candidates'].values()),
-             'tasks':tasks,'history':state['history'],'seed_errors':state.get('seed_errors',[])}
+             'tasks':tasks,'history':state['history'],'seed_errors':state.get('seed_errors',[]),'vision':state.get('vision',{})}
     write_json(base/'auto-resultats.json',summary)
     rows=''.join('<tr><td>'+escape(t['provider'])+'</td><td>'+escape(' / '.join(t['terms']))+'</td><td>'+escape(t['status'])+'</td><td>'+escape(t.get('error',''))+'</td><td>'+str(len(t.get('results',[])))+'</td></tr>' for t in tasks)
     candidates=''.join('<li>'+escape(c['parent_mention'])+' — '+escape(c['source'])+' (page '+str(c['page'])+')<pre>'+escape(c['excerpt'])+'</pre></li>' for c in summary['candidates'])
     links=''.join('<li><a href="'+escape(r['url'],quote=True)+'">'+escape(r.get('title') or r['url'])+'</a></li>' for t in tasks for r in t.get('results',[]) if urlparse(r.get('url','')).scheme=='https' and urlparse(r.get('url','')).hostname in ('gallica.bnf.fr','francearchives.gouv.fr','www.francearchives.gouv.fr'))
-    (base/'auto.html').write_text('<!doctype html><meta charset="utf-8"><title>Recherche autonome</title><style>body{font:16px system-ui;max-width:1200px;margin:2em auto}td,th{padding:.5em;border-bottom:1px solid #ccc;text-align:left}pre{white-space:pre-wrap}</style><h1>Recherche autonome</h1><p>Mentions et notices à vérifier, jamais filiations certifiées.</p><p><a href="index.html">Rapport documentaire et annotations</a></p><p>'+escape(str(counts))+'</p><h2>Parents candidats</h2><ul>'+candidates+'</ul><h2>Notices repérées</h2><ul>'+links+'</ul><h2>Journal des recherches</h2><table><tr><th>Agent</th><th>Requête</th><th>Statut</th><th>Incident</th><th>Notices</th></tr>'+rows+'</table>',encoding='utf-8')
+    (base/'auto.html').write_text('<!doctype html><meta charset="utf-8"><title>Recherche autonome</title><style>body{font:16px system-ui;max-width:1200px;margin:2em auto}td,th{padding:.5em;border-bottom:1px solid #ccc;text-align:left}pre{white-space:pre-wrap}</style><h1>Recherche autonome</h1><p>Mentions et notices à vérifier, jamais filiations certifiées.</p><p><a href="index.html">Rapport documentaire et annotations</a> | <a href="vision.json">Lectures IA locales (si activées, non vérifiées)</a></p><p>'+escape(str(counts))+'</p><h2>Parents candidats</h2><ul>'+candidates+'</ul><h2>Notices repérées</h2><ul>'+links+'</ul><h2>Journal des recherches</h2><table><tr><th>Agent</th><th>Requête</th><th>Statut</th><th>Incident</th><th>Notices</th></tr>'+rows+'</table>',encoding='utf-8')
     return counts
 
 def analyse(root):
@@ -160,7 +167,7 @@ def execute(collector,t,cfg):
         t.pop('error',None)
     t['results']=hits
 
-def campaign(root, rounds, budget, offline, retry_blocked=False):
+def campaign(root, rounds, budget, offline, retry_blocked=False, vision=False):
     base=root/'preuves/moteur';base.mkdir(parents=True,exist_ok=True)
     state_path=base/'auto-state.json'
     state=read_json(state_path,{'tasks':{},'candidates':{},'history':[]})
@@ -171,6 +178,14 @@ def campaign(root, rounds, budget, offline, retry_blocked=False):
         for t in state['tasks'].values():
             if t['status']=='blocked':t['status']='pending';t['attempts']=0
     report=analyse(root)
+    if vision:
+        from .vision import transcribe
+        try:
+            v=transcribe(root,report)
+            state['vision']={'documents':len(v['documents']),'errors':v['errors'],'model':v['model']}
+        except Exception as e:
+            state['vision']={'documents':0,'errors':[{'error':str(e)}]}
+            print('Agent vision indisponible :',e,flush=True)
     collector=Collector(root)
     if not offline and not state.get('seeds_attempted'):
         collector.collect_seeds(cfg.get('seeds',[]))
@@ -223,7 +238,7 @@ def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root',default='.');p.add_argument('--rounds',type=int,default=5)
     p.add_argument('--budget',type=int,default=24);p.add_argument('--offline',action='store_true')
-    p.add_argument('--retry-blocked',action='store_true')
+    p.add_argument('--retry-blocked',action='store_true');p.add_argument('--vision',action='store_true')
     a=p.parse_args(argv)
     if not 1<=a.rounds<=30 or not 1<=a.budget<=120:p.error('Budget hors limites')
     if engine.doctor()!=0:p.error('Installer Tesseract et le français avant la campagne')
@@ -234,7 +249,7 @@ def main(argv=None):
     try:
         with lock.open('x') as f:f.write(now())
     except FileExistsError:p.error('Campagne déjà en cours ou verrou résiduel : '+str(lock))
-    try:campaign(root,a.rounds,a.budget,a.offline,a.retry_blocked)
+    try:campaign(root,a.rounds,a.budget,a.offline,a.retry_blocked,a.vision)
     finally:lock.unlink(missing_ok=True)
     return 0
 
