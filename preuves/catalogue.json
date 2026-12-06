@@ -164,6 +164,32 @@
     "primary_person": "amb1868"
   },
   {
+    "id": "B1706-0420",
+    "title": "BOUCHAUD François, 19/04/1706 - 26/10/1777 (à confirmer) - Baptême",
+    "archive_title": "François Bouchaud — acte de baptême du 20 avril 1706",
+    "folder": "BOUCHAUD François, 19-04-1706 - 26-10-1777 (à confirmer) - Baptême",
+    "primary_person": "fr1706",
+    "type": "registre paroissial — baptême",
+    "ref": "AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0",
+    "date": "1706-04-20",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_b98551f9cbe5b0c7c188acf456d2ca06?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F5&vx=1447.55&vy=-486.657&vr=0&vz=7.15181",
+    "persons": [
+      "fr1706",
+      "charles",
+      "marier"
+    ],
+    "facts": [
+      "François est né le 19 avril 1706 et baptisé le lendemain, 20 avril 1706.",
+      "Fils de Charles Bouchaud et de Marie Rouleau, son épouse.",
+      "Parrain François Bouchault et marraine Anne Galand (graphies à confirmer)."
+    ],
+    "limit": "Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.",
+    "images": [],
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
     "id": "T1832-JP",
     "title": "BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Naissance (table annuelle, acte manquant)",
     "type": "état civil — table annuelle",

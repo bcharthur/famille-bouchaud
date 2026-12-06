@@ -299,9 +299,10 @@
         "preuveP12",
         "preuveP14",
         "preuveP15",
-        "preuveP16"
+        "preuveP16",
+        "ad86-b1706-0420"
       ],
-      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé.",
+      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé. Manuscrit de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : naissance le 19/04/1706, baptême le 20/04/1706 ; prénom François, fils de Charles Bouchaud et Marie Rouleau. Capture lue, fichier à importer.",
       "gen": 9,
       "living": false
     },
@@ -336,7 +337,8 @@
         "preuveP14",
         "preuveP15",
         "preuveP17",
-        "preuveP18"
+        "preuveP18",
+        "ad86-b1706-0420"
       ],
       "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17.",
       "gen": 10,
@@ -352,7 +354,8 @@
       "src": [
         "robert",
         "preuveP14",
-        "preuveP15"
+        "preuveP15",
+        "ad86-b1706-0420"
       ],
       "note": "",
       "gen": 10,
@@ -1819,28 +1822,36 @@
     {
       "child": "fr1706",
       "parent": "charles",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "robert",
         "preuveP14",
-        "preuveP15"
+        "preuveP15",
+        "ad86-b1706-0420"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Filiation nommée dans le baptême original ; capture lue, fichier à importer.",
+      "proofs": [
+        "B1706-0420"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "fr1706",
       "parent": "marier",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "robert",
         "preuveP14",
-        "preuveP15"
+        "preuveP15",
+        "ad86-b1706-0420"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Filiation nommée dans le baptême original ; capture lue, fichier à importer.",
+      "proofs": [
+        "B1706-0420"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "charles",
@@ -3009,11 +3020,15 @@
       "b": "marier",
       "date": "vers 1704",
       "place": "Curzay-sur-Vonne (présumé)",
-      "status": "hypothese",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-b1706-0420"
       ],
-      "proofs": []
+      "proofs": [
+        "B1706-0420"
+      ],
+      "note": "Marie est dite épouse de Charles dans le baptême ; date de mariage vers 1704 non démontrée."
     },
     {
       "a": "mic1640",
@@ -3768,6 +3783,16 @@
       ],
       "note": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, capture conservée.",
       "document_id": "T1832-JP"
+    },
+    {
+      "id": "ad86-b1706-0420",
+      "t": "François Bouchaud — acte de baptême du 20 avril 1706",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_b98551f9cbe5b0c7c188acf456d2ca06?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F5&vx=1447.55&vy=-486.657&vr=0&vz=7.15181",
+      "files": [],
+      "note": "Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.",
+      "document_id": "B1706-0420"
     }
   ],
   "events": [
@@ -3834,17 +3859,23 @@
       "proofs": []
     },
     {
-      "date": "1706-04-19",
+      "date": "1706-04-20",
       "t": "Baptême de François Bouchault",
-      "detail": "Sanxay, BMS 1706–1712 vue 4/65.",
+      "detail": "Né le 19 avril, baptisé le lendemain ; AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0",
       "persons": [
-        "fr1706"
+        "fr1706",
+        "charles",
+        "marier"
       ],
       "src": [
-        "robert"
+        "robert",
+        "ad86-b1706-0420"
       ],
-      "status": "collaboratif",
-      "proofs": []
+      "status": "corrobore",
+      "proofs": [
+        "B1706-0420"
+      ],
+      "documente_apres_import": true
     },
     {
       "date": "1789-03-01",
@@ -4601,9 +4632,15 @@
     {
       "person": "fr1706",
       "kind": "naissance",
-      "value": "Baptême 19 avril 1706",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "Naissance le 19 avril 1706 ; baptême le 20 avril 1706",
+      "status": "corrobore",
+      "proofs": [
+        "B1706-0420"
+      ],
+      "src": [
+        "ad86-b1706-0420"
+      ],
+      "documente_apres_import": true
     },
     {
       "person": "fr1706",

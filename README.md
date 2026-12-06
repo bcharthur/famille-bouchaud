@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **11 dossiers justificatifs (dont relevé notarial et table annuelle)**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **12 dossiers référencés (11 avec reproductions conservées)**. Les liens ne sont pas tous prouvés.
 
 [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -73,8 +73,8 @@ Les liens cliquables sont dans le tableau ci-dessous (le diagramme GitHub ne ser
 | Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903) | [T1832-JP](#piece-t1832-jp) · [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Radegonde Victoire ARTAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
 | Jean BOUCHAUD (vers 1779–1856) | [N1819-0215](#piece-n1819-0215) · [N1821-0115](#piece-n1821-0115) · [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | Jean BOUCHAUD : documenté — [acte de décès](#piece-d1856-21) · [contrat relevé](#piece-cm1809-14419)<br>Jeanne SAIVET : documenté — mêmes pièces |
 | Jean BOUCHAUD (vers 1742/1743–1815) | [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | François BOUCHAUD / BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)<br>Louise-Anne ROULEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean) |
-| François BOUCHAUD / BOUCHAULT (1706–1777) | — | Charles BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Marie ROULLEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
-| Charles BOUCHAULT (vers 1675–1751) | — | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
+| François BOUCHAUD / BOUCHAULT (1706–1777) | [Baptême 1706](#piece-b1706-0420) | Charles BOUCHAULT : corroboré — [Baptême 1706](#piece-b1706-0420)<br>Marie ROULLEAU : corroboré — [Baptême 1706](#piece-b1706-0420) |
+| Charles BOUCHAULT (vers 1675–1751) | [Baptême 1706](#piece-b1706-0420) | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
 | Michel BOUCHAULT (vers 1640–?) | — | Jacques BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Renée DELAISTRE : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
 | Jacques BOUCHAULT | — | Non établie |
 
@@ -94,12 +94,12 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
             - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) · pièces associées : [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
               - **Jean BOUCHAUD (vers 1742/1743–1815)** — lien avec l’enfant : documenté — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **François BOUCHAUD / BOUCHAULT (1706–1777)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
-                  - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                  - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : corroboré — [Baptême 1706](#piece-b1706-0420)
                     - **Michel BOUCHAULT (vers 1640–?)** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
                       - **Jacques BOUCHAULT** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
                       - **Renée DELAISTRE** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
                     - **Louise RAFFIN** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
-                  - **Marie ROULLEAU (1685–1756)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                  - **Marie ROULLEAU (1685–1756)** — lien avec l’enfant : corroboré — [Baptême 1706](#piece-b1706-0420)
                 - **Louise-Anne ROULEAU (1719–1766)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
               - **Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)** — lien avec l’enfant : documenté — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **Pierre SINVET** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
@@ -202,6 +202,18 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-b1706-0420"></a>
+
+### BOUCHAUD François, 19/04/1706 - 26/10/1777 (à confirmer) - Baptême
+
+AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0 · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_b98551f9cbe5b0c7c188acf456d2ca06?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F5&vx=1447.55&vy=-486.657&vr=0&vz=7.15181) · [Dossier](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20(%C3%A0%20confirmer)%20-%20Bapt%C3%AAme/README.md)
+
+- François est né le 19 avril 1706 et baptisé le lendemain, 20 avril 1706.
+- Fils de Charles Bouchaud et de Marie Rouleau, son épouse.
+- Parrain François Bouchault et marraine Anne Galand (graphies à confirmer).
+
+**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
 
 **[Ouvrir la bibliothèque classée par NOM Prénom, naissance, décès et type d'acte](preuves/README.md)** · [Catalogue JSON](preuves/catalogue.json)
 

@@ -125,5 +125,19 @@
     "commune": "Saint-Germier",
     "department": "79",
     "source": "preuveP10"
+  },
+  {
+    "person": "fr1706",
+    "kind": "bapteme",
+    "date": "1706-04-20",
+    "commune": "Sanxay",
+    "department": "86",
+    "register": "BMS 1706–1714",
+    "start": 1706,
+    "end": 1714,
+    "view": 5,
+    "views": 108,
+    "source": "ad86-b1706-0420",
+    "note": "Collection communale 4332 ; acte lu, naissance 19 avril et baptême 20 avril."
   }
 ]
