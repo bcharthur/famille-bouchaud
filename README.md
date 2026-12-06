@@ -197,15 +197,19 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 ## Justificatifs
 
-0 dossier(s) avec fichiers locaux catalogués, 5 à importer. Les liens vers les archives originales restent accessibles indépendamment de l’import. Ne pas confondre un matricule avec un acte de naissance, ni une résidence avec une propriété.
+18 reproductions sources conservées dans GitHub, réparties dans les cinq dossiers. Les PDF et copies annotées ne sont pas encore catalogués comme disponibles. Les liens vers les archives originales restent accessibles indépendamment de l’import. Ne pas confondre un matricule avec un acte de naissance, ni une résidence avec une propriété.
 
 <a id="piece-m1888-661"></a>
 
 ### M1888-661 — Ambroise Bouchaud (1868) — registre matricule
 
-**AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547** · Reproduction lue ; fichiers binaires à importer.
+**AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547** · Reproductions sources conservées dans GitHub.
 
-[Consulter l’archive originale](https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433)
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433) 
+
+[Image 1 — r_646_2_179.jpg](preuves/M1888-661/r_646_2_179.jpg) · [Image 2 — etat-civil.png](preuves/M1888-661/etat-civil.png) · [Image 3 — signalement.png](preuves/M1888-661/signalement.png) · [Image 4 — services.png](preuves/M1888-661/services.png)
+
+[![Reproduction — M1888-661](preuves/M1888-661/r_646_2_179.jpg)](preuves/M1888-661/r_646_2_179.jpg)
 
 Personnes associées : Ambroise BOUCHAUD, Jean-Pierre BOUCHAUD / BOUCHAULT, Françoise ALLARD.
 
@@ -219,9 +223,13 @@ Personnes associées : Ambroise BOUCHAUD, Jean-Pierre BOUCHAUD / BOUCHAULT, Fran
 
 ### M1923-936 — Ambroise Bouchaud (1903) — registre matricule
 
-**AD79 · Niort · R 759 · matricule 936 · vue 516/588** · Reproduction lue ; fichiers binaires à importer.
+**AD79 · Niort · R 759 · matricule 936 · vue 516/588** · Reproductions sources conservées dans GitHub.
 
-[Consulter l’archive originale](https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137)
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137) 
+
+[Image 1 — r_759_516.jpg](preuves/M1923-936/r_759_516.jpg) · [Image 2 — etat-civil.png](preuves/M1923-936/etat-civil.png) · [Image 3 — services.png](preuves/M1923-936/services.png) · [Image 4 — conseil-revision.png](preuves/M1923-936/conseil-revision.png) · [Image 5 — capture-page.png](preuves/M1923-936/capture-page.png)
+
+[![Reproduction — M1923-936](preuves/M1923-936/r_759_516.jpg)](preuves/M1923-936/r_759_516.jpg)
 
 Personnes associées : Ambroise BOUCHAUD, Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
 
@@ -235,9 +243,13 @@ Personnes associées : Ambroise BOUCHAUD, Ambroise BOUCHAUD, Germaine / Germanie
 
 ### S1903-73 — Jean-Pierre Bouchaud — déclaration de succession
 
-**AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73** · Reproduction lue ; fichiers binaires à importer.
+**AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73** · Reproductions sources conservées dans GitHub.
 
-[Consulter l’archive originale](https://www.geneanet.org/registres/view/1144007/103) · [Vue 104](https://www.geneanet.org/registres/view/1144007/104)
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1144007/103) · [Vue 104](https://www.geneanet.org/registres/view/1144007/104) 
+
+[Image 1 — 3_q_26_132_103.jpg](preuves/S1903-73/3_q_26_132_103.jpg) · [Image 2 — 3_q_26_132_104.jpg](preuves/S1903-73/3_q_26_132_104.jpg)
+
+[![Reproduction — S1903-73](preuves/S1903-73/3_q_26_132_103.jpg)](preuves/S1903-73/3_q_26_132_103.jpg)
 
 Personnes associées : Jean-Pierre BOUCHAUD / BOUCHAULT, Françoise ALLARD, François BOUCHAUD, Alexandrine Prudence BOUCHAUD, Alexandre BOUCHAUD, Ambroise BOUCHAUD, Théophile BOUCHAUD, Antonin BOUCHAUD, Céline BOUCHAUD.
 
@@ -252,9 +264,13 @@ Personnes associées : Jean-Pierre BOUCHAUD / BOUCHAULT, Françoise ALLARD, Fran
 
 ### S1944-384 — Ambroise Bouchaud (1868) — table des successions et absences
 
-**AD79 · Parthenay · 3 Q 19/482 · entrée 384** · Reproduction lue ; fichiers binaires à importer.
+**AD79 · Parthenay · 3 Q 19/482 · entrée 384** · Reproductions sources conservées dans GitHub.
 
-[Consulter l’archive originale](https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339)
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339) 
+
+[Image 1 — table-page.png](preuves/S1944-384/table-page.png) · [Image 2 — extrait-1.png](preuves/S1944-384/extrait-1.png) · [Image 3 — extrait-2.png](preuves/S1944-384/extrait-2.png)
+
+[![Reproduction — S1944-384](preuves/S1944-384/table-page.png)](preuves/S1944-384/table-page.png)
 
 Personnes associées : Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
 
@@ -267,9 +283,13 @@ Personnes associées : Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
 
 ### R1936-16 — Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche
 
-**AD79 · 6 M 233 · vue 16/19 · individus 884–900** · Reproduction lue ; fichiers binaires à importer.
+**AD79 · 6 M 233 · vue 16/19 · individus 884–900** · Reproductions sources conservées dans GitHub.
 
-[Consulter l’archive originale](https://www.geneanet.org/registres/view/1120447/16)
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1120447/16) 
+
+[Image 1 — 6_m_233_16.jpg](preuves/R1936-16/6_m_233_16.jpg) · [Image 2 — foyer-chauviere.png](preuves/R1936-16/foyer-chauviere.png) · [Image 3 — bois-pouvreau.png](preuves/R1936-16/bois-pouvreau.png) · [Image 4 — la-roche.png](preuves/R1936-16/la-roche.png)
+
+[![Reproduction — R1936-16](preuves/R1936-16/6_m_233_16.jpg)](preuves/R1936-16/6_m_233_16.jpg)
 
 Personnes associées : Ambroise BOUCHAUD, Marguerite Ernestine MANSON, Ambroise BOUCHAUD, Alexandre BOUCHAUD, Yvonne BOUCHAUD, Pierre BOUCHAUD, Marcel CHAUVIÈRE, Jacqueline CHAUVIÈRE, Monique CHAUVIÈRE, Paulette BOUCHAUD, Marcelle BOUCHAUD, Moïse BOUCHAUD, Marie BOUCHAUD.
 
