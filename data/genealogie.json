@@ -204,15 +204,18 @@
       "n": "Jean BOUCHAUD",
       "b": "vers 1779",
       "d": "1856-10-10",
-      "job": "",
+      "job": "Cultivateur",
       "place": "Ménigoute",
       "src": [
         "pcharge",
         "etienne",
         "preuveP09",
-        "preuveP10"
+        "preuveP10",
+        "deces1856-21",
+        "cm1809-14419",
+        "danrob3-jean1779"
       ],
-      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10).",
+      "note": "Participation aux guerres napoléoniennes inconnue. Nouvelle fiche etienne2 : naissance 26/10/1779 à Saint-Germier, laboureur, original à vérifier (P10). Acte n°21 : décès le 10/10/1856 à midi, 77 ans, naissance déclarée à Ménigoute ; Saint-Germier et 26/10/1779 restent à vérifier. Contrat du 14/10/1809 : relevé et cote obtenus, original non numérisé en ligne selon inventaire.",
       "gen": 7,
       "living": false
     },
@@ -227,7 +230,9 @@
         "pcharge",
         "etienne",
         "preuveP09",
-        "preuveP10"
+        "preuveP10",
+        "deces1856-21",
+        "cm1809-14419"
       ],
       "note": "",
       "gen": 7,
@@ -247,7 +252,9 @@
         "preuveP11",
         "preuveP12",
         "preuveP13",
-        "preuveP16"
+        "preuveP16",
+        "deces1856-21",
+        "cm1809-14419"
       ],
       "note": "A vécu pendant la Révolution selon dates de l’arbre. Relevé Krepla : baptême 12/02/1743 à Nesdes, parents François et Anne Louise Roulleau ; décès 22 septembre selon fiche, acte référencé au 23, ancienne date 21 : vérifier (P11–P13).",
       "gen": 8,
@@ -265,9 +272,11 @@
         "etienne",
         "preuveP10",
         "preuveP12",
-        "preuveP13"
+        "preuveP13",
+        "deces1856-21",
+        "cm1809-14419"
       ],
-      "note": "Aucun lien établi avec la branche maternelle actuelle.",
+      "note": "Aucun lien établi avec la branche maternelle actuelle. Relevé du contrat de 1809 : Jeanne SAIVET ; acte de décès du fils : Jeanne, graphie Seivet/Saivet à relire.",
       "gen": 8,
       "living": false
     },
@@ -722,7 +731,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "cm1809-14419"
       ],
       "note": "",
       "gen": 8,
@@ -736,7 +746,8 @@
       "job": "",
       "place": "",
       "src": [
-        "pcharge"
+        "pcharge",
+        "cm1809-14419"
       ],
       "note": "",
       "gen": 8,
@@ -1503,6 +1514,20 @@
       "note": "Petite-fille du chef du ménage Chabot n°244 à La Roche ; parents inconnus.",
       "gen": null,
       "living": null
+    },
+    {
+      "id": "pierre1812",
+      "n": "Pierre BOUCHAUD",
+      "b": "vers 1812",
+      "d": "",
+      "job": "Cultivateur",
+      "place": "Ménigoute",
+      "src": [
+        "deces1856-21"
+      ],
+      "note": "Déclarant du décès de Jean Bouchaud le 10/10/1856, âgé de 44 ans, dit fils du défunt. Mère non indiquée.",
+      "gen": null,
+      "living": false
     }
   ],
   "relations": [
@@ -1659,26 +1684,38 @@
     {
       "child": "jean1779",
       "parent": "jean1742",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "etienne",
-        "preuveP10"
+        "preuveP10",
+        "deces1856-21",
+        "cm1809-14419"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Fichier de l'acte à importer.",
+      "proofs": [
+        "D1856-21",
+        "CM1809-14419"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jean1779",
       "parent": "sinvet",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "etienne",
-        "preuveP10"
+        "preuveP10",
+        "deces1856-21",
+        "cm1809-14419"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Filiation explicitement déclarée dans l'acte de décès n°21, capture lue ; concorde avec le relevé notarial du 14/10/1809. Dates des parents non prouvées. Fichier de l'acte à importer.",
+      "proofs": [
+        "D1856-21",
+        "CM1809-14419"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jean1742",
@@ -2703,6 +2740,19 @@
       ],
       "note": "Fille ou fils du chef du ménage selon la colonne situation du recensement de 1936 ; acte civil à obtenir.",
       "documente_apres_import": true
+    },
+    {
+      "child": "pierre1812",
+      "parent": "jean1779",
+      "status": "corrobore",
+      "src": [
+        "deces1856-21"
+      ],
+      "note": "Acte de décès du père : déclarant dit fils, 44 ans. Mère non établie.",
+      "proofs": [
+        "D1856-21"
+      ],
+      "documente_apres_import": true
     }
   ],
   "unions": [
@@ -2774,11 +2824,17 @@
       "b": "artault",
       "date": "1809-11-07",
       "place": "Ménigoute",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "pcharge"
+        "pcharge",
+        "deces1856-21",
+        "cm1809-14419"
       ],
-      "proofs": []
+      "proofs": [
+        "D1856-21",
+        "CM1809-14419"
+      ],
+      "note": "Couple confirmé par décès et relevé du contrat ; célébration le 07/11/1809 à vérifier sur acte civil."
     },
     {
       "a": "jean1742",
@@ -3446,6 +3502,35 @@
       "files": [],
       "note": "Le statut patron démontre une activité indépendante, pas un titre de propriété. Les parents d'Yvonne, Pierre et Marie ne sont pas explicitement donnés. Les filles et fils sont désignés par rapport au chef du ménage ; la maternité reste à vérifier. Les prénoms et toponymes difficiles sont signalés dans le rapport. Aucun rapprochement Moïse/Michel.",
       "document_id": "R1936-16"
+    },
+    {
+      "id": "deces1856-21",
+      "t": "Jean Bouchaud (vers 1779) — acte de décès n°21",
+      "type": "reproduction de l'acte lue ; fichier à importer",
+      "ref": "AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27",
+      "files": [],
+      "note": "Capture de l'acte lue le 06/12/2026 ; fichier image à importer dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
+      "document_id": "D1856-21"
+    },
+    {
+      "id": "cm1809-14419",
+      "t": "Jean Bouchault × Radégonde Victoire Artault — contrat de mariage (relevé)",
+      "type": "relevé notarial",
+      "ref": "AD79 · 3 E 14419 · Ménigoute · Pierre Joseph Pélisson (père) · 14/10/1809 · relevé n°250755",
+      "url": "https://www.relevesdu79.fr/php/affiactp.php?ctr=250755",
+      "files": [],
+      "note": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures à importer séparément.",
+      "document_id": "CM1809-14419"
+    },
+    {
+      "id": "danrob3-jean1779",
+      "t": "Arbre danrob3 — Jean Bouchaud (1779–1856)",
+      "type": "collaboratif",
+      "ref": "AD79 Ménigoute D 1853–1872 vue 27/178 (référence vérifiée sur la capture)",
+      "url": "https://gw.geneanet.org/danrob3?lang=fr&n=bouchaud&p=jean&type=fiche",
+      "files": [],
+      "note": "Décès donné le 9/10/1856, contredit par acte n°21 (10/10). Naissance vers 1779 à Ménigoute. Deux filles déclarées Marie Anne (1819–1901) et Marie (1828–1887), à vérifier."
     }
   ],
   "events": [
@@ -3757,6 +3842,46 @@
         "R1936-16"
       ],
       "status": "corrobore",
+      "documente_apres_import": true
+    },
+    {
+      "date": "1809-10-14",
+      "t": "Contrat de mariage Jean Bouchault × Radegonde Victoire Artault",
+      "detail": "Relevé du contrat, notaire Pélisson, cote 3 E 14419 ; original à commander.",
+      "persons": [
+        "jean1779",
+        "jean1742",
+        "sinvet",
+        "artault",
+        "artault1762",
+        "bouet"
+      ],
+      "src": [
+        "cm1809-14419"
+      ],
+      "status": "collaboratif",
+      "proofs": [
+        "CM1809-14419"
+      ]
+    },
+    {
+      "date": "1856-10-10",
+      "t": "Décès de Jean Bouchaud",
+      "detail": "Acte n°21, décès à midi, 77 ans, cultivateur, né à Ménigoute selon l'acte. Parents, épouse et fils déclarant nommés.",
+      "persons": [
+        "jean1779",
+        "jean1742",
+        "sinvet",
+        "artault",
+        "pierre1812"
+      ],
+      "src": [
+        "deces1856-21"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "D1856-21"
+      ],
       "documente_apres_import": true
     }
   ],
@@ -4506,6 +4631,32 @@
       ],
       "note": "Chef de ménage distinct du ménage Chabot 244. Année et commune de naissance concordantes.",
       "documente_apres_import": true
+    },
+    {
+      "person": "jean1779",
+      "kind": "deces",
+      "value": "10 octobre 1856 à midi, Ménigoute",
+      "status": "corrobore",
+      "proofs": [
+        "D1856-21"
+      ],
+      "src": [
+        "deces1856-21"
+      ],
+      "note": "Acte original lu sur capture, fichier à importer."
+    },
+    {
+      "person": "jean1779",
+      "kind": "lieu_naissance",
+      "value": "Ménigoute selon acte de décès ; Saint-Germier selon relevé de baptême à vérifier",
+      "status": "corrobore",
+      "proofs": [
+        "D1856-21"
+      ],
+      "src": [
+        "deces1856-21",
+        "preuveP10"
+      ]
     }
   ]
 }

@@ -197,5 +197,67 @@
     "local": false,
     "status": "a_importer",
     "finalStatus": "original"
+  },
+  {
+    "id": "D1856-21",
+    "title": "Jean Bouchaud (vers 1779) — acte de décès n°21",
+    "type": "état civil — décès",
+    "ref": "AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961",
+    "date": "1856-10-10",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27",
+    "persons": [
+      "jean1779",
+      "jean1742",
+      "sinvet",
+      "artault",
+      "pierre1812"
+    ],
+    "facts": [
+      "Décès le 10 octobre 1856 à midi, déclaré à quatre heures du soir ; âgé de 77 ans, cultivateur, né à Ménigoute selon l'acte.",
+      "Époux de Radegonde Victoire Artault ; fils de feu Jean et de Jeanne (graphie Seivet/Saivet à confirmer).",
+      "Pierre Bouchaud, cultivateur âgé de 44 ans, est déclaré fils du défunt ; un second déclarant de 32 ans est désigné gendre (nom à confirmer)."
+    ],
+    "limit": "Capture de l'acte lue le 06/12/2026 ; fichier image à importer dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
+    "images": [
+      {
+        "path": "D1856-21/acte-deces.png"
+      }
+    ],
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
+    "id": "CM1809-14419",
+    "title": "Jean Bouchault × Radégonde Victoire Artault — contrat de mariage (relevé)",
+    "type": "notaire — relevé",
+    "ref": "AD79 · 3 E 14419 · Ménigoute · Pierre Joseph Pélisson (père) · 14/10/1809 · relevé n°250755",
+    "date": "1809-10-14",
+    "url": "https://www.relevesdu79.fr/php/affiactp.php?ctr=250755",
+    "persons": [
+      "jean1779",
+      "jean1742",
+      "sinvet",
+      "artault",
+      "artault1762",
+      "bouet"
+    ],
+    "facts": [
+      "Jean Bouchault, père Jean, mère Jeanne SAIVET.",
+      "Radégonde Victoire ARTAULT, père Jean, mère Louise BOUET.",
+      "Notice d'inventaire retrouvée : minutes de 1809, cote 3 E 14419, sans vues affichées ; commande de numérisation proposée."
+    ],
+    "limit": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures à importer séparément.",
+    "images": [
+      {
+        "path": "CM1809-14419/releve.png"
+      },
+      {
+        "path": "CM1809-14419/inventaire.png"
+      }
+    ],
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "partiel"
   }
 ]

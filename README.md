@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **100 personnes**, **105 filiations déclarées**, **19 unions**, **5 dossiers justificatifs**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **101 personnes**, **106 filiations déclarées**, **19 unions**, **5 dossiers justificatifs et 2 nouvelles références**. Les liens ne sont pas tous prouvés.
 
 [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -45,8 +45,8 @@ flowchart TD
     allard ==> amb1868
     jean1779 --> jp1832
     artault --> jp1832
-    jean1742 --> jean1779
-    sinvet --> jean1779
+    jean1742 ==> jean1779
+    sinvet ==> jean1779
     fr1706 --> jean1742
     rouleau --> jean1742
     charles --> fr1706
@@ -57,7 +57,7 @@ flowchart TD
     delaistre -.-> mic1640
     classDef evidence fill:#e1f3e8,stroke:#278057,color:#163d2b
     classDef uncertain fill:#fff3d8,stroke:#bd8a33,color:#52390e
-    class jp1832,amb1868,amb1903,allard,bigot,marguerite evidence
+    class jp1832,amb1868,amb1903,allard,bigot,marguerite,jean1779,jean1742,sinvet,artault evidence
     class jacques,mic1640,delaistre,raffin uncertain
 ```
 
@@ -71,8 +71,8 @@ Les liens cliquables sont dans le tableau ci-dessous (le diagramme GitHub ne ser
 | Ambroise BOUCHAUD (1903–1977) | [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) | Ambroise BOUCHAUD : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)<br>Germaine / Germanie Angèle BIGOT : corroboré — [M1923-936](#piece-m1923-936) |
 | Ambroise BOUCHAUD (1868–1944) | [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16) | Jean-Pierre BOUCHAUD / BOUCHAULT : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)<br>Françoise ALLARD : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) |
 | Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903) | [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Radegonde Victoire ARTAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
-| Jean BOUCHAUD (vers 1779–1856) | — | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Jeanne SINVET / SAINVET / CESVET : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
-| Jean BOUCHAUD (vers 1742/1743–1815) | — | François BOUCHAUD / BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)<br>Louise-Anne ROULEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean) |
+| Jean BOUCHAUD (vers 1779–1856) | [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | Jean BOUCHAUD : corroboré — [acte de décès](#piece-d1856-21) · [contrat relevé](#piece-cm1809-14419)<br>Jeanne SAIVET : corroboré — mêmes pièces |
+| Jean BOUCHAUD (vers 1742/1743–1815) | [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | François BOUCHAUD / BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)<br>Louise-Anne ROULEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean) |
 | François BOUCHAUD / BOUCHAULT (1706–1777) | — | Charles BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Marie ROULLEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
 | Charles BOUCHAULT (vers 1675–1751) | — | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
 | Michel BOUCHAULT (vers 1640–?) | — | Jacques BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Renée DELAISTRE : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
@@ -91,8 +91,8 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
       - **Ambroise BOUCHAUD (1903–1977)** — lien avec l’enfant : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · pièces associées : [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)
         - **Ambroise BOUCHAUD (1868–1944)** — lien avec l’enfant : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) · pièces associées : [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16)
           - **Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903)** — lien avec l’enfant : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) · pièces associées : [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)
-            - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
-              - **Jean BOUCHAUD (vers 1742/1743–1815)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+            - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) · pièces associées : [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
+              - **Jean BOUCHAUD (vers 1742/1743–1815)** — lien avec l’enfant : corroboré — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **François BOUCHAUD / BOUCHAULT (1706–1777)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
                   - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
                     - **Michel BOUCHAULT (vers 1640–?)** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
@@ -101,7 +101,7 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
                     - **Louise RAFFIN** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
                   - **Marie ROULLEAU (1685–1756)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
                 - **Louise-Anne ROULEAU (1719–1766)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
-              - **Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+              - **Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)** — lien avec l’enfant : corroboré — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419)
                 - **Pierre SINVET** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
                 - **Marie-A. SUIRE** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
             - **Radegonde Victoire ARTAULT (1789–1862)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
@@ -195,9 +195,29 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Moïse BOUCHAUD (1933–?) | Ambroise BOUCHAUD (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
 | Marie BOUCHAUD (1927–?) | Non établis | — | [R1936-16](#piece-r1936-16) |
 
+| Pierre BOUCHAUD (vers 1812) | Jean BOUCHAUD (corroboré — [D1856-21](#piece-d1856-21)) | — | [D1856-21](#piece-d1856-21) |
+
 ## Justificatifs
 
-18 reproductions sources conservées dans GitHub, réparties dans les cinq dossiers. Les PDF et copies annotées ne sont pas encore catalogués comme disponibles. Les liens vers les archives originales restent accessibles indépendamment de l’import. Ne pas confondre un matricule avec un acte de naissance, ni une résidence avec une propriété.
+<a id="piece-d1856-21"></a>
+
+### D1856-21 — Jean Bouchaud — décès
+
+**AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961**. [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27) · [Transcription et rapport](recherches/2026-12-06-jean-bouchaud.md). Capture lue, fichier à importer.
+
+- Décès le 10 octobre 1856 à midi ; cultivateur, 77 ans, né à Ménigoute selon l'acte.
+- Époux de Radegonde Victoire Artault, fils de feu Jean et de Jeanne (Seivet/Saivet, graphie à confirmer).
+- Pierre Bouchaud, 44 ans, cultivateur, déclarant et fils du défunt ; gendre également mentionné, nom à confirmer.
+- **Limite :** ne nomme pas Jean-Pierre. La naissance précise reste à vérifier.
+
+<a id="piece-cm1809-14419"></a>
+
+### CM1809-14419 — Contrat de mariage (relevé)
+
+**AD79 · 3 E 14419 · Pierre Joseph Pélisson père · Ménigoute · 14 octobre 1809**. [Relevé](https://www.relevesdu79.fr/php/affiactp.php?ctr=250755) · [Rapport](recherches/2026-12-06-jean-bouchaud.md). Parents du mari : Jean et Jeanne Saivet ; parents de l'épouse : Jean et Louise Bouet. Manuscrit non obtenu ; inventaire sans vues, numérisation à commander.
+
+
+18 reproductions sources conservées dans GitHub, réparties dans les cinq dossiers antérieurs. Les nouvelles captures sont à importer. Les PDF et copies annotées ne sont pas encore catalogués comme disponibles. Les liens vers les archives originales restent accessibles indépendamment de l’import. Ne pas confondre un matricule avec un acte de naissance, ni une résidence avec une propriété.
 
 <a id="piece-m1888-661"></a>
 
@@ -310,7 +330,7 @@ Personnes associées : Ambroise BOUCHAUD, Marguerite Ernestine MANSON, Ambroise 
 | Ambroise BOUCHAUD × Marguerite Ernestine MANSON | 1926-10-29 | corroboré — [R1936-16](#piece-r1936-16) — Couple confirmé par le recensement de 1936 ; date exacte du mariage à vérifier par acte. |
 | Ambroise BOUCHAUD × Germaine / Germanie Angèle BIGOT | 1902-04-15 | corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
 | Jean-Pierre BOUCHAUD / BOUCHAULT × Françoise ALLARD | 1859-05-17 | corroboré — [S1903-73](#piece-s1903-73) — Union et mois de mai 1859 explicitement mentionnés ; jour 17 issu d'un relevé, acte de mariage à obtenir. |
-| Jean BOUCHAUD × Radegonde Victoire ARTAULT | 1809-11-07 | collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
+| Jean BOUCHAUD × Radegonde Victoire ARTAULT | 1809-11-07 | corroboré — [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) ; célébration civile à vérifier |
 | Jean BOUCHAUD × Jeanne SINVET / SAINVET / CESVET | 1774-11-15 | collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
 | François BOUCHAUD / BOUCHAULT × Louise-Anne ROULEAU | 1738-09-30 | collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
 | Charles BOUCHAULT × Marie ROULLEAU | vers 1704 | hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
