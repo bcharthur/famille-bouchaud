@@ -12,7 +12,7 @@ Mention marginale : Charles Bouchaud. Signature : [Roudet ?], curé de Sanxay.
 - Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
 - Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).
 
-**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
+**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
 
 ## Recherche suivante
 

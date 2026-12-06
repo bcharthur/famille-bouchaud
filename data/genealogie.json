@@ -341,7 +341,7 @@
         "ad86-b1706-0420",
         "ad86-s1751-0511"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, fichier à importer. Identité avec le père de François à recouper ; ni parents ni épouse nommés.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, capture conservée dans le dépôt. Identité avec le père de François à recouper ; ni parents ni épouse nommés.",
       "gen": 10,
       "living": false
     },
@@ -3810,11 +3810,13 @@
     {
       "id": "ad86-s1751-0511",
       "t": "Charles Bouchaud — décès et sépulture du 11 mai 1751",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103",
       "url": "",
-      "files": [],
-      "note": "Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.",
+      "files": [
+        "preuves/BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture.png"
+      ],
+      "note": "Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.",
       "document_id": "S1751-0511"
     }
   ],

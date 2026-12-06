@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **13 dossiers référencés, dont 12 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **13 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -207,13 +207,16 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 ### BOUCHAUD Charles, vers 1675 - 11/05/1751 - Sépulture
 
+[Image originale](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture.png) · [Image annotée](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/annote.png) · [PDF](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf)
+
+
 AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103 · [Dossier](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/README.md)
 
 - Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière.
 - Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
 - Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).
 
-**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
+**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
 
 <a id="piece-b1706-0420"></a>
 
@@ -236,7 +239,7 @@ AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · 
 
 **[Ouvrir la bibliothèque classée par NOM Prénom, naissance, décès et type d'acte](preuves/README.md)** · [Catalogue JSON](preuves/catalogue.json)
 
-Les dates incertaines sont indiquées. 27 images sources, 2 annotations et 7 PDF disponibles ; les cinq dossiers anciens restent consultables en images. L'index nominatif retrouve également les personnes associées.
+Les dates incertaines sont indiquées. 28 images sources, 3 annotations et 8 PDF disponibles ; les cinq dossiers anciens restent consultables en images. L'index nominatif retrouve également les personnes associées.
 
 <a id="piece-m1923-936"></a>
 
