@@ -21,6 +21,25 @@ def request(session,path,**kwargs):
     if r.status_code!=200:raise RuntimeError('Ollama local HTTP '+str(r.status_code))
     return r.json()
 
+def literal_image(session,raw):
+    """Structured attempt then bounded plain-text fallback, never repair truncation."""
+    image=base64.b64encode(raw).decode('ascii')
+    schema={'type':'object','properties':{'texte':{'type':'string'}},'required':['texte'],'additionalProperties':False}
+    common={'model':MODEL,'stream':False,'options':{'temperature':0,'num_predict':4096}}
+    response=request(session,'/api/chat',json={**common,'format':schema,'messages':[{'role':'user','content':PROMPT,'images':[image]}]})
+    try:
+        if response.get('done_reason')=='length':raise ValueError('Transcription tronquée')
+        text=json.loads(response['message']['content'])['texte']
+        if not isinstance(text,str) or not text.strip() or len(text)>20000:raise ValueError('Transcription invalide')
+        return text
+    except (ValueError,KeyError,TypeError):
+        plain=PROMPT.split('Réponds en JSON')[0]+'Réponds uniquement par la transcription littérale en texte brut.'
+        response=request(session,'/api/chat',json={**common,'messages':[{'role':'user','content':plain,'images':[image]}]})
+        text=response['message']['content']
+        if response.get('done_reason')=='length' or not isinstance(text,str) or not text.strip() or len(text)>20000:
+            raise ValueError('Transcription brute tronquée ou invalide')
+        return text
+
 def image_bytes(image):
     image=ImageOps.exif_transpose(image).convert('RGB')
     image.thumbnail((2200,2200))

@@ -155,11 +155,18 @@ def search_web(query,key):
     return [{'url':clean_url(x['url']),'title':str(x.get('title',''))[:500],
              'excerpt':str(x.get('content',''))[:1500]} for x in data.get('results',[]) if public_url(x.get('url',''))]
 
+def secondary_document(hit):
+    """Known editorial publications are context, not a register or original act."""
+    path=urlparse(hit.get('url','')).path.lower()
+    title=norm(hit.get('title',''))
+    return bool(re.search(r'/revues?/|/bulletins?/|/magazines?/',path)
+        or re.search(r'\b(assemblee generale|bulletin municipal|revue genealogique)\b',title))
+
 def rank(hit,c):
     """Aucun point pour le seul patronyme. Un registre non indexé peut être pertinent."""
     t=norm(hit.get('title','')+' '+hit.get('excerpt',''));title=norm(hit.get('title',''))
     place=norm(c['commune']);y=c['year']
-    if domain_is(hit['url'],COMMERCIAL_DOMAINS):return 0
+    if domain_is(hit['url'],COMMERCIAL_DOMAINS) or secondary_document(hit):return 0
     catalog=allowed(hit['url'])
     restricted=domain_is(hit['url'],{'geneanet.org','filae.com','familysearch.org'})
     if not (catalog or restricted):return 0
@@ -175,7 +182,9 @@ def rank(hit,c):
     if not ((has_place and (date_ok or catalog or archival)) or (named and date_ok)):return 0
     if not archival and not (restricted and named and date_ok):return 0
     score=3*has_place+3*date_ok+4*named+2*bool(re.search(RECORD,title))
-    if Path(urlparse(hit['url']).path).suffix.lower() in BIN:score+=3
+    if Path(urlparse(hit['url']).path).suffix.lower() in BIN:
+        if not (date_ok and (has_place or named)):return 0
+        score+=3
     if catalog:score+=4
     if restricted and not archival:score-=1
     return score
@@ -272,11 +281,24 @@ class Fetcher:
     def check_robots(self,url):
         p=urlparse(url);host=p.hostname
         if host not in self.robots:
-            raw,ct,final,status=self.raw('https://'+host+'/robots.txt')
-            if status==404:lines=['User-agent: *','Disallow:']
-            elif status==200 and raw is not None and 'html' not in ct.lower():lines=raw.decode('utf-8','replace').splitlines()
-            else:raise PermissionError('robots.txt non vérifiable')
-            rp=urllib.robotparser.RobotFileParser();rp.parse(lines);self.robots[host]=rp
+            robots_url='https://'+host+'/robots.txt'
+            try:
+                for _ in range(5):
+                    raw,ct,final,status=self.raw(robots_url)
+                    if raw is not None:break
+                    if not allowed(final):raise PermissionError('Redirection robots.txt non autorisée')
+                    robots_url=final
+                else:raise PermissionError('Trop de redirections robots.txt')
+                if status==404:lines=['User-agent: *','Disallow:']
+                elif status==200 and raw is not None and 'html' not in ct.lower() and not raw.lstrip().startswith(b'<'):
+                    lines=raw.decode('utf-8-sig','replace').splitlines()
+                    if raw.strip() and not any(re.match(r'^\s*user-agent\s*:',line,re.I) for line in lines):
+                        raise PermissionError('robots.txt sans directives vérifiables')
+                else:raise PermissionError('robots.txt non vérifiable : HTTP '+str(status))
+                rp=urllib.robotparser.RobotFileParser();rp.parse(lines);self.robots[host]=rp
+            except (PermissionError,requests.RequestException,ValueError) as e:
+                self.robots[host]=str(e)
+        if isinstance(self.robots[host],str):raise PermissionError(self.robots[host])
         if not self.robots[host].can_fetch(self.session.headers['User-Agent'],url):raise PermissionError('robots.txt refuse cette ressource')
     def fetch_location_data(self):
         # data.gouv.fr documents /api/1/datasets/r/{rid} as a file download API
@@ -326,7 +348,8 @@ def links_from_html(raw,url,c):
         hit={'url':u,'title':label or 'Lien documentaire','excerpt':context}
         # A link inherits the register context, not arbitrary unrelated image tags.
         if (binary or manifest) and (a.has_attr('download') or re.search(r'telecharg|pdf|registre|acte|fac.simile',norm(label+' '+p.path))) and rank({'url':url,'title':soup.title.get_text(' ',strip=True) if soup.title else '', 'excerpt':context},c):
-            hit['excerpt']+=' '+c['commune']+' '+str(c['year'])+' registre'
+            # Do not inject a target date or place into source metadata.
+            hit['excerpt']+=' '+(soup.title.get_text(' ',strip=True) if soup.title else '')
         score=rank(hit,c)
         # A specific register in the official locality catalogue can have the commune
         # only in its enclosing catalogue, not in every link. Never inherit a date.
@@ -386,16 +409,23 @@ def read_page(root,asset,page,use_vision):
     if sha(path.read_bytes())!=asset['sha256']:raise ValueError('Empreinte modifiée')
     units,errors=extract(path,max_pages=1,selected_pages=[page],timeout=60)
     data={'units':units,'errors':errors,'vision_attempted':False}
-    if use_vision:
+    native=any(u.get('method')=='pdf_text' and len(re.findall(r'\w',u.get('text','')))>=200 for u in units)
+    if use_vision and native:
+        data['vision_attempted']=True
+        data['vision_status']='texte_natif_suffisant'
+    elif use_vision:
         try:
+            from .vision import literal_image
             with requests.Session() as s:
                 s.trust_env=False
                 for _,raw in views(path,[page]):
-                    resp=local_request(s,'/api/chat',json={'model':MODEL,'stream':False,'format':'json','options':{'temperature':0,'num_predict':3000},'messages':[{'role':'user','content':PROMPT,'images':[base64.b64encode(raw).decode()]}]})
-                    t=json.loads(resp['message']['content'])['texte']
-                    if isinstance(t,str) and t.strip():data['units'].append(unit(page,t[:20000],'vision_locale'))
+                    t=literal_image(s,raw)
+                    data['units'].append(unit(page,t,'vision_locale'))
                     data['vision_attempted']=True
-        except Exception as e:data['errors'].append('Vision : '+str(e))
+                    data['vision_status']='transcription_non_verifiee'
+        except Exception as e:
+            data['vision_status']='echec'
+            data['errors'].append('Vision : '+str(e))
     write_json(cache,data)
     return data
 
@@ -449,7 +479,7 @@ def archive_references(text):
 def report(root,state):
     base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
     counts={'recherches':len(state['queries']),'notices':len(state['notices']),
-      'nouveaux_pdf_images':len(state['assets']),'pieces_avec_candidat':len({m['sha256'] for m in state['matches'].values()}),
+      'nouveaux_pdf_images':len(state['assets']),'documents_contexte':sum(a.get('kind')=='contexte' for a in state['assets'].values()),'pages_en_echec':len(state.get('page_failures',{})),'pieces_avec_candidat':len({m['sha256'] for m in state['matches'].values()}),
       'resultats_web_bruts':sum(len(v['results']) for v in state.get('search_audit',{}).values()),
       'resultats_ecartes':sum(x['score']==0 for v in state.get('search_audit',{}).values() for x in v['results']),
       'liens_bloques':sum(t['status']=='blocked' for t in state['links'].values()),
@@ -485,13 +515,14 @@ def enqueue(state,hit,c,depth):
         state['links'][ident]={**hit,'claim':c['id'],'depth':depth,'status':'pending','next_page':1}
     return ident
 
-def campaign(root,rounds,budget,offline,vision,retry_blocked):
+def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target=None):
     base=root/'preuves/investigation';base.mkdir(parents=True,exist_ok=True)
     sp=base/'state.json'
     state=read_json(sp,{'queries':{},'links':{},'assets':{},'matches':{},'notices':{},'errors':[],'monthly':{}})
     state.setdefault('indices',{});state.setdefault('readings',{})
     state.setdefault('search_audit',{});state.setdefault('catalogue_hints',{})
     state.setdefault('parent_hypotheses',{});state.setdefault('extra_queries',{});state.setdefault('url_assets',{});state.setdefault('old_duplicates',[])
+    state.setdefault('page_failures',{});state.setdefault('campaigns',[])
     tree=read_json(root/'data/genealogie.json');old_report=read_json(root/'preuves/moteur/resultats.json',{}) or {}
     cs=targets(tree,old_report)
     hints=read_json(root/'config/investigation-hints.json',{}) or {}
@@ -506,6 +537,9 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     for h in state['parent_hypotheses'].values():
         c=h.get('target')
         if c and c['id'] not in by:cs.append(c);by[c['id']]=c
+    if target:
+        if target not in by:raise ValueError('Cible historique inconnue : '+target)
+        cs=[by[target]];by={target:by[target]}
     people={p['id']:p for p in tree['people']}
     parents={}
     for rel in tree.get('relations',[]):parents.setdefault(rel['child'],[]).append(people[rel['parent']]['n'])
@@ -514,8 +548,19 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     key=os.environ.get('TAVILY_API_KEY','').strip()
     if not offline and not key:raise ValueError('TAVILY_API_KEY absent : moteur de recherche web non connecté. Aucun faux résultat généré.')
     hashes=prior_hashes(root);fetcher=Fetcher()
-    month=now()[:7];api_count=0;page_budget=32
+    month=now()[:7];api_count=0;page_budget=max_pages
+    before_counts=report(root,state);started=now()
+    for a in state['assets'].values():
+        if secondary_document(a):a['kind']='contexte'
+    for t in state['links'].values():
+        a=state['assets'].get(t.get('asset'),{})
+        if secondary_document(t) or a.get('kind')=='contexte':t['status']='contexte_non_prioritaire'
     if retry_blocked:
+        for t in state['links'].values():
+            if t.get('claim') not in by or t.get('status')=='contexte_non_prioritaire':continue
+            failed=[f['page'] for f in state['page_failures'].values() if f['asset']==t.get('asset')]
+            if failed:
+                t['next_page']=min(t.get('next_page',1),min(failed));t['status']='pending'
         state['queries']={k:v for k,v in state['queries'].items() if v.get('status')=='done'}
         for t in state['links'].values():
             if t['status']=='blocked':t['status']='pending'
@@ -553,7 +598,8 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
     def process(t):
         nonlocal page_budget
         c=by.get(t['claim'])
-        if not c:t['status']='obsolete';return
+        if not c:return
+        if secondary_document(t):t['status']='contexte_non_prioritaire';return
         if t['url'] in state['old_duplicates']:
             t['status']='doublon_ancien';return
         if not t.get('asset') and t['url'] in state['url_assets']:
@@ -594,13 +640,24 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
                     for h in hits:enqueue(state,h,c,t['depth']+1)
                 t['status']='notice_suivie' if hits else 'notice_sans_document'
                 return
+        if secondary_document(a):
+            a['kind']='contexte';t['status']='contexte_non_prioritaire';return
         while t['next_page']<=a['pages'] and page_budget>0:
             page=t['next_page'];rid=a['sha256']+':'+str(page)+':'+str(vision)
-            if rid not in state['readings']:
+            cached=read_json(root/'preuves/investigation/lectures'/(a['id']+'-'+str(page)+'.json'),{}) or {}
+            needs_read=not cached.get('units') or (vision and not cached.get('vision_attempted'))
+            if needs_read:
                 page_budget-=1
                 print('Lire uniquement nouvelle pièce',a['id'],'page',page,'/',a['pages'],flush=True)
             data=read_page(root,a,page,vision)
-            state['readings'][rid]=True
+            usable=any(u.get('text','').strip() for u in data['units'])
+            complete=usable and (not vision or data.get('vision_attempted'))
+            if complete:
+                state['readings'][rid]=True
+                state['page_failures'].pop(rid,None)
+            else:
+                state['readings'].pop(rid,None)
+                state['page_failures'][rid]={'asset':a['sha256'],'page':page,'errors':data['errors'],'at':now()}
             for err in data['errors']:error(a['path'],err)
             for u in data['units']:
                 if not c['id'].startswith('piste:') and (u['method']!='ocr' or (u.get('confidence') or 0)>=65):
@@ -678,7 +735,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
                     # Do not burn the remaining search quota after a provider failure.
                     budget=api_count
                 persist();progressed=True
-        pending=sorted((t for t in state['links'].values() if t['status']=='pending' and (not offline or t.get('asset'))),key=lambda t:(not bool(t.get('asset')),-t.get('score',0)))
+        pending=sorted((t for t in state['links'].values() if t['claim'] in by and t['status']=='pending' and (not offline or t.get('asset'))),key=lambda t:(t.get('next_page',1),-t.get('score',0)))
         for t in pending[:6]:
             if fetcher.calls>=120 or page_budget<=0:break
             try:process(t)
@@ -687,6 +744,10 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
             persist();progressed=True
         if not progressed or page_budget<=0 or fetcher.calls>=120:break
     counts=report(root,state)
+    delta={k:counts[k]-before_counts.get(k,0) for k in counts}
+    state['campaigns'].append({'started':started,'ended':now(),'api_calls':api_count,'page_budget_used':max_pages-page_budget,'delta':delta,'target':target,'offline':offline})
+    write_json(sp,state);report(root,state)
+    print('Delta de cette campagne :',json.dumps(delta,ensure_ascii=False),flush=True)
     print(json.dumps(counts,ensure_ascii=False,indent=2))
     if not counts['nouveaux_pdf_images']:
         print('BILAN : aucune pièce nouvelle téléchargée. Consulter les résultats bruts et les blocages.',flush=True)
@@ -696,11 +757,11 @@ def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',default='.')
     p.add_argument('--rounds',type=int,default=20);p.add_argument('--budget',type=int,default=24)
     p.add_argument('--offline',action='store_true');p.add_argument('--vision',action='store_true')
-    p.add_argument('--retry-blocked',action='store_true');a=p.parse_args(argv)
-    if not 1<=a.rounds<=30 or not 1<=a.budget<=120:p.error('Budget hors limites')
+    p.add_argument('--retry-blocked',action='store_true');p.add_argument('--max-pages',type=int,default=64);p.add_argument('--target',help='Identifiant exact d’une assertion historique');a=p.parse_args(argv)
+    if not 1<=a.rounds<=30 or not 1<=a.budget<=120 or not 1<=a.max_pages<=300:p.error('Budget hors limites')
     root=Path(a.root).resolve()
     try:
-        with campaign_lock(root):campaign(root,a.rounds,a.budget,a.offline,a.vision,a.retry_blocked)
+        with campaign_lock(root):campaign(root,a.rounds,a.budget,a.offline,a.vision,a.retry_blocked,a.max_pages,a.target)
     except (ValueError,BlockingIOError) as e:p.error(str(e))
     return 0
 if __name__=='__main__':raise SystemExit(main())
