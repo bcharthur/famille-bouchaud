@@ -2,7 +2,7 @@
 
 [Retour à l'arbre](../README.md) · [Catalogue JSON](catalogue.json)
 
-**20 dossiers référencés, dont 19 avec fichiers.**
+**20 dossiers, 42 reproductions, 12 annotations et 15 PDF principaux de consultation.**
 
 Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dans les dossiers pour Windows, en barres obliques dans l'index. Dates présumées, approximatives ou inconnues signalées. Les dates de l'arbre ne sont pas toutes attestées par chaque pièce. Identifiants historiques conservés dans le catalogue et les ancres. Un document est conservé une seule fois sous sa personne principale ; l'index le rattache aussi aux autres personnes associées. Les noms et les octets des images/PDF existants restent inchangés.
 
@@ -29,7 +29,7 @@ Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dan
 | [BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697](BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/README.md) | 1 | [PDF](BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/dossier.pdf) |
 | [BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/README.md) | 2 | [PDF](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/dossier.pdf) |
 | [BAUCAULT Michèle (lecture probable), vers 1640 - 31-01-1710 - Sépulture (attribution contestée)](BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/README.md) | 3 | [PDF](BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/dossier.pdf) · [Complément](BAUCAULT%20Mich%C3%A8le%20%28lecture%20probable%29%2C%20vers%201640%20-%2031-01-1710%20-%20S%C3%A9pulture%20%28attribution%20contest%C3%A9e%29/complement-vue-56.pdf) |
-| [BOUCHAUD François, vers 1691 - décès à confirmer - Mariage 1715](BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/README.md) | À importer | À importer |
+| [BOUCHAUD François, vers 1691 - décès à confirmer - Mariage 1715](BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/README.md) | 1 | [PDF](BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/dossier.pdf) |
 
 ## Index nominatif — toutes les personnes associées
 

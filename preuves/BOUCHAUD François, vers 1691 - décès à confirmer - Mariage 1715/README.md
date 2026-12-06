@@ -16,4 +16,10 @@ AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à c
 - Charles Bouchault est cité en tête des proches parents et amis ; signature C. Bouchault probable. Sa qualité de frère n’est pas précisée.
 - Ne pas confondre François, époux de Suzanne, avec François né en 1706, époux de Louise-Anne Roulleau.
 
-**Limites :** Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.
+**Limites :** Capture conservée dans le dépôt. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.
+
+## Documents conservés
+
+[Acte original](acte.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Filiation et présence de Charles](annote.png)

@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **20 dossiers référencés, dont 19 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **107 personnes**, **112 filiations déclarées**, **20 unions**, **20 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -299,6 +299,8 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 ### BOUCHAUD François, vers 1691 - décès à confirmer - Mariage 1715
 
+[Acte original](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/acte.png) · [Image surlignée](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/annote.png) · [PDF](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/dossier.pdf) · [Transcription](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/transcription.md)
+
 AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à compléter) · [Archive originale](https://archives-deux-sevres-vienne.fr/ark:/28387/vta19e7351bf597eeb2/daogrp/0/1/idsearch:RECH_779b5a71535e00350aa4a77e5d7cca08?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta19e7351bf597eeb2%2Fcanvas%2F0%2F18&vx=1749.87&vy=-2492.34&vr=0&vz=6.31506) · [Dossier](preuves/BOUCHAUD%20Fran%C3%A7ois%2C%20vers%201691%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201715/README.md)
 
 - Mariage le 17 juin 1715 à Sanxay de François Bouchault et Susanne Roulleau.
@@ -307,7 +309,7 @@ AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à c
 - Charles Bouchault est cité en tête des proches parents et amis ; signature C. Bouchault probable. Sa qualité de frère n’est pas précisée.
 - Ne pas confondre François, époux de Suzanne, avec François né en 1706, époux de Louise-Anne Roulleau.
 
-**Limites :** Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.
+**Limites :** Capture conservée dans le dépôt. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.
 
 <a id="piece-s1710-0131"></a>
 

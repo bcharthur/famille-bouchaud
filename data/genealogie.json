@@ -2733,30 +2733,28 @@
     {
       "child": "fr1691",
       "parent": "mic1640",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "robert",
         "ad86-m1715-0617"
       ],
-      "note": "Parents nommés explicitement dans le mariage, capture lue ; fichier à importer.",
+      "note": "Parents nommés explicitement dans le mariage ; capture conservée.",
       "proofs": [
         "M1715-0617"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "fr1691",
       "parent": "raffin",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "robert",
         "ad86-m1715-0617"
       ],
-      "note": "Parents nommés explicitement dans le mariage, capture lue ; fichier à importer.",
+      "note": "Parents nommés explicitement dans le mariage ; capture conservée.",
       "proofs": [
         "M1715-0617"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "proustmic",
@@ -3184,7 +3182,7 @@
       "b": "suzroul",
       "date": "1715-06-17",
       "place": "Sanxay",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "robert",
         "ad86-m1715-0617"
@@ -3192,7 +3190,7 @@
       "proofs": [
         "M1715-0617"
       ],
-      "note": "Mariage original lu, fichier à importer."
+      "note": "Mariage original conservé."
     },
     {
       "a": "simone",
@@ -4044,11 +4042,13 @@
     {
       "id": "ad86-m1715-0617",
       "t": "Mariage François Bouchault et Susanne Roulleau, 17 juin 1715",
-      "type": "capture lue",
+      "type": "reproduction conservée",
       "ref": "AD86 · Sanxay, Saint-Pierre · vue 18/131 · ARK vta19e7351bf597eeb2 (cote à compléter)",
       "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta19e7351bf597eeb2/daogrp/0/1/idsearch:RECH_779b5a71535e00350aa4a77e5d7cca08?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F28387%2Fvta19e7351bf597eeb2%2Fcanvas%2F0%2F18&vx=1749.87&vy=-2492.34&vr=0&vz=6.31506",
-      "files": [],
-      "note": "Capture lue, fichiers à importer. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.",
+      "files": [
+        "preuves/BOUCHAUD François, vers 1691 - décès à confirmer - Mariage 1715/acte.png"
+      ],
+      "note": "Capture conservée dans le dépôt. Cote à compléter. Le lien avec Charles est indirect : ni son degré de parenté ni son identité avec le Charles né vers 1675 ne sont explicitement établis. La date de décès de Michel reste inconnue, mais son décès est antérieur au 17/06/1715. La mention de Louise ne prouve pas qu’elle était vivante à cette date.",
       "document_id": "M1715-0617"
     }
   ],
@@ -4603,11 +4603,10 @@
       "src": [
         "ad86-m1715-0617"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "M1715-0617"
-      ],
-      "documente_apres_import": true
+      ]
     }
   ],
   "tasks": [
@@ -5492,14 +5491,13 @@
       "person": "mic1640",
       "kind": "borne_deces",
       "value": "Décédé avant le 17 juin 1715 (mention feu)",
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "M1715-0617"
       ],
       "src": [
         "ad86-m1715-0617"
-      ],
-      "documente_apres_import": true
+      ]
     }
   ]
 }
