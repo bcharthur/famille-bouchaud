@@ -10,7 +10,8 @@ from .match import match_all
 from .report import annotated, apply_reviews, render_html, render_pdf
 
 def doctor():
-    import fitz, PIL, requests, pytesseract
+    import pymupdf as fitz
+    import PIL, requests, pytesseract
     print('Python',sys.version.split()[0]);print('PyMuPDF',fitz.VersionBind);print('Pillow',PIL.__version__);print('requests',requests.__version__)
     try:
         print('Tesseract',pytesseract.get_tesseract_version());langs=pytesseract.get_languages(config='');print('Langues disponibles:',', '.join(langs));return 0 if 'fra' in langs else 2
@@ -66,6 +67,13 @@ def run(a):
         if src:
             docs.append(({**src,'id':src['id']+'-transcription','kind':'transcription'},[unit(t.get('page',1),t['text'],'transcription',extra={'note':t.get('note','')})]))
         else:errors.append({'source':t['path'],'error':'Transcription non utilisée : original absent ou empreinte modifiée.'})
+    # Optional local vision transcription: tied to the exact original bytes.
+    # It is never an independent source and can only yield a candidate to review.
+    vision=read_json(root/'preuves/moteur/vision.json',{}) or {}
+    for v in vision.get('documents',[]):
+        src=next((x for x in sources if x['path']==v.get('source') and x['sha256']==v.get('sha256') and x['kind']=='original'),None)
+        if src and isinstance(v.get('text'),str) and isinstance(v.get('page'),int):
+            docs.append(({**src,'id':src['id']+'-vision','kind':'transcription'},[unit(v['page'],v['text'],'vision_locale',extra={'note':'Transcription IA locale non vérifiée ; contrôler le scan original.'})]))
     results=match_all(claims,docs,{p['id']:p for p in tree['people']});by={(s['id'],u['page']):(s,u) for s,us in docs for u in us}
     reviews=read_json(root/'config/reviews.json',[]) or [];apply_reviews(results,reviews)
     n=0
