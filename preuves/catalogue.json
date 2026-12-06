@@ -181,7 +181,7 @@
       "Lieu de décès : La Paragère, lecture concordante dans les deux exemplaires.",
       "Signature : Roudier, curé de Sanxay, lecture concordante dans les deux exemplaires."
     ],
-    "limit": "Les deux exemplaires du même acte sont concordants. Le premier est conservé dans le dépôt ; la seconde capture est lue et reste à importer. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.",
+    "limit": "Les deux exemplaires du même acte sont concordants. Les deux captures sont conservées dans le dépôt. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.",
     "transcription": {
       "marginal": "E[n]t[errement] / Charle[s] / Bouchaud (lecture proposée)",
       "provided_by_user_gemini": "Le onze may icy est decedé ala pasagere et a esté inhumé\ndans le cimetiere charle Bouchaud metayer, agé de soixante\net seize ans ou environ. Roudier curé de [...]",
@@ -200,6 +200,10 @@
       {
         "path": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture.png",
         "annotated": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/annote.png"
+      },
+      {
+        "path": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture-exemplaire-2.png",
+        "annotated": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/annote-exemplaire-2.png"
       }
     ],
     "local": true,
@@ -228,10 +232,12 @@
         "ref": "AD86 · Sanxay, Saint-Pierre · collection communale 4338 · BMS 1748–1760 · vue 43/136",
         "view": 43,
         "views": 136,
-        "status": "a_importer",
+        "status": "original",
         "expected_image": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture-exemplaire-2.png",
         "expected_pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/complement-vue-43.pdf",
-        "note": "Second exemplaire du même événement ; ne constitue pas un second décès."
+        "note": "Second exemplaire du même événement ; ne constitue pas un second décès.",
+        "image": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/acte-sepulture-exemplaire-2.png",
+        "pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/complement-vue-43.pdf"
       }
     ]
   },

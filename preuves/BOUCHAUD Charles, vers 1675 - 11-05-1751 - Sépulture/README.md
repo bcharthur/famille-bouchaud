@@ -12,7 +12,7 @@ Mention marginale : Charles Bouchaud. Signature : [Roudet ?], curé de Sanxay.
 - Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
 - Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).
 
-**Limites :** Les deux exemplaires du même acte sont concordants. Le premier est conservé dans le dépôt ; la seconde capture est lue et reste à importer. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.
+**Limites :** Les deux exemplaires du même acte sont concordants. Les deux captures sont conservées dans le dépôt. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.
 
 ## Recherche suivante
 
@@ -55,4 +55,6 @@ Mention marginale : abréviation d'« Enterrement » (lecture proposée), Charle
 
 > Le onze may 1751 est décédé à la Paragère et a esté inhumé dans le cimetière Charle Bouchaud, métayer, âgé de soixante et seize ans ou environ. Roudier, curé de Sanxay.
 
-Les deux copies concordent sur la date, le métier, l'âge et les lectures La Paragère et Roudier. Il s'agit du même décès. La seconde capture est à importer. Les parents et le conjoint restent absents des deux actes.
+Les deux copies concordent sur la date, le métier, l'âge et les lectures La Paragère et Roudier. Il s'agit du même décès. La seconde capture est conservée. Les parents et le conjoint restent absents des deux actes.
+
+[Image vue 43](acte-sepulture-exemplaire-2.png) · [Annotation vue 43](annote-exemplaire-2.png) · [PDF complémentaire](complement-vue-43.pdf) · [Empreintes](SHA256SUMS-vue43.txt)

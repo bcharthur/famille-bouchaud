@@ -205,6 +205,8 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 <a id="piece-s1751-0511"></a>
 
+[Image vue 43](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture-exemplaire-2.png) · [PDF complémentaire vue 43](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/complement-vue-43.pdf)
+
 ### BOUCHAUD Charles, vers 1675 - 11/05/1751 - Sépulture
 
 [Image originale](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/acte-sepulture.png) · [Image annotée](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/annote.png) · [PDF](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf)
@@ -219,7 +221,7 @@ AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103 ·
 
 Second exemplaire : AD86 · Sanxay, Saint-Pierre · collection communale 4338 · BMS 1748–1760 · vue 43/136.
 
-**Limites :** Les deux exemplaires du même acte sont concordants. Le premier est conservé dans le dépôt ; la seconde capture est lue et reste à importer. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.
+**Limites :** Les deux exemplaires du même acte sont concordants. Les deux captures sont conservées dans le dépôt. La lecture La Paragère et Roudier est renforcée par comparaison. Aucun parent ni conjoint n'est nommé : identité avec le père de François à recouper. Naissance exacte, domicile et propriété foncière non établis.
 
 <a id="piece-b1706-0420"></a>
 
@@ -242,7 +244,7 @@ AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · 
 
 **[Ouvrir la bibliothèque classée par NOM Prénom, naissance, décès et type d'acte](preuves/README.md)** · [Catalogue JSON](preuves/catalogue.json)
 
-Les dates incertaines sont indiquées. 28 images sources, 3 annotations et 8 PDF disponibles ; les cinq dossiers anciens restent consultables en images. L'index nominatif retrouve également les personnes associées.
+Les dates incertaines sont indiquées. 29 images sources, 4 annotations et 8 PDF disponibles ; les cinq dossiers anciens restent consultables en images. L'index nominatif retrouve également les personnes associées.
 
 <a id="piece-m1923-936"></a>
 
