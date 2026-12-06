@@ -1,6 +1,309 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique. L'arbre contient des informations de travail, pas des filiations toutes prouvées.
+Dépôt privé de recherche généalogique — **100 personnes**, **105 filiations déclarées**, **19 unions**, **5 dossiers justificatifs**. Les liens ne sont pas tous prouvés.
+
+[Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
+
+## Arbre principal
+
+Lignée Bouchaud, avec les parents et conjoints figurant dans l’ascendance enregistrée. Les flèches vont du parent vers l’enfant. Trait épais : pièce rattachée à la filiation ; trait pointillé : hypothèse ; trait simple : autre lien déclaré, non nécessairement vérifié. Vert : personne associée à au moins une pièce ; ocre : ascendance hypothétique.
+
+```mermaid
+flowchart TD
+    jacques["Jacques BOUCHAULT"]
+    mic1640["Michel BOUCHAULT (vers 1640–?)"]
+    charles["Charles BOUCHAULT (vers 1675–1751)"]
+    fr1706["François BOUCHAUD / BOUCHAULT (1706–1777)"]
+    jean1742["Jean BOUCHAUD (vers 1742/1743–1815)"]
+    jean1779["Jean BOUCHAUD (vers 1779–1856)"]
+    jp1832["Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903)"]
+    amb1868["Ambroise BOUCHAUD (1868–1944)"]
+    amb1903["Ambroise BOUCHAUD (1903–1977)"]
+    michel["Michel Hilaire BOUCHAUD (1943–2025)"]
+    olivier["Olivier Hilaire BOUCHAUD"]
+    arthur["Arthur BOUCHAUD"]
+    delaistre["Renée DELAISTRE"]
+    raffin["Louise RAFFIN"]
+    marier["Marie ROULLEAU (1685–1756)"]
+    rouleau["Louise-Anne ROULEAU (1719–1766)"]
+    sinvet["Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)"]
+    artault["Radegonde Victoire ARTAULT (1789–1862)"]
+    allard["Françoise ALLARD (1839–1932)"]
+    bigot["Germaine / Germanie Angèle BIGOT (1878–avant 1944)"]
+    marguerite["Marguerite Ernestine MANSON (1908–2001 ou 2002)"]
+    gilberte["Gilberte Celina ROUGEAU (1943–2025)"]
+    sainvet["Mère d’Arthur, née SAINVET"]
+    olivier --> arthur
+    sainvet --> arthur
+    michel --> olivier
+    gilberte --> olivier
+    amb1903 --> michel
+    marguerite --> michel
+    amb1868 ==> amb1903
+    bigot ==> amb1903
+    jp1832 ==> amb1868
+    allard ==> amb1868
+    jean1779 --> jp1832
+    artault --> jp1832
+    jean1742 --> jean1779
+    sinvet --> jean1779
+    fr1706 --> jean1742
+    rouleau --> jean1742
+    charles --> fr1706
+    marier --> fr1706
+    mic1640 -.-> charles
+    raffin -.-> charles
+    jacques -.-> mic1640
+    delaistre -.-> mic1640
+    classDef evidence fill:#e1f3e8,stroke:#278057,color:#163d2b
+    classDef uncertain fill:#fff3d8,stroke:#bd8a33,color:#52390e
+    class jp1832,amb1868,amb1903,allard,bigot,marguerite evidence
+    class jacques,mic1640,delaistre,raffin uncertain
+```
+
+Les liens cliquables sont dans le tableau ci-dessous (le diagramme GitHub ne sert pas de preuve).
+
+| Personne | Justificatifs associés | Filiation vers les parents |
+|---|---|---|
+| Arthur BOUCHAUD | — | Olivier Hilaire BOUCHAUD : témoignage familial<br>Mère d’Arthur, née SAINVET : témoignage familial |
+| Olivier Hilaire BOUCHAUD | — | Michel Hilaire BOUCHAUD : témoignage familial<br>Gilberte Celina ROUGEAU : témoignage familial |
+| Michel Hilaire BOUCHAUD (1943–2025) | — | Ambroise BOUCHAUD : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)<br>Marguerite Ernestine MANSON : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) |
+| Ambroise BOUCHAUD (1903–1977) | [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) | Ambroise BOUCHAUD : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)<br>Germaine / Germanie Angèle BIGOT : corroboré — [M1923-936](#piece-m1923-936) |
+| Ambroise BOUCHAUD (1868–1944) | [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16) | Jean-Pierre BOUCHAUD / BOUCHAULT : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)<br>Françoise ALLARD : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) |
+| Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903) | [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Radegonde Victoire ARTAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
+| Jean BOUCHAUD (vers 1779–1856) | — | Jean BOUCHAUD : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)<br>Jeanne SINVET / SAINVET / CESVET : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre) |
+| Jean BOUCHAUD (vers 1742/1743–1815) | — | François BOUCHAUD / BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)<br>Louise-Anne ROULEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean) |
+| François BOUCHAUD / BOUCHAULT (1706–1777) | — | Charles BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Marie ROULLEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Charles BOUCHAULT (vers 1675–1751) | — | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
+| Michel BOUCHAULT (vers 1640–?) | — | Jacques BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Renée DELAISTRE : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Jacques BOUCHAULT | — | Non établie |
+
+## Ascendance complète
+
+Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du niveau précédent. Les statuts concernent la liaison avec l’enfant ; une pièce associée à une personne ne prouve pas tous ses faits. Les dates sont abrégées à l’année ; dates des personnes vivantes non affichées.
+
+<details open>
+<summary>Afficher / replier les 67 personnes de l’ascendance d’Arthur</summary>
+
+- **Arthur BOUCHAUD** — personne racine
+  - **Olivier Hilaire BOUCHAUD** — lien avec l’enfant : témoignage familial
+    - **Michel Hilaire BOUCHAUD (1943–2025)** — lien avec l’enfant : témoignage familial
+      - **Ambroise BOUCHAUD (1903–1977)** — lien avec l’enfant : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · pièces associées : [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16)
+        - **Ambroise BOUCHAUD (1868–1944)** — lien avec l’enfant : corroboré — [M1923-936](#piece-m1923-936) · [R1936-16](#piece-r1936-16) · pièces associées : [M1888-661](#piece-m1888-661) · [M1923-936](#piece-m1923-936) · [S1903-73](#piece-s1903-73) · [S1944-384](#piece-s1944-384) · [R1936-16](#piece-r1936-16)
+          - **Jean-Pierre BOUCHAUD / BOUCHAULT (1832–1903)** — lien avec l’enfant : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) · pièces associées : [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)
+            - **Jean BOUCHAUD (vers 1779–1856)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+              - **Jean BOUCHAUD (vers 1742/1743–1815)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+                - **François BOUCHAUD / BOUCHAULT (1706–1777)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
+                  - **Charles BOUCHAULT (vers 1675–1751)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                    - **Michel BOUCHAULT (vers 1640–?)** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
+                      - **Jacques BOUCHAULT** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                      - **Renée DELAISTRE** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                    - **Louise RAFFIN** — lien avec l’enfant : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)
+                  - **Marie ROULLEAU (1685–1756)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)
+                - **Louise-Anne ROULEAU (1719–1766)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)
+              - **Jeanne SINVET / SAINVET / CESVET (vers 1757–1828)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+                - **Pierre SINVET** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Marie-A. SUIRE** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Radegonde Victoire ARTAULT (1789–1862)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Arbre Régis Chauvineau](https://gw.geneanet.org/etienne2?lang=fr&n=bouchaud+bouchault&p=jean+pierre)
+              - **Jean ARTAULT (1762–1845)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **François ARTAULT (vers 1735–1803)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Magdeleine DESCOUX (1732–1781)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+              - **Marie-Louise BOUET (1769–1826)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Jean BOUET (vers 1712–1788)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Marie-L. PORTRON (vers 1734–1788)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **Françoise ALLARD (1839–1932)** — lien avec l’enfant : corroboré — [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73) · pièces associées : [M1888-661](#piece-m1888-661) · [S1903-73](#piece-s1903-73)
+            - **François ALLARD (1811–1849)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+              - **Jean ALLARD (vers 1776–1854)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Jean ALLARD** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Suzanne FOUCHIE…** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+              - **Françoise BERTHOME (1781–1860)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Charles BERTHOME…** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Jeanne BABOU** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Thérèse Françoise COUTANT (1812–1883)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+              - **Jean COUTANT (1781–1829)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **François COUTANT** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Louise GELIN** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+              - **Jeanne BRUNET (1791–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Jean BRUNET (vers 1738–1825)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+                - **Françoise CHAUVIN** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+        - **Germaine / Germanie Angèle BIGOT (1878–avant 1944)** — lien avec l’enfant : corroboré — [M1923-936](#piece-m1923-936) · pièces associées : [M1923-936](#piece-m1923-936) · [S1944-384](#piece-s1944-384)
+          - **René Louis BIGOT (1840–1920)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **René Louis BIGOT (1803–1875)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Marie-Magdeleine RAMBAULT (1814–1891)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **Marie-Françoise DESNOUX (1848–1932)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Louis DESNOUES (1796–1866)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Françoise Marie NEAU (1805–1863)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+      - **Marguerite Ernestine MANSON (1908–2001 ou 2002)** — lien avec l’enfant : corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · pièces associées : [R1936-16](#piece-r1936-16)
+        - **Clément Hilaire MANSON (1875–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **Louis Hilaire MANSON (1851–1916)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Louis MANSON (1827–1910)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Marie F. VALLET (1823–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **Marie Adeline Ludivine MOREAU (1855–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **François MOREAU (1816–1899)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Louise OUVRARD (1821–1897)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+        - **Marie Eugénie Ernestine BIZARD (1872–1957)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **René BIZARD (1840–1911)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Pierre BIZARD (1811–1874)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Marie-L. DAUTAIS (1807–1879)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+          - **Marie Victorine ROSSARD (1844–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Louis ROSSARD (1799–1848)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+            - **Marie-J. PATUREAU (1810–?)** — lien avec l’enfant : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)
+    - **Gilberte Celina ROUGEAU (1943–2025)** — lien avec l’enfant : témoignage familial
+  - **Mère d’Arthur, née SAINVET** — lien avec l’enfant : témoignage familial
+    - **Grand-père maternel SAINVET** — lien avec l’enfant : témoignage familial
+    - **Grand-mère maternelle GUINFOLEAU** — lien avec l’enfant : témoignage familial
+
+</details>
+
+## Branches collatérales et personnes à relier
+
+33 personnes hors de l’ascendance directe, dont Yvonne, Pierre et Marie Bouchaud dont les parents ne sont pas établis. Les rattachements ci-dessous sont exclusivement ceux enregistrés dans les données.
+
+| Personne | Parents enregistrés | Conjoint(s) enregistré(s) | Pièces associées |
+|---|---|---|---|
+| Augustin BOUCHAUD (1860–1861) | Jean-Pierre BOUCHAUD / BOUCHAULT (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue))<br>Françoise ALLARD (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue)) | — | — |
+| François BOUCHAUD (1862–1918) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) |
+| Alexandrine Prudence BOUCHAUD (1864–?) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) |
+| Alexandre BOUCHAUD (1866–1951) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) · [R1936-16](#piece-r1936-16) |
+| Théophile BOUCHAUD (1870–?) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) |
+| Antonin BOUCHAUD (1872–1956) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) |
+| Céline BOUCHAUD (1874–1958) | Jean-Pierre BOUCHAUD / BOUCHAULT (corroboré — [S1903-73](#piece-s1903-73))<br>Françoise ALLARD (corroboré — [S1903-73](#piece-s1903-73)) | — | [S1903-73](#piece-s1903-73) |
+| Marie-Louise MANSON (1910–1988) | Clément Hilaire MANSON (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche))<br>Marie Eugénie Ernestine BIZARD (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)) | — | — |
+| Moïse Georges MANSON (1912–1986) | Clément Hilaire MANSON (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche))<br>Marie Eugénie Ernestine BIZARD (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)) | — | — |
+| Louis Hilaire MANSON (1913–1987) | Clément Hilaire MANSON (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche))<br>Marie Eugénie Ernestine BIZARD (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)) | — | — |
+| Marthe Augustine CHARRON (1877–1900) | Non établis | Clément Hilaire MANSON (collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche)) | — |
+| Aimé Clément MANSON (1898–1918) | Clément Hilaire MANSON (hypothèse — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · [Aimé Clément Manson — Mort pour la France](https://www.memoiredeshommes.sga.defense.gouv.fr/fr/ark%3A/40699/m005239f5a530edb))<br>Marthe Augustine CHARRON (hypothèse — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) · [Aimé Clément Manson — Mort pour la France](https://www.memoiredeshommes.sga.defense.gouv.fr/fr/ark%3A/40699/m005239f5a530edb)) | — | — |
+| Louis BOUCHAUD (1750–1824) | François BOUCHAUD / BOUCHAULT (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue))<br>Louise-Anne ROULEAU (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue)) | Marie Anne DESSAUX (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue)) | — |
+| Marie Anne DESSAUX | Non établis | Louis BOUCHAUD (collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue)) | — |
+| Louise BOUCHAULT (vers 1671–?) | Michel BOUCHAULT (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault))<br>Louise RAFFIN (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | Sébastien GUERINEAU (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| Jeanne BOUCHAULT (vers 1677–?) | Michel BOUCHAULT (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault))<br>Louise RAFFIN (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | Jacques ROULLEAU (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| François BOUCHAULT (vers 1691–?) | Michel BOUCHAULT (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault))<br>Louise RAFFIN (hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | Suzanne ROULLEAU (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| Sébastien GUERINEAU | Non établis | Louise BOUCHAULT (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| Jacques ROULLEAU | Non établis | Jeanne BOUCHAULT (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| Suzanne ROULLEAU | Non établis | François BOUCHAULT (collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)) | — |
+| Simone BOUSCHAULT (avant 1610 (estim.)–?) | Non établis | Gratien PROUST (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel)) | — |
+| Gratien PROUST | Non établis | Simone BOUSCHAULT (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel)) | — |
+| Michel PROUST (1630 (bapt.)–1694) | Simone BOUSCHAULT (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel))<br>Gratien PROUST (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel)) | — | — |
+| Jacquette PROUST | Simone BOUSCHAULT (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel))<br>Gratien PROUST (collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel)) | — | — |
+| Yvonne BOUCHAUD (1905–?) | Non établis | Marcel CHAUVIÈRE (corroboré — [R1936-16](#piece-r1936-16)) | [R1936-16](#piece-r1936-16) |
+| Pierre BOUCHAUD (1915–?) | Non établis | — | [R1936-16](#piece-r1936-16) |
+| Marcel CHAUVIÈRE (1898–?) | Non établis | Yvonne BOUCHAUD (corroboré — [R1936-16](#piece-r1936-16)) | [R1936-16](#piece-r1936-16) |
+| Jacqueline CHAUVIÈRE (1928–?) | Marcel CHAUVIÈRE (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
+| Monique CHAUVIÈRE (1930–?) | Marcel CHAUVIÈRE (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
+| Paulette BOUCHAUD (1926–?) | Ambroise BOUCHAUD (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
+| Marcelle BOUCHAUD (1930–?) | Ambroise BOUCHAUD (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
+| Moïse BOUCHAUD (1933–?) | Ambroise BOUCHAUD (corroboré — [R1936-16](#piece-r1936-16)) | — | [R1936-16](#piece-r1936-16) |
+| Marie BOUCHAUD (1927–?) | Non établis | — | [R1936-16](#piece-r1936-16) |
+
+## Justificatifs
+
+0 dossier(s) avec fichiers locaux catalogués, 5 à importer. Les liens vers les archives originales restent accessibles indépendamment de l’import. Ne pas confondre un matricule avec un acte de naissance, ni une résidence avec une propriété.
+
+<a id="piece-m1888-661"></a>
+
+### M1888-661 — Ambroise Bouchaud (1868) — registre matricule
+
+**AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547** · Reproduction lue ; fichiers binaires à importer.
+
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433)
+
+Personnes associées : Ambroise BOUCHAUD, Jean-Pierre BOUCHAUD / BOUCHAULT, Françoise ALLARD.
+
+- Naissance déclarée : 27 février 1868, Ménigoute.
+- Fils de Jean-Pierre et de Françoise Allard ; cultivateur.
+- Matricule 661, taille 1,67 m ; dispense, frère au service ; exercices au 114e régiment d’infanterie.
+
+**Limites :** Reproduction du matricule, pas un acte civil de naissance. Le frère n'est pas identifié ; aucune participation à des combats établie.
+
+<a id="piece-m1923-936"></a>
+
+### M1923-936 — Ambroise Bouchaud (1903) — registre matricule
+
+**AD79 · Niort · R 759 · matricule 936 · vue 516/588** · Reproduction lue ; fichiers binaires à importer.
+
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1679455/516?individu_filter=42579137)
+
+Personnes associées : Ambroise BOUCHAUD, Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
+
+- Naissance déclarée : 12 mai 1903, Ménigoute.
+- Fils d’Ambroise et de Germanie Angèle Bigot ; cultivateur.
+- Incorporation le 12 mai 1923 ; arrivé au corps le 2 mars 1940.
+
+**Limites :** Reproduction du matricule, pas un acte civil de naissance ; participation à des combats non établie.
+
+<a id="piece-s1903-73"></a>
+
+### S1903-73 — Jean-Pierre Bouchaud — déclaration de succession
+
+**AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73** · Reproduction lue ; fichiers binaires à importer.
+
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1144007/103) · [Vue 104](https://www.geneanet.org/registres/view/1144007/104)
+
+Personnes associées : Jean-Pierre BOUCHAUD / BOUCHAULT, Françoise ALLARD, François BOUCHAUD, Alexandrine Prudence BOUCHAUD, Alexandre BOUCHAUD, Ambroise BOUCHAUD, Théophile BOUCHAUD, Antonin BOUCHAUD, Céline BOUCHAUD.
+
+- Jean-Pierre, 71 ans, époux de Françoise Allard ; décès en mars 1903 (jour à recouper).
+- Sept enfants héritiers désignés ; mariage en mai 1859.
+- Ambroise, Alexandre, Théophile et Céline résident au Moulin Neuf.
+- Terre d’environ un hectare à Sanxay, évaluée à 1 000 F ; 304 F de base restante aux sept enfants.
+
+**Limites :** Vues 103 droite et 104 gauche uniquement. Ne prouve ni les parents de Jean-Pierre, ni la propriété du Moulin Neuf. La date civile du décès et le toponyme restent à contrôler.
+
+<a id="piece-s1944-384"></a>
+
+### S1944-384 — Ambroise Bouchaud (1868) — table des successions et absences
+
+**AD79 · Parthenay · 3 Q 19/482 · entrée 384** · Reproduction lue ; fichiers binaires à importer.
+
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339)
+
+Personnes associées : Ambroise BOUCHAUD, Germaine / Germanie Angèle BIGOT.
+
+- Ambroise Bouchaud, cultivateur, 76 ans, Ménigoute (Bois-Pouvreau).
+- Décès en mai 1944 ; Bigot Germanie Angèle mentionnée.
+
+**Limites :** Extrait photographié de la table, pas la déclaration de mutation par décès. Jour exact et préfixe matrimonial à relire ; ne prouve aucune propriété au Bois-Pouvreau. Correspondance exacte de la vue du lien à contrôler.
+
+<a id="piece-r1936-16"></a>
+
+### R1936-16 — Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche
+
+**AD79 · 6 M 233 · vue 16/19 · individus 884–900** · Reproduction lue ; fichiers binaires à importer.
+
+[Consulter l’archive originale](https://www.geneanet.org/registres/view/1120447/16)
+
+Personnes associées : Ambroise BOUCHAUD, Marguerite Ernestine MANSON, Ambroise BOUCHAUD, Alexandre BOUCHAUD, Yvonne BOUCHAUD, Pierre BOUCHAUD, Marcel CHAUVIÈRE, Jacqueline CHAUVIÈRE, Monique CHAUVIÈRE, Paulette BOUCHAUD, Marcelle BOUCHAUD, Moïse BOUCHAUD, Marie BOUCHAUD.
+
+- Bois-Pouvreau, maison 252, ménage 242, individus 889–896 : Ambroise (1903), chef, cultivateur, patron ; épouse Marguerite Manson (1908) ; Paulette (1926), Marcelle (1930), Moïse (1933) ; Ambroise (1868), père ; deux domestiques agricoles employés par Bouchaud.
+- Maison 251, ménage 241 : Marcel Chauvière (1898), chef ; Yvonne Bouchaud (1905), épouse ; Jacqueline (1928), Monique (1930), filles ; Pierre Bouchaud (1915), domestique agricole chez Chauvière.
+- La Roche : Alexandre Bouchaud (1866), chef d'un ménage distinct (243) ; Marie Bouchaud (1927), petite-fille du chef du ménage Chabot (244).
+
+**Limites :** Le statut patron démontre une activité indépendante, pas un titre de propriété. Les parents d'Yvonne, Pierre et Marie ne sont pas explicitement donnés. Les filles et fils sont désignés par rapport au chef du ménage ; la maternité reste à vérifier. Les prénoms et toponymes difficiles sont signalés dans le rapport. Aucun rapprochement Moïse/Michel.
+
+[Catalogue JSON](preuves/catalogue.json) · [Rapports de recherche](recherches/)
+
+## Unions déclarées
+
+| Couple | Date déclarée | État du lien et source |
+|---|---|---|
+| Olivier Hilaire BOUCHAUD × Mère d’Arthur, née SAINVET | Non affichée | témoignage familial |
+| Michel Hilaire BOUCHAUD × Gilberte Celina ROUGEAU | Inconnue | témoignage familial |
+| Ambroise BOUCHAUD × Marguerite Ernestine MANSON | 1926-10-29 | corroboré — [R1936-16](#piece-r1936-16) — Couple confirmé par le recensement de 1936 ; date exacte du mariage à vérifier par acte. |
+| Ambroise BOUCHAUD × Germaine / Germanie Angèle BIGOT | 1902-04-15 | corroboré — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
+| Jean-Pierre BOUCHAUD / BOUCHAULT × Françoise ALLARD | 1859-05-17 | corroboré — [S1903-73](#piece-s1903-73) — Union et mois de mai 1859 explicitement mentionnés ; jour 17 issu d'un relevé, acte de mariage à obtenir. |
+| Jean BOUCHAUD × Radegonde Victoire ARTAULT | 1809-11-07 | collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
+| Jean BOUCHAUD × Jeanne SINVET / SAINVET / CESVET | 1774-11-15 | collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
+| François BOUCHAUD / BOUCHAULT × Louise-Anne ROULEAU | 1738-09-30 | collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Charles BOUCHAULT × Marie ROULLEAU | vers 1704 | hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Michel BOUCHAULT × Louise RAFFIN | Inconnue | hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Jacques BOUCHAULT × Renée DELAISTRE | Inconnue | hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Clément Hilaire MANSON × Marie Eugénie Ernestine BIZARD | Inconnue | collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) |
+| Clément Hilaire MANSON × Marthe Augustine CHARRON | Inconnue | collaboratif — [Marguerite Ernestine Manson — mariage et ascendance](https://gw.geneanet.org/pchargelegue?lang=fr&n=manson&p=marguerite+ernestine&type=fiche) |
+| Louis BOUCHAUD × Marie Anne DESSAUX | Inconnue | collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) |
+| Louise BOUCHAULT × Sébastien GUERINEAU | 1694-11-23 | collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Jeanne BOUCHAULT × Jacques ROULLEAU | 1697-11-19 | collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| François BOUCHAULT × Suzanne ROULLEAU | Inconnue | collaboratif — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
+| Simone BOUSCHAULT × Gratien PROUST | Inconnue | collaboratif — [Simone Bouschault et Gratien Proust](https://gw.geneanet.org/rsabourault?lang=fr&n=proust&p=michel) |
+| Yvonne BOUCHAUD × Marcel CHAUVIÈRE | Inconnue | corroboré — [R1936-16](#piece-r1936-16) — Épouse au recensement de 1936 ; date et lieu du mariage inconnus. |
 
 ## Lancer l'arbre
 
@@ -13,14 +316,13 @@ Aucun serveur, Docker, Python ou installation npm. Cytoscape.js 3.35.0 est inclu
 
 L'accueil présente l'ascendance de bas en haut, avec les générations en rangées et les parents dans leurs branches respectives. Choisir une profondeur, rechercher une personne, cliquer sur un lien ou une fiche, déplacer le fond, zoomer à la molette, utiliser Tout afficher ou Plein écran. Les unions déclarées apparaissent entre les parents lorsqu'elles sont renseignées. Les autres vues permettent de parcourir la descendance ou toute la famille. Les identités répétées dans des branches sont des occurrences du même identifiant, pas de nouvelles personnes.
 
-## Sources et preuves
+## Sources et méthode
 
-- `data/genealogie.json` : 91 fiches de travail, 100 liens parent-enfant et 18 unions déclarées. Les anciennes affirmations documentées sont rétrogradées en indications à vérifier, car leurs pièces ont été retirées.
-- `recherches/` : relevés, références, liens Geneanet et journal. Sources informatives seulement.
-- `preuves/catalogue.json` : registre des futurs actes originaux vérifiés, vide au redémarrage du 6 décembre 2026.
-- `index.html` : interface locale et données embarquées. Mettre à jour ensemble avec les JSON.
-
-L'intégralité des anciens PDF, captures, annotations, rapports, archives ZIP et autres fichiers du dossier preuves a été retirée de la version active, sans réécriture de l'historique Git. Aucun dossier de synthèse ne doit être compté comme acte.
+- [`data/genealogie.json`](data/genealogie.json) : source de vérité des fiches, filiations et unions.
+- [`preuves/catalogue.json`](preuves/catalogue.json) : pièces, provenance, personnes et limites.
+- [`recherches/`](recherches/) : relevés, références, liens Geneanet et journal.
+- [`index.html`](index.html) : interface locale et données embarquées. Mettre à jour ensemble avec les JSON.
+- Ce README est un état statique des données du dépôt au moment de sa génération ; le régénérer lors des modifications de l’arbre ou de l’import des preuves.
 
 Pour chaque nouvel original effectivement obtenu : conserver sa provenance et son fichier intact, produire une copie annotée en soulignant les zones lisibles, noter cote, vue/page, date de consultation, transcription, limites et empreinte si possible. Relier la preuve seulement aux faits qu'elle étaye. Ne pas produire de faux acte PDF à partir d'un relevé, ne pas déduire une parenté d'un nom identique. Un contrat ne prouve pas qu'un mariage a été célébré.
 
