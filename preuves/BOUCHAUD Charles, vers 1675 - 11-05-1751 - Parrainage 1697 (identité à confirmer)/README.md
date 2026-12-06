@@ -9,4 +9,10 @@ AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · même 
 - Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier.
 - Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie.
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+
+## Documents conservés
+
+[Acte original](acte.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Passages repérés](annote.png)

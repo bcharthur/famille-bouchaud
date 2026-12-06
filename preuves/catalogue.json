@@ -179,16 +179,25 @@
       "Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier.",
       "Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie."
     ],
-    "limit": "Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
+    "limit": "Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
     "transcription": {
       "proposed_reading": "Le trante decembre mil six cent quatre vingt dix sept fut baptisé Charle fils legitime de Jean Pariot et de Renee Gaultier lequel est né du mesme jour. Le parrein est Charle Bouchault et la marreine Madelaine Pariot qui ne scait signer fors les soubsignés.",
       "normalisation": "BOUCHAUD dans les fiches ; Bouchault dans la transcription.",
       "note": "Lecture proposée ; patronymes et signatures à recouper."
     },
-    "images": [],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "images": [
+      {
+        "path": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)/acte.png",
+        "annotated": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)/annote.png"
+      },
+      {
+        "path": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)/page-complete.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)/dossier.pdf"
   },
   {
     "id": "S1751-0511",
@@ -560,16 +569,22 @@
       "Jacques Roulleau et Jeanne Bouchault mariés le 19 novembre 1697.",
       "Signature Bouchault ; prénom et parenté non précisés."
     ],
-    "limit": "Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
+    "limit": "Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
     "transcription": {
       "proposed_reading": "Le dix neuf novembre mil six cent quatre vingt dix sept furent espousés en face de nostre sainte Église, les cérémonies d’icelle gardées et observées, Jacques Roulleau de la paroisse de [Sanxay ?] avec certificat de monsieur le curé dudit lieu et Jeanne Bouchault de cette paroisse, ce qui fut fait en présence de leurs parens et amis […]",
       "normalisation": "BOUCHAUD dans les fiches ; Bouchault dans la transcription.",
       "note": "Lecture proposée ; patronymes et signatures à recouper."
     },
-    "images": [],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "images": [
+      {
+        "path": "BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697/acte.png",
+        "annotated": "BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697/annote.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697/dossier.pdf"
   },
   {
     "id": "N1832-13",
@@ -619,16 +634,25 @@
       "Signature « M. Bouchault » (lecture probable) ; possible Michel, sans preuve de son identité ou de sa parenté.",
       "Certificat du curé de Vasles (lecture probable)."
     ],
-    "limit": "Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
+    "limit": "Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.",
     "transcription": {
       "proposed_reading": "Le vingt trois novembre mil six cent quatre vingt quatorze furent receus à la bénédiction nuptialle Sebastien Guerineau avec le certificat de monsieur le curé de Vasle comme estant de sa paroisse, et Louise Bouchault ma paroissienne. Les cérémonies de nostre mère sainte Église furent gardées et observées, ce qui fut fait en présence de leurs parens et amis […]",
       "normalisation": "BOUCHAUD dans les fiches ; Bouchault dans la transcription.",
       "note": "Lecture proposée ; patronymes et signatures à recouper."
     },
-    "images": [],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "images": [
+      {
+        "path": "BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694/acte.png",
+        "annotated": "BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694/annote.png"
+      },
+      {
+        "path": "BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694/page-complete.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694/dossier.pdf"
   },
   {
     "id": "N1819-0215",

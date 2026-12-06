@@ -2,7 +2,7 @@
 
 [Retour à l'arbre](../README.md) · [Catalogue JSON](catalogue.json)
 
-**18 dossiers référencés, dont 15 avec fichiers.**
+**18 dossiers, 38 reproductions, 9 annotations et 13 PDF principaux de consultation.**
 
 Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dans les dossiers pour Windows, en barres obliques dans l'index. Dates présumées, approximatives ou inconnues signalées. Les dates de l'arbre ne sont pas toutes attestées par chaque pièce. Identifiants historiques conservés dans le catalogue et les ancres. Un document est conservé une seule fois sous sa personne principale ; l'index le rattache aussi aux autres personnes associées. Les noms et les octets des images/PDF existants restent inchangés.
 
@@ -25,9 +25,9 @@ Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dan
 | [BOUCHAUD Louis, 22/04/1832 - décès inconnu - Naissance](BOUCHAUD%20Louis%2C%2022-04-1832%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Naissance/README.md) | 1 | [PDF](BOUCHAUD%20Louis%2C%2022-04-1832%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Naissance/dossier.pdf) |
 | [BOUCHAUD Marie Anne, 14/02/1819 - 1901 (à confirmer) - Naissance](BOUCHAUD%20Marie%20Anne%2C%2014-02-1819%20-%201901%20(%C3%A0%20confirmer)%20-%20Naissance/README.md) | 2 | [PDF](BOUCHAUD%20Marie%20Anne%2C%2014-02-1819%20-%201901%20(%C3%A0%20confirmer)%20-%20Naissance/dossier.pdf) |
 | [BOUCHAUD Radegonde, 15/01/1821 - décès inconnu - Naissance](BOUCHAUD%20Radegonde%2C%2015-01-1821%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Naissance/README.md) | 1 | [PDF](BOUCHAUD%20Radegonde%2C%2015-01-1821%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Naissance/dossier.pdf) |
-| [BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694](BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/README.md) | À importer | À importer |
-| [BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697](BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/README.md) | À importer | À importer |
-| [BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/README.md) | À importer | À importer |
+| [BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694](BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/README.md) | 2 | [PDF](BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/dossier.pdf) |
+| [BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697](BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/README.md) | 1 | [PDF](BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/dossier.pdf) |
+| [BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/README.md) | 2 | [PDF](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/dossier.pdf) |
 
 ## Index nominatif — toutes les personnes associées
 

@@ -9,4 +9,10 @@ AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 40
 - Jacques Roulleau et Jeanne Bouchault mariés le 19 novembre 1697.
 - Signature Bouchault ; prénom et parenté non précisés.
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+
+## Documents conservés
+
+[Acte original](acte.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Passages repérés](annote.png)

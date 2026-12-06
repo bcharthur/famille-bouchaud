@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **18 dossiers référencés, dont 15 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **18 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Lignée directe BOUCHAUD](#lignée-directe-bouchaud) · [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -295,27 +295,33 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 
 ### BOUCHAUD Charles, vers 1675 - 11-05-1751 - Parrainage 1697 (identité à confirmer)
 
+[Image originale](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/acte.png) · [Annotation](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/annote.png) · [PDF](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/dossier.pdf) · [Transcription](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/transcription.md)
+
 AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · même vue que M1697-1119 · [Dossier](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20Parrainage%201697%20%28identit%C3%A9%20%C3%A0%20confirmer%29/README.md)
 
 - Charles Bouchault est nommé parrain de Charles Pariot (graphie à vérifier), fils de Jean et Renée Gaultier.
 - Signature Bouchault ; possible ancêtre Charles né vers 1675, identification non établie.
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
 
 <a id="piece-m1697-1119"></a>
 
 ### BOUCHAUD Jeanne, vers 1677 - décès inconnu - Mariage 1697
+
+[Image originale](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/acte.png) · [Annotation](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/annote.png) · [PDF](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/dossier.pdf) · [Transcription](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/transcription.md)
 
 AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 40/70 (référence collaborative à confirmer) · [Dossier](preuves/BOUCHAUD%20Jeanne%2C%20vers%201677%20-%20d%C3%A9c%C3%A8s%20inconnu%20-%20Mariage%201697/README.md)
 
 - Jacques Roulleau et Jeanne Bouchault mariés le 19 novembre 1697.
 - Signature Bouchault ; prénom et parenté non précisés.
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
 
 <a id="piece-m1694-1123"></a>
 
 ### BOUCHAUD Louise, vers 1671 - décès à confirmer - Mariage 1694
+
+[Image originale](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/acte.png) · [Annotation](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/annote.png) · [PDF](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/dossier.pdf) · [Transcription](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/transcription.md)
 
 AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 29/70 (référence collaborative à confirmer) · [Dossier](preuves/BOUCHAUD%20Louise%2C%20vers%201671%20-%20d%C3%A9c%C3%A8s%20%C3%A0%20confirmer%20-%20Mariage%201694/README.md)
 
@@ -323,7 +329,7 @@ AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 29
 - Signature « M. Bouchault » (lecture probable) ; possible Michel, sans preuve de son identité ou de sa parenté.
 - Certificat du curé de Vasles (lecture probable).
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
 
 <a id="piece-n1832-0320"></a>
 

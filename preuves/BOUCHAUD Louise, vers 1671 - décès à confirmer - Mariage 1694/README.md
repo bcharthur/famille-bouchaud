@@ -10,4 +10,10 @@ AD86 · Nesdes, Saint-Mathieu · E DEPOT 336 GG 7 2 · BMS 1686–1703 · vue 29
 - Signature « M. Bouchault » (lecture probable) ; possible Michel, sans preuve de son identité ou de sa parenté.
 - Certificat du curé de Vasles (lecture probable).
 
-**Limites :** Capture lue, fichiers à importer. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+**Limites :** Capture conservée dans le dépôt. Cote connue ; lien et numéro exact de vue à compléter. Aucun parent des Bouchaud n'est explicitement nommé ; la filiation Charles–Michel/Louise Raffin demeure hypothétique.
+
+## Documents conservés
+
+[Acte original](acte.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Passages repérés](annote.png)
