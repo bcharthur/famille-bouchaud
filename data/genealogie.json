@@ -246,7 +246,7 @@
     {
       "id": "jean1742",
       "n": "Jean BOUCHAUD",
-      "b": "vers 1742/1743",
+      "b": "vers 1743",
       "d": "1815-09-21",
       "job": "",
       "place": "Ménigoute",
@@ -259,9 +259,10 @@
         "preuveP13",
         "preuveP16",
         "deces1856-21",
-        "cm1809-14419"
+        "cm1809-14419",
+        "ad86-b1743-0212"
       ],
-      "note": "A vécu pendant la Révolution selon dates de l’arbre. Relevé Krepla : baptême 12/02/1743 à Nesdes, parents François et Anne Louise Roulleau ; décès 22 septembre selon fiche, acte référencé au 23, ancienne date 21 : vérifier (P11–P13).",
+      "note": "A vécu pendant la Révolution selon dates de l’arbre. Relevé Krepla : baptême 12/02/1743 à Nesdes, parents François et Anne Louise Roulleau ; décès 22 septembre selon fiche, acte référencé au 23, ancienne date 21 : vérifier (P11–P13). Baptême original lu : 12/02/1743 à Nesdes, Jean, fils de François Bouchault (normalisé BOUCHAUD) et Anne Louise Roulleau, du village de Praille. Jour de naissance non précisé ; fichier à importer. Identité avec Jean décédé en 1815 à recouper.",
       "gen": 8,
       "living": false
     },
@@ -300,9 +301,10 @@
         "preuveP14",
         "preuveP15",
         "preuveP16",
-        "ad86-b1706-0420"
+        "ad86-b1706-0420",
+        "ad86-b1743-0212"
       ],
-      "note": "Naissance le 19/04/1706, baptême le 20/04/1706, acte de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : François, fils de Charles Bouchaud et Marie Rouleau. Capture conservée. Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi. Sépulture du 26/10/1777 à vérifier ; prénom François Charles et année 1705 figurent dans des arbres secondaires, mais le baptême indique François et 1706. Relevés Krepla et Sabourault à recouper.",
+      "note": "Naissance le 19/04/1706, baptême le 20/04/1706, acte de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : François, fils de Charles Bouchaud et Marie Rouleau. Capture conservée. Les parents sont dits demeurant à Prailles (lecture probable), paroisse possiblement de Nesdes. Le baptême est enregistré à Saint-Pierre de Sanxay ; le lieu exact de naissance n'est pas établi. Sépulture du 26/10/1777 à vérifier ; prénom François Charles et année 1705 figurent dans des arbres secondaires, mais le baptême indique François et 1706. Relevés Krepla et Sabourault à recouper. Le baptême de Jean du 12/02/1743 à Nesdes nomme François Bouchault et Anne Louise Roulleau, époux, du village de Praille ; capture lue, fichier à importer.",
       "gen": 9,
       "living": false
     },
@@ -318,9 +320,10 @@
         "robert",
         "preuveP11",
         "preuveP12",
-        "preuveP15"
+        "preuveP15",
+        "ad86-b1743-0212"
       ],
-      "note": "",
+      "note": "Le baptême de Jean du 12/02/1743 à Nesdes nomme François Bouchault et Anne Louise Roulleau, époux, du village de Praille ; capture lue, fichier à importer.",
       "gen": 9,
       "living": false
     },
@@ -1799,26 +1802,34 @@
     {
       "child": "jean1742",
       "parent": "fr1706",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "preuveP11",
-        "preuveP12"
+        "preuveP12",
+        "ad86-b1743-0212"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Parents nommés explicitement dans le manuscrit de baptême de Jean ; fichier à importer. L'identification avec Jean décédé en 1815 reste à recouper.",
+      "proofs": [
+        "B1743-0212"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "jean1742",
       "parent": "rouleau",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
         "pcharge",
         "preuveP11",
-        "preuveP12"
+        "preuveP12",
+        "ad86-b1743-0212"
       ],
-      "note": "Relevés supplémentaires disponibles ; acte original non inspecté.",
-      "proofs": []
+      "note": "Parents nommés explicitement dans le manuscrit de baptême de Jean ; fichier à importer. L'identification avec Jean décédé en 1815 reste à recouper.",
+      "proofs": [
+        "B1743-0212"
+      ],
+      "documente_apres_import": true
     },
     {
       "child": "fr1706",
@@ -3008,11 +3019,15 @@
       "b": "rouleau",
       "date": "1738-09-30",
       "place": "Sanxay",
-      "status": "collaboratif",
+      "status": "corrobore",
       "src": [
-        "robert"
+        "robert",
+        "ad86-b1743-0212"
       ],
-      "proofs": []
+      "proofs": [
+        "B1743-0212"
+      ],
+      "note": "Époux nommés dans le baptême de Jean ; date du mariage 30/09/1738 reste à vérifier."
     },
     {
       "a": "charles",
@@ -3863,6 +3878,16 @@
           "pdf": "BOUCHAUD Charles, vers 1675 - 11-05-1751 - Sépulture/complement-vue-43.pdf"
         }
       ]
+    },
+    {
+      "id": "ad86-b1743-0212",
+      "t": "Jean Bouchault — baptême du 12 février 1743",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD86 · Nesdes · registre paroissial · BMS 1718–1760, vue 56/122 selon référence antérieure (cote, vue et lien à confirmer par la visionneuse)",
+      "url": "",
+      "files": [],
+      "note": "Capture du manuscrit lue ; fichiers binaires à importer. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.",
+      "document_id": "B1743-0212"
     }
   ],
   "events": [
@@ -4305,6 +4330,24 @@
       "proofs": [
         "S1751-0511"
       ]
+    },
+    {
+      "date": "1743-02-12",
+      "t": "Baptême de Jean BOUCHAUD",
+      "detail": "Jean, baptisé le 12 février 1743 ; aucune date de naissance distincte n'est donnée. Fils de François BOUCHAUD et d'Anne Louise ROULLEAU, son épouse ; le manuscrit semble écrire Bouchault. BOUCHAUD est la forme normalisée retenue, sans effacer la graphie historique. Les parents sont du village de Praille (lecture concordante avec la piste du baptême de François en 1706). Parrain Jean [Pasquet ?], marraine Françoise Roulleau ; ils ne savent signer. Signature Bourdais, curé de Nesdes (lecture probable).",
+      "persons": [
+        "jean1742",
+        "fr1706",
+        "rouleau"
+      ],
+      "src": [
+        "ad86-b1743-0212"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "B1743-0212"
+      ],
+      "documente_apres_import": true
     }
   ],
   "tasks": [
@@ -4488,7 +4531,7 @@
       "date": "1743-02-12",
       "t": "Baptême Jean Bouchault",
       "place": "Nesdes",
-      "detail": "BMS 1718–1760, vue 56/122, P11."
+      "detail": "Acte du 12/02/1743 retrouvé ; parents François et Anne Louise, Praille. Capture à importer ; confirmer la vue 56/122, la cote et le lien ; recouper avec le mariage de Jean et son décès."
     },
     {
       "id": "T-rec1936-yvonne-pierre",
@@ -4716,9 +4759,15 @@
     {
       "person": "jean1742",
       "kind": "naissance",
-      "value": "Baptême 12 février 1743",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "Baptême 12 février 1743 ; date de naissance non précisée",
+      "status": "corrobore",
+      "proofs": [
+        "B1743-0212"
+      ],
+      "src": [
+        "ad86-b1743-0212"
+      ],
+      "documente_apres_import": true
     },
     {
       "person": "jean1742",

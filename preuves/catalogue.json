@@ -355,6 +355,41 @@
     "primary_person": "jp1832"
   },
   {
+    "id": "B1743-0212",
+    "title": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême",
+    "folder": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême",
+    "archive_title": "Jean Bouchault — baptême du 12 février 1743",
+    "primary_person": "jean1742",
+    "type": "registre paroissial — baptême",
+    "ref": "AD86 · Nesdes · registre paroissial · BMS 1718–1760, vue 56/122 selon référence antérieure (cote, vue et lien à confirmer par la visionneuse)",
+    "date": "1743-02-12",
+    "persons": [
+      "jean1742",
+      "fr1706",
+      "rouleau"
+    ],
+    "facts": [
+      "Jean, baptisé le 12 février 1743 ; aucune date de naissance distincte n'est donnée.",
+      "Fils de François BOUCHAUD et d'Anne Louise ROULLEAU, son épouse ; le manuscrit semble écrire Bouchault. BOUCHAUD est la forme normalisée retenue, sans effacer la graphie historique.",
+      "Les parents sont du village de Praille (lecture concordante avec la piste du baptême de François en 1706).",
+      "Parrain Jean [Pasquet ?], marraine Françoise Roulleau ; ils ne savent signer. Signature Bourdais, curé de Nesdes (lecture probable)."
+    ],
+    "limit": "Capture du manuscrit lue ; fichiers binaires à importer. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.",
+    "transcription": {
+      "proposed_reading": "Le douzième jour de février mil sept cent quarante trois a été baptisé Jean fils de François Bouchault et de Anne Louise Roulleau son épouse du village de Praille. A été parrain Jean [Pasquet ?] et marraine Françoise Roulleau qui ne savent signer. Bourdais [lecture probable], curé de Nesdes.",
+      "normalisation": "BOUCHAUD dans les fiches ; Bouchault (lecture) dans la transcription.",
+      "uncertain": [
+        "Patronyme du parrain",
+        "Signature Bourdais",
+        "Cote et vue exacte non confirmées"
+      ]
+    },
+    "images": [],
+    "local": false,
+    "status": "a_importer",
+    "finalStatus": "original"
+  },
+  {
     "id": "CM1809-14419",
     "title": "BOUCHAUD Jean, vers 1779 - 10/10/1856 - Contrat de mariage 1809 (relevé)",
     "type": "notaire — relevé",
