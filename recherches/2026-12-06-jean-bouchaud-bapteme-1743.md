@@ -15,4 +15,4 @@ La graphie historique Bouchault est conservée dans la transcription ; le nom no
 - Les parents sont du village de Praille (lecture concordante avec la piste du baptême de François en 1706).
 - Parrain Jean [Pasquet ?], marraine Françoise Roulleau ; ils ne savent signer. Signature Bourdais, curé de Nesdes (lecture probable).
 
-**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.
+**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.

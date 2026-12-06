@@ -374,7 +374,7 @@
       "Les parents sont du village de Praille (lecture concordante avec la piste du baptême de François en 1706).",
       "Parrain Jean [Pasquet ?], marraine Françoise Roulleau ; ils ne savent signer. Signature Bourdais, curé de Nesdes (lecture probable)."
     ],
-    "limit": "Capture du manuscrit lue ; fichiers binaires à importer. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.",
+    "limit": "Capture du manuscrit lue ; capture conservée dans le dépôt. Cote, numéro de vue et lien exact de la visionneuse à confirmer. Le baptême nomme explicitement les parents ; le rapprochement avec Jean décédé en 1815 repose aussi sur les autres références et reste à consolider. Le jour exact de naissance, le décès et les autres filiations ne sont pas prouvés par cette pièce.",
     "transcription": {
       "proposed_reading": "Le douzième jour de février mil sept cent quarante trois a été baptisé Jean fils de François Bouchault et de Anne Louise Roulleau son épouse du village de Praille. A été parrain Jean [Pasquet ?] et marraine Françoise Roulleau qui ne savent signer. Bourdais [lecture probable], curé de Nesdes.",
       "normalisation": "BOUCHAUD dans les fiches ; Bouchault (lecture) dans la transcription.",
@@ -384,10 +384,19 @@
         "Cote et vue exacte non confirmées"
       ]
     },
-    "images": [],
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
+    "images": [
+      {
+        "path": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême/page-originale.png"
+      },
+      {
+        "path": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême/acte-bapteme.png",
+        "annotated": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême/annote.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême/dossier.pdf"
   },
   {
     "id": "CM1809-14419",
