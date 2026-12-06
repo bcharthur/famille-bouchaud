@@ -1,6 +1,7 @@
 """Orchestrateur autonome, local, borné et reprenable. Aucun ajout automatique à l'arbre."""
 from __future__ import annotations
-import argparse, json, re, sys, time
+import argparse, json, re, os
+from contextlib import contextmanager
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from html import escape
@@ -41,6 +42,10 @@ def plan(tree, report):
             out.append(task('mariages',[surname(n) for n in c['names']],c['id']))
         if place:
             out.append(task('gallica',[surname(name),place],c['id']))
+            if c['kind'] in ('naissance','mariage','deces') and y:
+                out.append(task('archives',[place,'état civil',str(y)],c['id']))
+            if c['kind']=='naissance' and y and 1850<=y<=1906:
+                out.append(task('archives',['Parthenay','registres matricules',str(y+20)],c['id']))
         if surname(name).lower()=='bouchaud' and place:
             out.append(task('gallica',['Bouchault',place],c['id']))
     return out
@@ -235,6 +240,25 @@ def campaign(root, rounds, budget, offline, retry_blocked=False, vision=False):
     print(json.dumps(save_report(base,state),ensure_ascii=False))
     print('Rapport autonome :',base/'auto.html')
 
+@contextmanager
+def campaign_lock(root):
+    """Verrou noyau, libéré automatiquement après arrêt brutal du processus."""
+    path=root/'preuves/moteur/auto.lock';path.parent.mkdir(parents=True,exist_ok=True)
+    with path.open('a+b') as f:
+        if f.tell()==0:f.write(b'0');f.flush()
+        f.seek(0)
+        if os.name=='nt':
+            import msvcrt
+            try:msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+            except OSError as e:raise BlockingIOError('Campagne verrouillée') from e
+            try:yield
+            finally:f.seek(0);msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
+        else:
+            import fcntl
+            fcntl.flock(f.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+            try:yield
+            finally:fcntl.flock(f.fileno(),fcntl.LOCK_UN)
+
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--root',default='.');p.add_argument('--rounds',type=int,default=5)
@@ -244,14 +268,10 @@ def main(argv=None):
     if not 1<=a.rounds<=30 or not 1<=a.budget<=120:p.error('Budget hors limites')
     if engine.doctor()!=0:p.error('Installer Tesseract et le français avant la campagne')
     root=Path(a.root).resolve()
-    # Exclusive lock prevents simultaneous writes; after an abnormal termination,
-    # remove this lock manually only after ensuring the other process has stopped.
-    lock=root/'preuves/moteur/auto.lock';lock.parent.mkdir(parents=True,exist_ok=True)
     try:
-        with lock.open('x') as f:f.write(now())
-    except FileExistsError:p.error('Campagne déjà en cours ou verrou résiduel : '+str(lock))
-    try:campaign(root,a.rounds,a.budget,a.offline,a.retry_blocked,a.vision)
-    finally:lock.unlink(missing_ok=True)
+        with campaign_lock(root):
+            campaign(root,a.rounds,a.budget,a.offline,a.retry_blocked,a.vision)
+    except BlockingIOError:p.error('Une autre campagne est déjà en cours.')
     return 0
 
 if __name__=='__main__':raise SystemExit(main())
