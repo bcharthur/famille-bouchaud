@@ -10,4 +10,10 @@ Lecture sélective : « Le dix neuf avril mil sept cent six est né et le jour s
 - Fils de Charles Bouchaud et de Marie Rouleau, son épouse.
 - Parrain François Bouchault et marraine Anne Galand (graphies à confirmer).
 
-**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+**Limites :** Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.
+
+## Documents conservés
+
+[Image originale](acte-bapteme.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [SHA-256](SHA256SUMS.txt)
+
+![Acte de baptême](acte-bapteme.png)

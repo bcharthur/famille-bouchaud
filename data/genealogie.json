@@ -302,7 +302,7 @@
         "preuveP16",
         "ad86-b1706-0420"
       ],
-      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé. Manuscrit de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : naissance le 19/04/1706, baptême le 20/04/1706 ; prénom François, fils de Charles Bouchaud et Marie Rouleau. Capture lue, fichier à importer.",
+      "note": "Baptême 19 avril 1706 selon arbre Sabourault ; naissance parfois estimée 1705. Relevés Krepla : baptême et mariage nomment Charles et Marie Roulleau. Voir P14–P16 ; autres paginations à recouper. Prénom François Charles dans etienne2, François dans relevé. Manuscrit de Saint-Pierre de Sanxay, collection communale 4332, vue 5/108 : naissance le 19/04/1706, baptême le 20/04/1706 ; prénom François, fils de Charles Bouchaud et Marie Rouleau. Capture lue, capture conservée dans le dépôt.",
       "gen": 9,
       "living": false
     },
@@ -1822,7 +1822,7 @@
     {
       "child": "fr1706",
       "parent": "charles",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "robert",
@@ -1830,16 +1830,15 @@
         "preuveP15",
         "ad86-b1706-0420"
       ],
-      "note": "Filiation nommée dans le baptême original ; capture lue, fichier à importer.",
+      "note": "Filiation nommée dans le baptême original ; capture lue, capture conservée dans le dépôt.",
       "proofs": [
         "B1706-0420"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "fr1706",
       "parent": "marier",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "robert",
@@ -1847,11 +1846,10 @@
         "preuveP15",
         "ad86-b1706-0420"
       ],
-      "note": "Filiation nommée dans le baptême original ; capture lue, fichier à importer.",
+      "note": "Filiation nommée dans le baptême original ; capture lue, capture conservée dans le dépôt.",
       "proofs": [
         "B1706-0420"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "charles",
@@ -3787,11 +3785,13 @@
     {
       "id": "ad86-b1706-0420",
       "t": "François Bouchaud — acte de baptême du 20 avril 1706",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD86 · Sanxay, Saint-Pierre · collection communale 4332 · BMS 1706–1714 · vue 5/108 · ARK vta2df548f61c77aed0",
       "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vta2df548f61c77aed0/daogrp/0/1/idsearch:RECH_b98551f9cbe5b0c7c188acf456d2ca06?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F%2F28387%2Fvta2df548f61c77aed0%2Fcanvas%2F0%2F5&vx=1447.55&vy=-486.657&vr=0&vz=7.15181",
-      "files": [],
-      "note": "Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.",
+      "files": [
+        "preuves/BOUCHAUD François, 19-04-1706 - 26-10-1777 (à confirmer) - Baptême/acte-bapteme.png"
+      ],
+      "note": "Capture du manuscrit lue ; capture conservée dans le dépôt. Le lieu-dit et les graphies des parrain et marraine restent à relire. La sépulture de 1777, la filiation de Jean (1743) et les dates de vie des parents ne sont pas prouvées par cet acte.",
       "document_id": "B1706-0420"
     }
   ],
@@ -3871,11 +3871,10 @@
         "robert",
         "ad86-b1706-0420"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "B1706-0420"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "date": "1789-03-01",
@@ -4633,14 +4632,13 @@
       "person": "fr1706",
       "kind": "naissance",
       "value": "Naissance le 19 avril 1706 ; baptême le 20 avril 1706",
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "B1706-0420"
       ],
       "src": [
         "ad86-b1706-0420"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "person": "fr1706",
