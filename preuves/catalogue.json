@@ -1,45 +1,7 @@
 [
   {
-    "id": "M1888-661",
-    "title": "Ambroise Bouchaud (1868) — registre matricule",
-    "type": "militaire",
-    "ref": "AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547",
-    "date": "1888",
-    "url": "https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433",
-    "persons": [
-      "amb1868",
-      "jp1832",
-      "allard"
-    ],
-    "facts": [
-      "Naissance déclarée : 27 février 1868, Ménigoute.",
-      "Fils de Jean-Pierre et de Françoise Allard ; cultivateur.",
-      "Matricule 661, taille 1,67 m ; dispense, frère au service ; exercices au 114e régiment d’infanterie."
-    ],
-    "limit": "Reproduction du matricule, pas un acte civil de naissance. Le frère n'est pas identifié ; aucune participation à des combats établie.",
-    "images": [
-      {
-        "path": "M1888-661/r_646_2_179.jpg",
-        "annotated": "M1888-661/annote.png"
-      },
-      {
-        "path": "M1888-661/etat-civil.png"
-      },
-      {
-        "path": "M1888-661/signalement.png"
-      },
-      {
-        "path": "M1888-661/services.png"
-      }
-    ],
-    "pdf": "M1888-661/dossier.pdf",
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
-  },
-  {
     "id": "M1923-936",
-    "title": "Ambroise Bouchaud (1903) — registre matricule",
+    "title": "BOUCHAUD Ambroise, 12/05/1903 - 12/10/1977 (à confirmer) - Militaire 1923",
     "type": "militaire",
     "ref": "AD79 · Niort · R 759 · matricule 936 · vue 516/588",
     "date": "1923",
@@ -57,102 +19,31 @@
     "limit": "Reproduction du matricule, pas un acte civil de naissance ; participation à des combats non établie.",
     "images": [
       {
-        "path": "M1923-936/r_759_516.jpg",
-        "annotated": "M1923-936/annote.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923/r_759_516.jpg"
       },
       {
-        "path": "M1923-936/etat-civil.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923/etat-civil.png"
       },
       {
-        "path": "M1923-936/services.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923/services.png"
       },
       {
-        "path": "M1923-936/conseil-revision.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923/conseil-revision.png"
       },
       {
-        "path": "M1923-936/capture-page.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923/capture-page.png"
       }
     ],
-    "pdf": "M1923-936/dossier.pdf",
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
-  },
-  {
-    "id": "S1903-73",
-    "title": "Jean-Pierre Bouchaud — déclaration de succession",
-    "type": "succession",
-    "ref": "AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73",
-    "date": "1903-09-15",
-    "url": "https://www.geneanet.org/registres/view/1144007/103",
-    "persons": [
-      "jp1832",
-      "allard",
-      "fr1862",
-      "alexandrine",
-      "alex1866",
-      "amb1868",
-      "theophile",
-      "antonin",
-      "celine"
-    ],
-    "facts": [
-      "Jean-Pierre, 71 ans, époux de Françoise Allard ; décès en mars 1903 (jour à recouper).",
-      "Sept enfants héritiers désignés ; mariage en mai 1859.",
-      "Ambroise, Alexandre, Théophile et Céline résident au Moulin Neuf.",
-      "Terre d’environ un hectare à Sanxay, évaluée à 1 000 F ; 304 F de base restante aux sept enfants."
-    ],
-    "limit": "Vues 103 droite et 104 gauche uniquement. Ne prouve ni les parents de Jean-Pierre, ni la propriété du Moulin Neuf. La date civile du décès et le toponyme restent à contrôler.",
-    "images": [
-      {
-        "path": "S1903-73/3_q_26_132_103.jpg",
-        "annotated": "S1903-73/annote.png"
-      },
-      {
-        "path": "S1903-73/3_q_26_132_104.jpg"
-      }
-    ],
-    "pdf": "S1903-73/dossier.pdf",
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
-  },
-  {
-    "id": "S1944-384",
-    "title": "Ambroise Bouchaud (1868) — table des successions et absences",
-    "type": "succession (table)",
-    "ref": "AD79 · Parthenay · 3 Q 19/482 · entrée 384",
-    "date": "1944-05",
-    "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
-    "persons": [
-      "amb1868",
-      "bigot"
-    ],
-    "facts": [
-      "Ambroise Bouchaud, cultivateur, 76 ans, Ménigoute (Bois-Pouvreau).",
-      "Décès en mai 1944 ; Bigot Germanie Angèle mentionnée."
-    ],
-    "limit": "Extrait photographié de la table, pas la déclaration de mutation par décès. Jour exact et préfixe matrimonial à relire ; ne prouve aucune propriété au Bois-Pouvreau. Correspondance exacte de la vue du lien à contrôler.",
-    "images": [
-      {
-        "path": "S1944-384/table-page.png",
-        "annotated": "S1944-384/annote.png"
-      },
-      {
-        "path": "S1944-384/extrait-1.png"
-      },
-      {
-        "path": "S1944-384/extrait-2.png"
-      }
-    ],
-    "pdf": "S1944-384/dossier.pdf",
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "partiel"
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "archive_title": "Ambroise Bouchaud (1903) — registre matricule",
+    "folder": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Militaire 1923",
+    "primary_person": "amb1903"
   },
   {
     "id": "R1936-16",
-    "title": "Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche",
+    "title": "BOUCHAUD Ambroise, 12/05/1903 - 12/10/1977 (à confirmer) - Recensement 1936 (plusieurs foyers)",
     "type": "recensement",
     "ref": "AD79 · 6 M 233 · vue 16/19 · individus 884–900",
     "date": "1936",
@@ -180,58 +71,168 @@
     "limit": "Le statut patron démontre une activité indépendante, pas un titre de propriété. Les parents d'Yvonne, Pierre et Marie ne sont pas explicitement donnés. Les filles et fils sont désignés par rapport au chef du ménage ; la maternité reste à vérifier. Les prénoms et toponymes difficiles sont signalés dans le rapport. Aucun rapprochement Moïse/Michel.",
     "images": [
       {
-        "path": "R1936-16/6_m_233_16.jpg",
-        "annotated": "R1936-16/annote.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Recensement 1936 (plusieurs foyers)/6_m_233_16.jpg"
       },
       {
-        "path": "R1936-16/foyer-chauviere.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Recensement 1936 (plusieurs foyers)/foyer-chauviere.png"
       },
       {
-        "path": "R1936-16/bois-pouvreau.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Recensement 1936 (plusieurs foyers)/bois-pouvreau.png"
       },
       {
-        "path": "R1936-16/la-roche.png"
-      }
-    ],
-    "pdf": "R1936-16/dossier.pdf",
-    "local": false,
-    "status": "a_importer",
-    "finalStatus": "original"
-  },
-  {
-    "id": "D1856-21",
-    "title": "Jean Bouchaud (vers 1779) — acte de décès n°21",
-    "type": "état civil — décès",
-    "ref": "AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961",
-    "date": "1856-10-10",
-    "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27",
-    "persons": [
-      "jean1779",
-      "jean1742",
-      "sinvet",
-      "artault",
-      "pierre1812"
-    ],
-    "facts": [
-      "Décès le 10 octobre 1856 à midi, déclaré à quatre heures du soir ; âgé de 77 ans, cultivateur, né à Ménigoute selon l'acte.",
-      "Époux de Radegonde Victoire Artault ; fils de feu Jean et de Jeanne (graphie Seivet/Saivet à confirmer).",
-      "Pierre Bouchaud, cultivateur âgé de 44 ans, est déclaré fils du défunt ; un second déclarant de 32 ans est désigné gendre (nom à confirmer)."
-    ],
-    "limit": "Capture de l'acte lue le 06/12/2026 ; capture source conservée dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
-    "images": [
-      {
-        "path": "D1856-21/acte-deces.png",
-        "annotated": "D1856-21/annote.png"
+        "path": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Recensement 1936 (plusieurs foyers)/la-roche.png"
       }
     ],
     "local": true,
     "status": "original",
     "finalStatus": "original",
-    "pdf": "D1856-21/dossier.pdf"
+    "archive_title": "Recensement de Ménigoute en 1936 — Bois-Pouvreau, foyer Chauvière et La Roche",
+    "folder": "BOUCHAUD Ambroise, 12-05-1903 - 12-10-1977 (à confirmer) - Recensement 1936 (plusieurs foyers)",
+    "primary_person": "amb1903"
+  },
+  {
+    "id": "M1888-661",
+    "title": "BOUCHAUD Ambroise, 27/02/1868 - 28/05/1944 (à confirmer) - Militaire 1888",
+    "type": "militaire",
+    "ref": "AD79 · Parthenay · R 646-2 · matricule 661 · vue 179/547",
+    "date": "1888",
+    "url": "https://www.geneanet.org/registres/view/1141645/179?individu_filter=31704433",
+    "persons": [
+      "amb1868",
+      "jp1832",
+      "allard"
+    ],
+    "facts": [
+      "Naissance déclarée : 27 février 1868, Ménigoute.",
+      "Fils de Jean-Pierre et de Françoise Allard ; cultivateur.",
+      "Matricule 661, taille 1,67 m ; dispense, frère au service ; exercices au 114e régiment d’infanterie."
+    ],
+    "limit": "Reproduction du matricule, pas un acte civil de naissance. Le frère n'est pas identifié ; aucune participation à des combats établie.",
+    "images": [
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Militaire 1888/r_646_2_179.jpg"
+      },
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Militaire 1888/etat-civil.png"
+      },
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Militaire 1888/signalement.png"
+      },
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Militaire 1888/services.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "archive_title": "Ambroise Bouchaud (1868) — registre matricule",
+    "folder": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Militaire 1888",
+    "primary_person": "amb1868"
+  },
+  {
+    "id": "S1944-384",
+    "title": "BOUCHAUD Ambroise, 27/02/1868 - 28/05/1944 (à confirmer) - Table des successions 1944",
+    "type": "succession (table)",
+    "ref": "AD79 · Parthenay · 3 Q 19/482 · entrée 384",
+    "date": "1944-05",
+    "url": "https://www.geneanet.org/registres/view/1146567/32?individu_filter=62308339",
+    "persons": [
+      "amb1868",
+      "bigot"
+    ],
+    "facts": [
+      "Ambroise Bouchaud, cultivateur, 76 ans, Ménigoute (Bois-Pouvreau).",
+      "Décès en mai 1944 ; Bigot Germanie Angèle mentionnée."
+    ],
+    "limit": "Extrait photographié de la table, pas la déclaration de mutation par décès. Jour exact et préfixe matrimonial à relire ; ne prouve aucune propriété au Bois-Pouvreau. Correspondance exacte de la vue du lien à contrôler.",
+    "images": [
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Table des successions 1944/table-page.png"
+      },
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Table des successions 1944/extrait-1.png"
+      },
+      {
+        "path": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Table des successions 1944/extrait-2.png"
+      }
+    ],
+    "local": true,
+    "status": "partiel",
+    "finalStatus": "partiel",
+    "archive_title": "Ambroise Bouchaud (1868) — table des successions et absences",
+    "folder": "BOUCHAUD Ambroise, 27-02-1868 - 28-05-1944 (à confirmer) - Table des successions 1944",
+    "primary_person": "amb1868"
+  },
+  {
+    "id": "T1832-JP",
+    "title": "BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Naissance (table annuelle, acte manquant)",
+    "type": "état civil — table annuelle",
+    "ref": "AD79 · Ménigoute · table annuelle des naissances 1832 · entrée Bouchaud Jean Pierre, 20 mars · cote et vue à compléter",
+    "date": "1832-03-20",
+    "persons": [
+      "jp1832"
+    ],
+    "facts": [
+      "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832.",
+      "L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera."
+    ],
+    "limit": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, capture conservée.",
+    "images": [
+      {
+        "path": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Naissance (table annuelle, acte manquant)/table.png"
+      }
+    ],
+    "local": true,
+    "status": "partiel",
+    "finalStatus": "partiel",
+    "pdf": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Naissance (table annuelle, acte manquant)/dossier.pdf",
+    "archive_title": "Jean-Pierre Bouchaud — entrée de la table des naissances",
+    "folder": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Naissance (table annuelle, acte manquant)",
+    "primary_person": "jp1832"
+  },
+  {
+    "id": "S1903-73",
+    "title": "BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Succession 1903",
+    "type": "succession",
+    "ref": "AD79 · Ménigoute · 3 Q 26/132 · vues 103–104 · déclaration n°73",
+    "date": "1903-09-15",
+    "url": "https://www.geneanet.org/registres/view/1144007/103",
+    "persons": [
+      "jp1832",
+      "allard",
+      "fr1862",
+      "alexandrine",
+      "alex1866",
+      "amb1868",
+      "theophile",
+      "antonin",
+      "celine"
+    ],
+    "facts": [
+      "Jean-Pierre, 71 ans, époux de Françoise Allard ; décès en mars 1903 (jour à recouper).",
+      "Sept enfants héritiers désignés ; mariage en mai 1859.",
+      "Ambroise, Alexandre, Théophile et Céline résident au Moulin Neuf.",
+      "Terre d’environ un hectare à Sanxay, évaluée à 1 000 F ; 304 F de base restante aux sept enfants."
+    ],
+    "limit": "Vues 103 droite et 104 gauche uniquement. Ne prouve ni les parents de Jean-Pierre, ni la propriété du Moulin Neuf. La date civile du décès et le toponyme restent à contrôler.",
+    "images": [
+      {
+        "path": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Succession 1903/3_q_26_132_103.jpg"
+      },
+      {
+        "path": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Succession 1903/3_q_26_132_104.jpg"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "archive_title": "Jean-Pierre Bouchaud — déclaration de succession",
+    "folder": "BOUCHAUD Jean-Pierre, 19-03-1832 (présumée) - 25-03-1903 (à confirmer) - Succession 1903",
+    "primary_person": "jp1832"
   },
   {
     "id": "CM1809-14419",
-    "title": "Jean Bouchault × Radégonde Victoire Artault — contrat de mariage (relevé)",
+    "title": "BOUCHAUD Jean, vers 1779 - 10/10/1856 - Contrat de mariage 1809 (relevé)",
     "type": "notaire — relevé",
     "ref": "AD79 · 3 E 14419 · Ménigoute · Pierre Joseph Pélisson (père) · 14/10/1809 · relevé n°250755",
     "date": "1809-10-14",
@@ -252,20 +253,87 @@
     "limit": "Relevé nominatif et inventaire uniquement, manuscrit non obtenu. Ne prouve pas la célébration du mariage civil du 07/11/1809. Captures du relevé et de l’inventaire conservées ; manuscrit absent.",
     "images": [
       {
-        "path": "CM1809-14419/releve.png"
+        "path": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Contrat de mariage 1809 (relevé)/releve.png"
       },
       {
-        "path": "CM1809-14419/inventaire.png"
+        "path": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Contrat de mariage 1809 (relevé)/inventaire.png"
       }
     ],
     "local": true,
     "status": "partiel",
     "finalStatus": "partiel",
-    "pdf": "CM1809-14419/dossier.pdf"
+    "pdf": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Contrat de mariage 1809 (relevé)/dossier.pdf",
+    "archive_title": "Jean Bouchault × Radégonde Victoire Artault — contrat de mariage (relevé)",
+    "folder": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Contrat de mariage 1809 (relevé)",
+    "primary_person": "jean1779"
+  },
+  {
+    "id": "D1856-21",
+    "title": "BOUCHAUD Jean, vers 1779 - 10/10/1856 - Décès",
+    "type": "état civil — décès",
+    "ref": "AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961",
+    "date": "1856-10-10",
+    "url": "https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27",
+    "persons": [
+      "jean1779",
+      "jean1742",
+      "sinvet",
+      "artault",
+      "pierre1812"
+    ],
+    "facts": [
+      "Décès le 10 octobre 1856 à midi, déclaré à quatre heures du soir ; âgé de 77 ans, cultivateur, né à Ménigoute selon l'acte.",
+      "Époux de Radegonde Victoire Artault ; fils de feu Jean et de Jeanne (graphie Seivet/Saivet à confirmer).",
+      "Pierre Bouchaud, cultivateur âgé de 44 ans, est déclaré fils du défunt ; un second déclarant de 32 ans est désigné gendre (nom à confirmer)."
+    ],
+    "limit": "Capture de l'acte lue le 06/12/2026 ; capture source conservée dans le dépôt. La naissance exacte, le lieu-dit et le nom du gendre restent à vérifier. Ne nomme pas Jean-Pierre et ne prouve donc pas sa filiation. Les dates propres aux parents ne sont pas attestées par cet acte.",
+    "images": [
+      {
+        "path": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Décès/acte-deces.png",
+        "annotated": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Décès/annote.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Décès/dossier.pdf",
+    "archive_title": "Jean Bouchaud (vers 1779) — acte de décès n°21",
+    "folder": "BOUCHAUD Jean, vers 1779 - 10-10-1856 - Décès",
+    "primary_person": "jean1779"
+  },
+  {
+    "id": "N1832-13",
+    "title": "BOUCHAUD Louis, 22/04/1832 - décès inconnu - Naissance",
+    "type": "état civil — naissance",
+    "ref": "AD79 · Ménigoute · naissances 1832 · acte n°13 du 23/04/1832 · cote et vue à compléter",
+    "date": "1832-04-23",
+    "persons": [
+      "louis1832",
+      "francois1804-candidat",
+      "radegonde-sem-candidat"
+    ],
+    "facts": [
+      "Louis Bouchaud, né la veille de la déclaration du 23 avril 1832 (22 avril), vers cinq heures du soir.",
+      "Père François Bouchaud, cultivateur, 28 ans ; mère Radegonde, patronyme à confirmer (lecture provisoire Semeté).",
+      "Témoins Pierre Bouchaud, 39 ans, et Jean Bouchaud, 53 ans, cultivateurs. Identités non établies."
+    ],
+    "limit": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture conservée, cote et vue à compléter.",
+    "images": [
+      {
+        "path": "BOUCHAUD Louis, 22-04-1832 - décès inconnu - Naissance/acte.png"
+      }
+    ],
+    "local": true,
+    "status": "original",
+    "finalStatus": "original",
+    "pdf": "BOUCHAUD Louis, 22-04-1832 - décès inconnu - Naissance/dossier.pdf",
+    "archive_title": "Louis Bouchaud — naissance, acte n°13",
+    "folder": "BOUCHAUD Louis, 22-04-1832 - décès inconnu - Naissance",
+    "primary_person": "louis1832"
   },
   {
     "id": "N1819-0215",
-    "title": "Marie Anne Bouchaud — naissance et table annuelle",
+    "title": "BOUCHAUD Marie Anne, 14/02/1819 - 1901 (à confirmer) - Naissance",
     "type": "état civil — naissance",
     "ref": "AD79 · Ménigoute · naissances 1819 · acte du 15/02/1819 ; table annuelle 1819–1820 · cote et vues à compléter",
     "date": "1819-02-15",
@@ -284,20 +352,23 @@
     "limit": "Captures lues, cote et vues à compléter, captures conservées. Le lieu-dit exact reste à relire. Le décès de 1901 provient d'un arbre collaboratif, non de l'acte.",
     "images": [
       {
-        "path": "N1819-0215/acte.png"
+        "path": "BOUCHAUD Marie Anne, 14-02-1819 - 1901 (à confirmer) - Naissance/acte.png"
       },
       {
-        "path": "N1819-0215/table.png"
+        "path": "BOUCHAUD Marie Anne, 14-02-1819 - 1901 (à confirmer) - Naissance/table.png"
       }
     ],
     "local": true,
     "status": "original",
     "finalStatus": "original",
-    "pdf": "N1819-0215/dossier.pdf"
+    "pdf": "BOUCHAUD Marie Anne, 14-02-1819 - 1901 (à confirmer) - Naissance/dossier.pdf",
+    "archive_title": "Marie Anne Bouchaud — naissance et table annuelle",
+    "folder": "BOUCHAUD Marie Anne, 14-02-1819 - 1901 (à confirmer) - Naissance",
+    "primary_person": "marieanne1819"
   },
   {
     "id": "N1821-0115",
-    "title": "Radegonde Bouchaud — acte de naissance",
+    "title": "BOUCHAUD Radegonde, 15/01/1821 - décès inconnu - Naissance",
     "type": "état civil — naissance",
     "ref": "AD79 · Ménigoute · naissances 1821 · acte du 15/01/1821 · cote et vue à compléter",
     "date": "1821-01-15",
@@ -314,63 +385,15 @@
     "limit": "Capture conservée, cote et vue à compléter. Toponyme et âges des témoins à relire. Ne prouve pas la parenté de Jean-Pierre.",
     "images": [
       {
-        "path": "N1821-0115/acte.png"
+        "path": "BOUCHAUD Radegonde, 15-01-1821 - décès inconnu - Naissance/acte.png"
       }
     ],
     "local": true,
     "status": "original",
     "finalStatus": "original",
-    "pdf": "N1821-0115/dossier.pdf"
-  },
-  {
-    "id": "N1832-13",
-    "title": "Louis Bouchaud — naissance, acte n°13",
-    "type": "état civil — naissance",
-    "ref": "AD79 · Ménigoute · naissances 1832 · acte n°13 du 23/04/1832 · cote et vue à compléter",
-    "date": "1832-04-23",
-    "persons": [
-      "louis1832",
-      "francois1804-candidat",
-      "radegonde-sem-candidat"
-    ],
-    "facts": [
-      "Louis Bouchaud, né la veille de la déclaration du 23 avril 1832 (22 avril), vers cinq heures du soir.",
-      "Père François Bouchaud, cultivateur, 28 ans ; mère Radegonde, patronyme à confirmer (lecture provisoire Semeté).",
-      "Témoins Pierre Bouchaud, 39 ans, et Jean Bouchaud, 53 ans, cultivateurs. Identités non établies."
-    ],
-    "limit": "Autre foyer Bouchaud ; aucun rattachement aux ancêtres directs démontré. Jean témoin pourrait correspondre par l'âge mais homonymie possible. Capture conservée, cote et vue à compléter.",
-    "images": [
-      {
-        "path": "N1832-13/acte.png"
-      }
-    ],
-    "local": true,
-    "status": "original",
-    "finalStatus": "original",
-    "pdf": "N1832-13/dossier.pdf"
-  },
-  {
-    "id": "T1832-JP",
-    "title": "Jean-Pierre Bouchaud — entrée de la table des naissances",
-    "type": "état civil — table annuelle",
-    "ref": "AD79 · Ménigoute · table annuelle des naissances 1832 · entrée Bouchaud Jean Pierre, 20 mars · cote et vue à compléter",
-    "date": "1832-03-20",
-    "persons": [
-      "jp1832"
-    ],
-    "facts": [
-      "Entrée « Bouchaud, Jean Pierre » au 20 mars 1832.",
-      "L'en-tête indique la date des actes. Une naissance le 19 mars suivie d'une déclaration le 20 est plausible, mais seul l'acte le confirmera."
-    ],
-    "limit": "Table annuelle uniquement : ne nomme aucun parent, ne prouve ni le jour exact de naissance ni l'identité avec l'époux de Françoise Allard. Cote et vue à compléter, capture conservée.",
-    "images": [
-      {
-        "path": "T1832-JP/table.png"
-      }
-    ],
-    "local": true,
-    "status": "partiel",
-    "finalStatus": "partiel",
-    "pdf": "T1832-JP/dossier.pdf"
+    "pdf": "BOUCHAUD Radegonde, 15-01-1821 - décès inconnu - Naissance/dossier.pdf",
+    "archive_title": "Radegonde Bouchaud — acte de naissance",
+    "folder": "BOUCHAUD Radegonde, 15-01-1821 - décès inconnu - Naissance",
+    "primary_person": "radegonde1821"
   }
 ]

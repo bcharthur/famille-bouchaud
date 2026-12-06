@@ -3,7 +3,7 @@
 ## D1856-21 — acte de décès
 - AD79 · Ménigoute · D 1853–1872 · vue 27/178 · acte n°21 · ARK vta185a233b9e8cf961
 - [Visionneuse](https://archives-deux-sevres-vienne.fr/ark:/58825/vta185a233b9e8cf961/daogrp/0/1?id=https%3A%2F%2Farchives-deux-sevres-vienne.fr%2Fark%3A%2F58825%2Fvta185a233b9e8cf961%2Fcanvas%2F0%2F27)
-- Capture fournie par Arthur, lue le 06/12/2026. Image à importer : `preuves/D1856-21/acte-deces.png`.
+- Capture fournie par Arthur, lue le 06/12/2026. Image conservée : `preuves/BOUCHAUD Jean, vers 1779 - 10-10-1856 - Décès/acte-deces.png`.
 
 ### Transcription sélective (orthographe modernisée ; crochets = lecture incertaine)
 « L'an mil huit cent cinquante-six, le dix du mois d'octobre, sur les quatre heures du soir […] sont comparus Pierre Bouchaud, âgé de quarante-quatre ans […] profession de cultivateur, qui a dit être fils du défunt ; et Pierre [nom à confirmer], âgé de trente-deux ans […] profession de cultivateur, qui a dit être gendre du défunt ; lesquels ont déclaré que Jean Bouchaud, profession de cultivateur, est décédé dans cette commune, aujourd'hui […] à midi, âgé de soixante-dix-sept ans, né à Ménigoute, département des Deux-Sèvres, de son vivant époux de Radegonde Victoire Artault […] fils de feu Jean et de Jeanne [Seivet/Saivet] […] les déclarants, signé le présent acte après qu'il leur en a été fait lecture. »
