@@ -14,4 +14,10 @@ AD79 · Ménigoute · état civil, naissances 1832 · acte du 20 mars (n° 8, le
 - L'âge du père semble être « quarante-trois ans » : divergence avec ses 39 ans en 1819 et 77 ans en 1856 (naissance vers 1779). Lecture et âge à recouper ; ne pas modifier la date de naissance du père sur ce seul indice.
 - Témoins Pierre [Billerot ?], domestique, et François Pin [lecture probable], maréchal âgé de 50 ans. Fin de l'acte sur le second fragment ; signature Pin et Denis Allard (lecture probable).
 
-**Limites :** Deux fragments de l'acte lus ; fichiers binaires à importer. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.
+**Limites :** Deux fragments de l'acte lus ; captures conservées dans le dépôt. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.
+
+## Documents conservés
+
+[Acte original](acte-naissance.png) · [Suite](suite-acte.png) · [Annotation](annote.png) · [PDF](dossier.pdf) · [Transcription](transcription.md) · [SHA-256](SHA256SUMS.txt)
+
+![Filiation surlignée](annote.png)

@@ -2,7 +2,7 @@
 
 [Retour à l'arbre](../README.md) · [Catalogue JSON](catalogue.json)
 
-**15 dossiers référencés, dont 14 avec fichiers : 31 images sources, 5 annotations et 9 PDF principaux de consultation.**
+**15 dossiers, 33 images sources, 6 annotations et 10 PDF principaux de consultation.**
 
 Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dans les dossiers pour Windows, en barres obliques dans l'index. Dates présumées, approximatives ou inconnues signalées. Les dates de l'arbre ne sont pas toutes attestées par chaque pièce. Identifiants historiques conservés dans le catalogue et les ancres. Un document est conservé une seule fois sous sa personne principale ; l'index le rattache aussi aux autres personnes associées. Les noms et les octets des images/PDF existants restent inchangés.
 
@@ -16,7 +16,7 @@ Format : **NOM Prénom, naissance - décès - Type d'acte**. Dates en tirets dan
 | [BOUCHAUD Ambroise, 27/02/1868 - 28/05/1944 (à confirmer) - Table des successions 1944](BOUCHAUD%20Ambroise%2C%2027-02-1868%20-%2028-05-1944%20(%C3%A0%20confirmer)%20-%20Table%20des%20successions%201944/README.md) | 3 | Non disponible |
 | [BOUCHAUD Charles, vers 1675 - 11/05/1751 - Sépulture](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/README.md) | 2 | [PDF](BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/dossier.pdf) |
 | [BOUCHAUD François, 19/04/1706 - 26/10/1777 (à confirmer) - Baptême](BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20(%C3%A0%20confirmer)%20-%20Bapt%C3%AAme/README.md) | 1 | [PDF](BOUCHAUD%20Fran%C3%A7ois%2C%2019-04-1706%20-%2026-10-1777%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/dossier.pdf) |
-| [BOUCHAUD Jean-Pierre, 19/03/1832 - 25/03/1903 (à confirmer) - Naissance](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20-%2025-03-1903%20%28%C3%A0%20confirmer%29%20-%20Naissance/README.md) | À importer | À importer |
+| [BOUCHAUD Jean-Pierre, 19/03/1832 - 25/03/1903 (à confirmer) - Naissance](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20-%2025-03-1903%20%28%C3%A0%20confirmer%29%20-%20Naissance/README.md) | 2 | [PDF](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20-%2025-03-1903%20%28%C3%A0%20confirmer%29%20-%20Naissance/dossier.pdf) |
 | [BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Naissance (table annuelle, acte manquant)](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20(pr%C3%A9sum%C3%A9e)%20-%2025-03-1903%20(%C3%A0%20confirmer)%20-%20Naissance%20(table%20annuelle%2C%20acte%20manquant)/README.md) | 1 | [PDF](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20(pr%C3%A9sum%C3%A9e)%20-%2025-03-1903%20(%C3%A0%20confirmer)%20-%20Naissance%20(table%20annuelle%2C%20acte%20manquant)/dossier.pdf) |
 | [BOUCHAUD Jean-Pierre, 19/03/1832 (présumée) - 25/03/1903 (à confirmer) - Succession 1903](BOUCHAUD%20Jean-Pierre%2C%2019-03-1832%20(pr%C3%A9sum%C3%A9e)%20-%2025-03-1903%20(%C3%A0%20confirmer)%20-%20Succession%201903/README.md) | 2 | Non disponible |
 | [BOUCHAUD Jean, vers 1743 - septembre 1815 (à confirmer) - Baptême](BOUCHAUD%20Jean%2C%20vers%201743%20-%20septembre%201815%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/README.md) | 2 | [PDF](BOUCHAUD%20Jean%2C%20vers%201743%20-%20septembre%201815%20%28%C3%A0%20confirmer%29%20-%20Bapt%C3%AAme/dossier.pdf) |

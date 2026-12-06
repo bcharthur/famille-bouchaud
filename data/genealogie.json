@@ -177,7 +177,7 @@
         "ad79-t1832-jp",
         "ad79-n1832-0320"
       ],
-      "note": "Naissance le 19/03/1832 à 16 h, déclaration le 20/03 à 10 h, Ménigoute, vue 170/212 et suite. Parents Jean Bouchaud et Radegonde Victoire Artault, explicitement nommés. Capture lue, fichier à importer. Âge du père discordant à recouper. Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay ; acte de décès à obtenir.",
+      "note": "Naissance le 19/03/1832 à 16 h, déclaration le 20/03 à 10 h, Ménigoute, vue 170/212 et suite. Parents Jean Bouchaud et Radegonde Victoire Artault, explicitement nommés. Capture lue, capture conservée dans le dépôt. Âge du père discordant à recouper. Succession 1903, vues 103–104 : épouse, sept héritiers, bien foncier à Sanxay ; acte de décès à obtenir.",
       "gen": 6,
       "living": false,
       "url": "https://gw.geneanet.org/pchargelegue?lang=fr&n=bouchaud&p=jean+pierre&type=fiche"
@@ -1747,34 +1747,32 @@
     {
       "child": "jp1832",
       "parent": "jean1779",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "etienne",
         "preuveP09",
         "ad79-n1832-0320"
       ],
-      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, fichier à importer. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
+      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, capture conservée dans le dépôt. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
       "proofs": [
         "N1832-0320"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "jp1832",
       "parent": "artault",
-      "status": "corrobore",
+      "status": "documente",
       "src": [
         "pcharge",
         "etienne",
         "preuveP09",
         "ad79-n1832-0320"
       ],
-      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, fichier à importer. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
+      "note": "Parents nommés explicitement dans l'acte de naissance ; capture lue, capture conservée dans le dépôt. Couple concordant avec les actes de 1819, 1821 et 1856 ; âge du père discordant à recouper.",
       "proofs": [
         "N1832-0320"
-      ],
-      "documente_apres_import": true
+      ]
     },
     {
       "child": "jean1779",
@@ -3904,11 +3902,14 @@
     {
       "id": "ad79-n1832-0320",
       "t": "Jean-Pierre Bouchaud — naissance du 19 mars 1832, acte du 20 mars",
-      "type": "capture de registre lue ; fichier à importer",
+      "type": "reproduction conservée",
       "ref": "AD79 · Ménigoute · état civil, naissances 1832 · acte du 20 mars (n° 8, lecture probable) · vue 170/212 et suite (numéro de la seconde vue, cote et lien à compléter)",
       "url": "",
-      "files": [],
-      "note": "Deux fragments de l'acte lus ; fichiers binaires à importer. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.",
+      "files": [
+        "preuves/BOUCHAUD Jean-Pierre, 19-03-1832 - 25-03-1903 (à confirmer) - Naissance/acte-naissance.png",
+        "preuves/BOUCHAUD Jean-Pierre, 19-03-1832 - 25-03-1903 (à confirmer) - Naissance/suite-acte.png"
+      ],
+      "note": "Deux fragments de l'acte lus ; captures conservées dans le dépôt. Cote, lien de la visionneuse et numéro de vue de la suite à compléter. Le couple parental est explicitement nommé ; le rapprochement avec le Jean décédé en 1856 est fortement étayé par le nom de l'épouse et les actes de 1819/1821, mais l'âge discordant reste à résoudre. Le décès de Jean-Pierre en 1903 n'est pas prouvé par cet acte.",
       "document_id": "N1832-0320"
     }
   ],
@@ -4382,11 +4383,10 @@
       "src": [
         "ad79-n1832-0320"
       ],
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1832-0320"
-      ],
-      "documente_apres_import": true
+      ]
     }
   ],
   "tasks": [
@@ -4781,15 +4781,14 @@
       "person": "jp1832",
       "kind": "naissance",
       "value": "19 mars 1832, 16 h, Ménigoute",
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1832-0320"
       ],
       "src": [
         "ad79-n1832-0320"
       ],
-      "note": "Acte intégral retrouvé en deux fragments ; fichier à importer.",
-      "documente_apres_import": true
+      "note": "Acte intégral retrouvé en deux fragments ; capture conservée dans le dépôt."
     },
     {
       "person": "jp1832",
@@ -5211,15 +5210,14 @@
       "person": "jp1832",
       "kind": "date_acte_naissance",
       "value": "20 mars 1832, 10 h, Ménigoute",
-      "status": "corrobore",
+      "status": "documente",
       "proofs": [
         "N1832-0320"
       ],
       "src": [
         "ad79-n1832-0320"
       ],
-      "note": "Acte intégral retrouvé en deux fragments ; fichier à importer.",
-      "documente_apres_import": true
+      "note": "Acte intégral retrouvé en deux fragments ; capture conservée dans le dépôt."
     },
     {
       "person": "charles",
