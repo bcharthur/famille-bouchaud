@@ -18,6 +18,7 @@ from .vision import request, MODEL, literal_image, views
 from .auto import campaign_lock
 
 PORTAL='https://archives-deux-sevres-vienne.fr/archive/resultats/etatcivil/n:100'
+PORTAL_HOME='https://archives-deux-sevres-vienne.fr/'
 OFFICIAL={'archives-deux-sevres-vienne.fr','www.archives-deux-sevres-vienne.fr','gallica.bnf.fr'}
 LABELS={'naissance':'Naissance / baptême','mariage':'Mariage civil / religieux','contrat':'Contrat de mariage notarié','deces':'Décès / sépulture'}
 EVENT={'naissance':'naissance baptême','mariage':'mariage','contrat':'contrat de mariage notaire','deces':'décès sépulture'}
@@ -29,6 +30,7 @@ def historic(year,death=None,living=False):
 def tasks_from(root):
     tree=read_json(root/'data/genealogie.json')
     refs=read_json(root/'config/actes-references.json',[])
+    notarial=read_json(root/'config/cabinet-clues.json',{}) or {}
     profiles={};tasks={}
     direct={tree['root']}
     while True:
@@ -42,6 +44,11 @@ def tasks_from(root):
         def task(kind,date,location,spouse='',union_id=''):
             ident=sha((pid+'|'+kind+'|'+union_id).encode())[:24]
             hints=[r for r in refs if r['person']==pid and r['kind']==kind]
+            # Match the actual named couple and marriage year, not an arbitrary surname.
+            if kind=='contrat' and spouse:
+                for c in notarial.get('items',[]):
+                    if namekey(name.split(' / ')[0])==namekey(c['person']) and year_of(b)==c['birth'] and namekey(spouse)==namekey(c['spouse']) and year_of(date)==c['year']:
+                        hints.append({'date':c['date'],'commune':'Ménigoute','notary':c['notary'],'register':'Table '+notarial['catalogue']['reference'],'source':c['url'],'note':'Relevé et cote de table, minute non localisée'})
             dates=[h['date'] for h in hints if h.get('date')]
             commune=hints[0]['commune'] if hints else location
             # A person's general residence is a clue only, not a proven event location.
@@ -83,8 +90,8 @@ def tasks_from(root):
                 if t['person']==p['id']:t['possible_local_id']=matched[0]['id']
     return profiles,tasks
 
-def select_tasks(tasks,history,limit):
-    return sorted((t for t in tasks.values() if t['status']=='pending' and not history.get(t['id'],{}).get('terminal')),
+def select_tasks(tasks,history,limit,retry=False,exclude=()):
+    return sorted((t for t in tasks.values() if t['status']=='pending' and t['id'] not in exclude and not history.get(t['id'],{}).get('terminal') and (retry or not history.get(t['id'],{}).get('attempts',0))),
                   key=lambda t:(history.get(t['id'],{}).get('attempts',0),t['priority'],t['year'],t['id']))[:limit]
 
 def write_dashboard(base,profiles,tasks,state):
@@ -99,7 +106,10 @@ def write_dashboard(base,profiles,tasks,state):
     for p in sorted(profiles.values(),key=lambda p:(not p['direct'],p['name'],p['birth'])):
         rows=[]
         for t,h,status in by[p['id']]:
-            docs=''.join('<p><a href="'+e(x['pdf'])+'">PDF du document collecté</a> · <a href="'+e(x['file'])+'">Fichier source</a> · '+e(x['status'])+' · <a rel="noreferrer" href="'+e(x['url'])+'">Provenance</a></p>' for x in h.get('documents',[]))
+            docs=''.join('<p><a href="'+e(x['pdf'])+'">PDF du document collecté</a> · <a href="'+e(x['file'])+'">Fichier source</a> · '+e(x['status'])+' · <a rel="noreferrer" href="'+e(x['url'])+'">Provenance</a></p><p>'+e(x.get('error'))+'</p><pre style="white-space:pre-wrap">'+e(x.get('excerpt'))+'</pre>' for x in h.get('documents',[]))
+            trail=''.join('<li>'+e(x['action'])+' : '+e(x['label'])+' · '+e(x['url'])+'</li>' for x in h.get('trail',[])[-10:])
+            if trail:docs+='<details><summary>Dernières décisions IA</summary><ul>'+trail+'</ul></details>'
+            for x in h.get('hits',[])[:5]:docs+='<p>Piste : <a rel="noreferrer" href="'+e(x['url'])+'">'+e(x['title'])+'</a></p>'
             refs='; '.join(r['commune']+' '+r.get('register','')+' vue '+str(r.get('view','?'))+'/'+str(r.get('views','?')) for r in t['refs'])
             rows.append('<tr><td>'+e(LABELS[t['kind']])+'</td><td>'+e(t['date'])+' '+e(' × '.join(t['names'][1:]))+'</td><td>'+e(t['commune'])+'<br>'+e(refs)+'</td><td>'+e(status)+'<p>'+e(h.get('error'))+'</p>'+docs+'</td></tr>')
         parts.append('<details '+('open' if p['direct'] else '')+'><summary><b>'+e(p['name'])+'</b> '+e(p['birth'])+' — '+e(p['death'])+'</summary><table><tr><th>Pièce attendue</th><th>Date / conjoint</th><th>Localisation indicative</th><th>Résultat</th></tr>'+''.join(rows)+'</table></details>')
@@ -127,27 +137,30 @@ def controls(nav,task):
         tag=el.evaluate('e=>e.tagName.toLowerCase()')
         typ=(el.get_attribute('type') or '').lower()
         if tag=='select':
-            opts=el.locator('option').evaluate_all("""els=>els.filter(e=>!e.disabled&&e.value).map(e=>({label:e.textContent.trim(),value:e.value}))""")
+            opts=el.locator('option').evaluate_all("""els=>els.filter(e=>!e.disabled&&e.value&&!e.selected).map(e=>({label:e.textContent.trim(),value:e.value}))""")
             for opt in opts:
                 text=norm(opt['label'])
-                relevant=(task['commune'] and norm(task['commune']) in text) or (str(task['year']) in text) or bool(re.search(r'bms|nmd|naissance|bapteme|mariage|deces|sepulture|etat civil|notaire|contrat|paroiss',text)) or any(text==r.get('department') for r in task['refs'])
+                relevant=(task['commune'] and norm(task['commune']) in text) or (str(task['year']) in text) or bool(re.search(r'bms|nmd|naissance|bapteme|mariage|deces|sepulture|etat civil|notaire|contrat|paroiss',text)) or any(text==r.get('department') or (r.get('notary') and norm(r['notary']) in text) for r in task['refs'])
+                if re.fullmatch(r'\d+',text) and any(str(r.get('view'))==text for r in task['refs']):relevant=True
                 if relevant:add(el,'select',label+' → '+opt['label'],value=opt['value'])
-        elif tag=='input' and typ in ('','text','search','number'):
+        elif tag=='input' and typ in ('','text','search','number','date'):
             v=None
             if re.search(r'commune|localite|paroisse|lieu',n):v=task['commune']
-            elif re.search(r'annee|date|debut|fin',n):v=str(task['year'])
-            elif task['refs'] and re.search(r'vue|page|folio',n) and task['refs'][0].get('view'):v=str(task['refs'][0]['view'])
-            if v:add(el,'fill',label+' → '+v,value=v)
+            elif re.search(r'notair',n):v=next((r['notary'] for r in task['refs'] if r.get('notary')),None)
+            elif re.search(r'vue|page|folio',n):v=next((str(r['view']) for r in task['refs'] if r.get('view')),None)
+            elif re.search(r'annee|date|debut|fin',n):v=task['date'] if typ=='date' and re.fullmatch(r'\d{4}-\d{2}-\d{2}',task['date']) else str(task['year']) if typ!='date' else None
+            if v and el.input_value()!=v:add(el,'fill',label+' → '+v,value=v)
         elif tag=='a':
             u=safe_link(page.url,el.get_attribute('href'))
             if not u:continue
-            if re.search(r'telecharg|exporter.*pdf',n) and urlparse(u).hostname in OFFICIAL:
+            if 'iiif' in u.lower() and 'manifest' in u.lower():add(el,'manifest',label,url=u)
+            elif re.search(r'telecharg|exporter.*pdf',n) and urlparse(u).hostname in OFFICIAL:
                 add(el,'download',label,url=u)
             elif re.search(r'consulter|visualiser|visionneuse|registre|etat civil|paroiss|notair|contrat|recherche|suivant|precedent|vue|page|resultat|inventaire',n) or (task['commune'] and norm(task['commune']) in n):
                 add(el,'goto',label,url=u)
-            elif 'iiif' in u.lower() and 'manifest' in u.lower():add(el,'manifest',label,url=u)
+            elif any(norm(label)==str(r.get('view')) for r in task['refs']):add(el,'goto',label,url=u)
         elif typ not in ('password','file','email','checkbox','radio'):
-            if re.search(r'recherch|consulter|visualiser|suivant|precedent|valider|afficher|appliquer|vue|page|registre',n) or (task['commune'] and norm(task['commune']) in n):
+            if re.search(r'recherch|consulter|visualiser|suivant|precedent|valider|afficher|appliquer|vue|page|registre',n) or (task['commune'] and norm(task['commune']) in n) or any(norm(label)==str(r.get('view')) for r in task['refs']):
                 add(el,'click',label)
     return out
 
@@ -234,10 +247,10 @@ def discover(task,key):
     hits=search_web(q,key)
     return [h for h in hits if permitted(h['url']) and not secondary_document(h)][:5]
 
-def navigate_task(nav,task,history,base,steps):
+def navigate_task(nav,task,history,base,steps,persist=lambda:None):
     if task['kind']=='contrat':
         # The civil-state search cannot be passed off as a notarial source.
-        urls=[h['url'] for h in history.get('hits',[]) if permitted(h['url'])]
+        urls=[h['url'] for h in history.get('hits',[]) if permitted(h['url']) and not re.search(r'\.(pdf|jpg|png)(?:$|\?)',h['url'],re.I)]+[PORTAL_HOME]
     else:
         urls=[PORTAL]+[h['url'] for h in history.get('hits',[]) if permitted(h['url']) and not re.search(r'\.(pdf|jpg|png)(?:$|\?)',h['url'],re.I)]
     if not task['commune'] and task['kind']!='contrat':urls=[u for u in urls if u!=PORTAL]
@@ -259,7 +272,7 @@ def navigate_task(nav,task,history,base,steps):
             seen.add(k)
             trace={'url':nav.page.url,'action':action['op'],'label':action['label'],'at':now()}
             trail.append(trace)
-            write_json(base/'state.json',history['_state']) if '_state' in history else None
+            persist()
             print('ACTION IA',task['kind'],task['names'][0],trace,flush=True)
             if action['op'] in ('download','manifest'):
                 source=nav.page.url;f=nav.policy
@@ -267,7 +280,7 @@ def navigate_task(nav,task,history,base,steps):
                     # Explicit public download link rendered by an institutional portal;
                     # access is private and no publication licence is inferred.
                     raw,_,final=f.fetch(action['url'])
-                    d=write_document(base,raw,final,source,task);docs.append(d)
+                    d=write_document(base,raw,final,source,task);docs.append(d);persist()
                     try:analyze(base,d,task)
                     except Exception as exc:d['error']=str(exc)[:500]
                 else:
@@ -279,9 +292,10 @@ def navigate_task(nav,task,history,base,steps):
                     for hit in hits[:3]:
                         if not permitted(hit['url']):continue
                         raw,_,final=f.fetch(hit['url'])
-                        d=write_document(base,raw,final,manifest,task);docs.append(d)
+                        d=write_document(base,raw,final,manifest,task);docs.append(d);persist()
                         try:analyze(base,d,task)
                         except Exception as exc:d['error']=str(exc)[:500]
+                persist()
                 if docs:return
                 break
             perform(nav,action)
@@ -294,8 +308,11 @@ def main():
     p.add_argument('--steps',type=int,default=12)
     p.add_argument('--web-budget',type=int,default=4)
     p.add_argument('--inventory-only',action='store_true')
+    p.add_argument('--all',action='store_true',help='Parcourir toutes les missions historiques inédites, en vagues limitées')
+    p.add_argument('--retry',action='store_true',help='Réessayer explicitement les missions sans document')
+    p.add_argument('--wave-pause',type=int,default=60)
     a=p.parse_args()
-    if not 1<=a.limit<=30 or not 1<=a.steps<=30 or not 0<=a.web_budget<=20:p.error('Budget hors limites')
+    if not 1<=a.limit<=30 or not 1<=a.steps<=30 or not 0<=a.web_budget<=20 or not 30<=a.wave_pause<=600:p.error('Budget hors limites')
     root=Path(a.root).resolve();base=root/'preuves/actes';base.mkdir(parents=True,exist_ok=True)
     with campaign_lock(base):
         profiles,tasks=tasks_from(root)
@@ -305,29 +322,50 @@ def main():
         if a.inventory_only:return
         key=os.getenv('TAVILY_API_KEY','').strip();budget=a.web_budget
         from playwright.sync_api import sync_playwright
+        # A run walks each eligible mission once. A blocked host stays blocked
+        # across waves; no automatic replay of refusals or extra search credits.
+        examined=set();robots={};denied=set();policy_denied=set()
+        def persist():write_dashboard(base,profiles,tasks,state)
         with sync_playwright() as pw:
-            browser=pw.chromium.launch(headless=True,chromium_sandbox=True)
-            nav=Navigator(browser,root)
-            try:
-                for t in select_tasks(tasks,state['tasks'],a.limit):
-                    h=state['tasks'].setdefault(t['id'],{'attempts':0,'documents':[]})
-                    h['attempts']+=1;h['status']='recherche_en_cours'
-                    print('MISSION',t['id'],t['kind'],t['names'],t['date'],t['commune'],flush=True)
-                    write_dashboard(base,profiles,tasks,state)
-                    try:
-                        if key and budget>0 and not h.get('search_attempted') and (not t['refs'] or t['kind']=='contrat'):
-                            budget-=1;h['search_attempted']=True
-                            h['hits']=discover(t,key)
-                        navigate_task(nav,t,h,base,a.steps)
-                        h['status']='candidat_a_verifier' if any(d['status']=='candidat_a_verifier_sur_original' for d in h['documents']) else 'document_a_identifier' if h['documents'] else 'aucun_original_obtenu'
-                        if h['documents']:h['terminal']=True # a human must inspect before further automatic collection
-                    except Exception as exc:
-                        h['error']=str(exc)[:500];h['status']='incident'
-                        print('INCIDENT',h['error'],flush=True)
-                    write_dashboard(base,profiles,tasks,state)
-                    if nav.requests>=175 or nav.policy.calls>=110:break
-            finally:nav.close();browser.close()
-        state['campaigns'].append({'ended':now(),'web_calls':a.web_budget-budget})
+            while True:
+                batch=select_tasks(tasks,state['tasks'],a.limit,a.retry,examined)
+                if not batch:break
+                browser=pw.chromium.launch(headless=True,chromium_sandbox=True)
+                nav=Navigator(browser,root)
+                nav.policy.robots.update(robots);nav.blocked.update(denied);nav.policy.blocked.update(policy_denied)
+                try:
+                    for t in batch:
+                        examined.add(t['id'])
+                        h=state['tasks'].setdefault(t['id'],{'attempts':0,'documents':[]})
+                        if not t['commune'] and t['kind']!='contrat' and not h.get('hits') and (not key or not budget or h.get('search_attempted')):
+                            h['status']='commune_a_rechercher';h['error']='Pas de localisation observée ni de budget de découverte disponible';persist()
+                            continue
+                        h['attempts']+=1;h['status']='recherche_en_cours';h.pop('error',None)
+                        print('MISSION',t['id'],t['kind'],t['names'],t['date'],t['commune'],flush=True)
+                        persist()
+                        try:
+                            if key and budget>0 and not h.get('search_attempted') and (not t['refs'] or t['kind']=='contrat'):
+                                budget-=1;h['search_attempted']=True;persist()
+                                try:h['hits']=discover(t,key)
+                                except Exception as exc:
+                                    h['search_error']=str(exc)[:500];budget=0
+                                    print('Recherche Web interrompue :',h['search_error'],flush=True)
+                                persist()
+                            navigate_task(nav,t,h,base,a.steps,persist)
+                            h['status']='candidat_a_verifier' if any(d['status']=='candidat_a_verifier_sur_original' for d in h['documents']) else 'document_a_identifier' if h['documents'] else 'aucun_original_obtenu'
+                            if h['documents']:h['terminal']=True
+                        except Exception as exc:
+                            h['error']=str(exc)[:500];h['status']='incident'
+                            print('INCIDENT',h['error'],flush=True)
+                        persist()
+                        if nav.requests>=175 or nav.policy.calls>=110:break
+                finally:
+                    robots.update(nav.policy.robots);denied.update(nav.blocked);policy_denied.update(nav.policy.blocked)
+                    nav.close();browser.close()
+                if not a.all or not select_tasks(tasks,state['tasks'],1,a.retry,examined):break
+                print('PAUSE RESEAU ENTRE VAGUES',a.wave_pause,'secondes',flush=True)
+                time.sleep(a.wave_pause)
+        state['campaigns'].append({'ended':now(),'web_calls':a.web_budget-budget,'missions_examined':len(examined)})
         write_dashboard(base,profiles,tasks,state)
 
 if __name__=='__main__':main()

@@ -27,9 +27,14 @@ peut être convertie en PDF, sans altérer la source ; une transcription ou une
 capture HTML n'est jamais un acte original. La transcription et la concordance
 restent à vérifier sur l'original. Les résultats restent locaux.
 
-Limites : 5 missions, 12 décisions par source et 4 recherches Tavily par défaut,
-avec reprise équitable. Le portail réel et ses visionneuses doivent encore être
+Limites : 5 missions par vague, 12 décisions par source et 4 recherches Tavily par campagne par défaut. Le service parcourt toutes les missions historiques inédites, avec pause réseau de 60 secondes entre vagues. Les missions sans commune ni source observée sont signalées ; les échecs ne sont retentés qu'avec --retry. Les refus par hôte restent mémorisés pendant toute la campagne. Le portail réel et ses visionneuses doivent encore être
 qualifiés ; un téléchargement via bouton sans lien direct ou une visionneuse
 non compatible peut nécessiter un adaptateur. Les communes manquantes ne sont pas
 inventées. Un contrat notarié peut ne pas exister ou n'être disponible qu'en salle.
 Un PDF acquis ne prouve pas automatiquement une filiation.
+
+Inventaire seul, sans réseau ni IA :
+
+    docker compose --profile actes run --rm --no-deps actes --inventory-only
+
+Reprise d'une campagne interrompue : `docker compose -f compose.yaml -f compose.gpu.yaml --profile actes up -d --force-recreate actes`. Les fichiers et états restent persistants.

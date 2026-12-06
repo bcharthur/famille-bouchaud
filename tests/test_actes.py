@@ -44,3 +44,9 @@ class ActesTests(unittest.TestCase):
     def test_fair_resume(self):
         tasks={'a':{'id':'a','status':'pending','priority':0,'year':1700},'b':{'id':'b','status':'pending','priority':1,'year':1800}}
         self.assertEqual(select_tasks(tasks,{'a':{'attempts':1}},1)[0]['id'],'b')
+
+    def test_explicit_retry_and_wave_exclusion(self):
+        tasks={'a':{'id':'a','status':'pending','priority':0,'year':1700}}
+        self.assertEqual(select_tasks(tasks,{'a':{'attempts':1}},1),[])
+        self.assertEqual(select_tasks(tasks,{'a':{'attempts':1}},1,retry=True)[0]['id'],'a')
+        self.assertEqual(select_tasks(tasks,{},1,exclude={'a'}),[])

@@ -225,7 +225,7 @@ services:
       - ./config:/opt/app/config:ro
       - ./preuves:/opt/app/preuves
     entrypoint: ["python", "-m", "genealogie.actes"]
-    command: ["--limit", "5", "--steps", "12"]
+    command: ["--all", "--limit", "5", "--steps", "12"]
     stop_grace_period: 60s
     restart: "no"
 
