@@ -1,10 +1,10 @@
 """Recherche WEB de pièces nouvelles. Aucun balayage des images historiques du dépôt."""
 from __future__ import annotations
-import argparse, base64, json, os, re, time, urllib.robotparser
+import argparse, base64, csv, io, json, os, re, time, urllib.robotparser
 from collections import Counter
 from html import escape
 from pathlib import Path
-from urllib.parse import urlparse, urljoin, urldefrag
+from urllib.parse import urlparse, urljoin, urldefrag, urlencode
 import requests
 import pymupdf
 from PIL import Image
@@ -23,6 +23,8 @@ ARCHIVE_HOSTS={
  'www.memoiredeshommes.sga.defense.gouv.fr','memoiredeshommes.defense.gouv.fr',
  'www.museedelaresistanceenligne.org','www.archives-nationales.culture.gouv.fr',
  'archive.org','www.archive.org','commons.wikimedia.org','upload.wikimedia.org'}
+DATA_HOSTS={'www.data.gouv.fr','data.gouv.fr','static.data.gouv.fr','data.culture.gouv.fr'}
+LOCATION_DATA='https://www.data.gouv.fr/api/1/datasets/r/82ffb75f-8081-4627-9a03-6c45f579fd9f'
 DISCOVERY_DOMAINS=sorted(ARCHIVE_HOSTS | {'geneanet.org','filae.com','familysearch.org'})
 COMMERCIAL_DOMAINS={'acte-de-naissance.fr','acte-deces.fr','acte-de-mariage.fr'}
 SEARCH_REVISION='catalogues-v3'
@@ -41,11 +43,32 @@ def public_url(url):
 def allowed(url):
     if not public_url(url):return False
     h=urlparse(url).hostname
-    return h in ARCHIVE_HOSTS or bool(re.fullmatch(r'ia\d+\.us\.archive\.org',h))
+    return h in ARCHIVE_HOSTS or h in DATA_HOSTS or bool(re.fullmatch(r'ia\d+\.us\.archive\.org',h))
 
 def domain_is(url,domains):
     h=(urlparse(url).hostname or '').lower()
     return any(h==d or h.endswith('.'+d) for d in domains)
+
+def location_catalogues(raw,communes):
+    """Match the Ministry's public geographical authorities, not surname or OCR."""
+    text=raw.decode('utf-8-sig')
+    dialect=csv.Sniffer().sniff(text[:20000],delimiters=';,\t')
+    reader=csv.reader(io.StringIO(text),dialect)
+    next(reader,None)
+    wanted={norm(c):c for c in communes}
+    found={}
+    for row in reader:
+        url=next((v.strip() for v in row if re.fullmatch(r'https://francearchives\.(?:gouv\.fr|fr)/(?:fr/)?location/\d+/?',v.strip())),None)
+        if not url:continue
+        for label in row:
+            # Explicit département in the authority label prevents homonymous places.
+            n=norm(label)
+            if not ('deux sevres' in n or 'vienne france' in n or 'vienne departement' in n):continue
+            local=norm(label.split('(')[0].split(',')[0])
+            if local not in wanted:continue
+            canonical=url.replace('francearchives.fr/','francearchives.gouv.fr/')
+            found.setdefault(wanted[local],{})[canonical]=label
+    return {k:[{'url':u,'title':v,'excerpt':'Autorité géographique FranceArchives, inventaires et registres d’état civil','score':25} for u,v in v.items()] for k,v in found.items()}
 
 def clean_url(url):
     return urldefrag(url)[0]
@@ -280,13 +303,17 @@ def links_from_html(raw,url,c):
         context=' '.join(a.parent.get_text(' ',strip=True).split())[:400] if a.parent else ''
         binary=Path(p.path).suffix.lower() in BIN
         manifest='manifest' in p.path.lower() and ('iiif' in p.path.lower() or p.path.endswith('.json'))
-        record=bool(re.search(r'/(?:facomponent|findingaid|notice|ark:|archives|document)/',p.path))
+        record=bool(re.search(r'/(?:facomponent|findingaid|notice|archives|document|location)/|/ark:/',p.path))
         if not (binary or manifest or record):continue
         hit={'url':u,'title':label or 'Lien documentaire','excerpt':context}
         # A link inherits the register context, not arbitrary unrelated image tags.
         if (binary or manifest) and (a.has_attr('download') or re.search(r'telecharg|pdf|registre|acte|fac.simile',norm(label+' '+p.path))) and rank({'url':url,'title':soup.title.get_text(' ',strip=True) if soup.title else '', 'excerpt':context},c):
             hit['excerpt']+=' '+c['commune']+' '+str(c['year'])+' registre'
         score=rank(hit,c)
+        # A specific register in the official locality catalogue can have the commune
+        # only in its enclosing catalogue, not in every link. Never inherit a date.
+        if not score and record and urlparse(url).hostname in ('francearchives.gouv.fr','www.francearchives.gouv.fr') and '/location/' in urlparse(url).path:
+            score=rank({**hit,'excerpt':context+' '+c['commune']},c)
         if score:found[u]={**hit,'score':score,'via':url}
     return sorted(found.values(),key=lambda x:-x['score'])[:20]
 
@@ -484,6 +511,27 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked):
         write_json(sp,state);report(root,state)
     def error(source,err):
         state['errors'].append({'source':source,'error':str(err)[:900],'at':now()})
+    if not offline and hints.get('open_locations',False):
+        # Cached open dataset contains catalogue metadata only, not copies of civil acts.
+        try:
+            cache=base/'catalogues'/'lieux.csv'
+            if not cache.exists():
+                raw,ct,final=fetcher.fetch(LOCATION_DATA)
+                if len(raw)<100 or 'html' in ct.lower() or raw.lstrip().startswith(b'<'):
+                    raise ValueError('Le téléchargement des autorités n’a pas renvoyé un CSV')
+                cache.parent.mkdir(parents=True,exist_ok=True)
+                tmp=cache.with_suffix('.tmp');tmp.write_bytes(raw);tmp.replace(cache)
+            places=location_catalogues(cache.read_bytes(),{c['commune'] for c in cs})
+            print('Catalogue public FranceArchives :',len(places),'communes identifiées',flush=True)
+            for c in cs:
+                for h in places.get(c['commune'],[]):
+                    # URL from the government CSV, with a documented visible filter for digitised documents.
+                    u=h['url'].rstrip('/')+'?es_digitized=True'
+                    state['notices'][u]={**h,'url':u,'status':'catalogue géographique officiel, pas un acte'}
+                    enqueue(state,{**h,'url':u},c,0)
+        except Exception as e:
+            error('Catalogue public FranceArchives',e)
+        persist()
     def process(t):
         nonlocal page_budget
         c=by.get(t['claim'])
