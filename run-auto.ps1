@@ -48,6 +48,7 @@ if ($LASTEXITCODE -ne 0 -or !($langs -contains 'fra')) {
 }
 & $python -m compileall -q genealogie tests
 if ($LASTEXITCODE -ne 0) { throw 'Erreur de syntaxe Python : campagne non lancee.' }
+Write-Host '=== TESTS AUTOMATIQUES (donnees fictives, aucun acte reel) ==='
 & $python -m unittest discover -s tests -v
 if ($LASTEXITCODE -ne 0) { throw 'Tests unitaires en echec : campagne non lancee.' }
 & $python -m genealogie doctor
@@ -106,6 +107,7 @@ if ($Vision) {
     }
     $arguments += '--vision'
 }
+Write-Host '=== CAMPAGNE REELLE (seuls les resultats suivants comptent) ==='
 & $python @arguments
 if ($LASTEXITCODE -ne 0) { throw 'Campagne interrompue ; consulter la console et les rapports.' }
 if ($Legacy) { Start-Process (Join-Path $PSScriptRoot 'preuves\moteur\auto.html') }
