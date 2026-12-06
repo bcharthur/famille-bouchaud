@@ -2,7 +2,7 @@
 from __future__ import annotations
 import csv, io, json, re, zipfile
 from pathlib import Path
-import fitz
+import pymupdf as fitz
 from PIL import Image, ImageOps
 import pytesseract
 from bs4 import BeautifulSoup
@@ -143,8 +143,12 @@ def inventory(root,manifest,local_sources,extra_dirs=()):
     return result
 
 def extract_cached(root,source,options):
-    root=Path(root);key=sha((source['sha256']+json.dumps(options,sort_keys=True)+'extract-v1').encode());path=root/'preuves/moteur/cache'/f'{key}.json'
+    root=Path(root);key=sha((source['sha256']+json.dumps(options,sort_keys=True)+'extract-v2').encode());path=root/'preuves/moteur/cache'/f'{key}.json'
     data=read_json(path)
-    if data:return data
+    if data and not data.get('errors') and data.get('units'):return data
     units,errors=extract(inside(root,source['path']),**options)
-    data={'units':units,'errors':errors};write_json(path,data);return data
+    data={'units':units,'errors':errors}
+    # Never cache transient OCR failures, missing language packs or partial extraction.
+    if not errors and units:write_json(path,data)
+    else:path.unlink(missing_ok=True)
+    return data
