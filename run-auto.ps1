@@ -3,7 +3,8 @@ param(
     [ValidateRange(1,120)][int]$Budget = 120,
     [switch]$Offline,
     [switch]$RetryBlocked,
-    [switch]$Vision
+    [switch]$Vision,
+    [switch]$Legacy
 )
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot
@@ -51,7 +52,27 @@ if ($LASTEXITCODE -ne 0) { throw 'Erreur de syntaxe Python : campagne non lancee
 if ($LASTEXITCODE -ne 0) { throw 'Tests unitaires en echec : campagne non lancee.' }
 & $python -m genealogie doctor
 if ($LASTEXITCODE -ne 0) { throw 'Le diagnostic OCR a echoue.' }
-$arguments = @('-m','genealogie.auto','--rounds',"$Rounds",'--budget',"$Budget")
+$module = 'genealogie.investigate'
+if ($Legacy) { $module = 'genealogie.auto' }
+if (!$Legacy -and !$Offline -and !$env:TAVILY_API_KEY) {
+    $secretDir = Join-Path $env:LOCALAPPDATA 'Genealogie'
+    New-Item -ItemType Directory -Force $secretDir | Out-Null
+    $secretFile = Join-Path $secretDir 'tavily-key.clixml'
+    if (Test-Path $secretFile) {
+        try { $secret = Import-Clixml $secretFile } catch { $secret = $null }
+    }
+    if (!$secret) {
+        Write-Host 'Connecter le moteur de recherche Web : https://app.tavily.com/'
+        Write-Host 'Compte gratuit, aucune carte bancaire necessaire selon la documentation.'
+        $secret = Read-Host 'Cle API Tavily (saisie masquee, conservee avec DPAPI Windows)' -AsSecureString
+        if (!$secret.Length) { throw 'Cle API absente : recherche Web non lancee.' }
+        $secret | Export-Clixml $secretFile
+    }
+    $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secret)
+    try { $env:TAVILY_API_KEY = [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) }
+    finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+}
+$arguments = @('-m',$module,'--rounds',"$Rounds",'--budget',"$Budget")
 if ($Offline) { $arguments += '--offline' }
 if ($RetryBlocked) { $arguments += '--retry-blocked' }
 if ($Vision) {
@@ -87,4 +108,5 @@ if ($Vision) {
 }
 & $python @arguments
 if ($LASTEXITCODE -ne 0) { throw 'Campagne interrompue ; consulter la console et les rapports.' }
-Start-Process (Join-Path $PSScriptRoot 'preuves\moteur\auto.html')
+if ($Legacy) { Start-Process (Join-Path $PSScriptRoot 'preuves\moteur\auto.html') }
+else { Start-Process (Join-Path $PSScriptRoot 'preuves\investigation\index.html') }
