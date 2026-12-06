@@ -51,13 +51,18 @@ def doc_type(raw):
     if raw.startswith(b'RIFF') and raw[8:12]==b'WEBP':return '.webp'
     return None
 
+def full_name(name):
+    return max(name.split(' / '),key=lambda p:len(p.split()))
+
 def surname(name):
-    parts=name.split(' / ')
-    complete=max(parts,key=lambda p:len(p.split()))
-    return complete.split()[-1]
+    return full_name(name).split()[-1]
 
 def place_of(c):
-    p=re.split(r'[;,(/]',c.get('place') or '')[0].strip()
+    places=(c.get('place') or '').split(';')
+    if c['kind']=='deces':
+        places=sorted(places,key=lambda p:not norm(p).startswith('deces'))
+    p=re.split(r'[,(/]',places[0])[0].strip()
+    p=re.sub(r'^décès(?: indexé)?\s+','',p,flags=re.I)
     return p if 2<len(p)<55 else ''
 
 def targets(tree,report):
@@ -82,14 +87,15 @@ def targets(tree,report):
 
 def queries(c):
     """Deux recherches nominatives et une recherche du registre, indépendamment de l'indexation."""
-    n=c['names'][0].split(' / ')[0];p=c['commune'];y=c['year'];k=c['kind']
+    n=full_name(c['names'][0]);p=c['commune'];y=c['year'];k=c['kind']
     event={'filiation':'naissance baptême','naissance':'naissance baptême','mariage':'mariage','deces':'décès sépulture'}[k]
-    names=' '.join(surname(x) for x in c['names'])
+    names=' '.join(dict.fromkeys(surname(x) for x in c['names']))
     yield f'"{n}" "{p}" {y} {event} archives acte numérisé'
     yield f'"{names}" "{p}" {y} {event} généalogie registre cote'
     yield f'"{p}" {y} {event} registre {"paroissial" if y<1793 else "état civil"} archives Deux-Sèvres Vienne'
-    if k=='filiation' and y>=1836:
-        yield f'"{p}" recensement {min(1906, ((y+4)//5)*5+1)} archives population'
+    if k=='filiation' and 1836<=y<=1906:
+        census=next((v for v in (1836,1841,1846,1851,1856,1861,1866,1872,1876,1881,1886,1891,1896,1901,1906) if v>=y),None)
+        if census:yield f'"{p}" recensement {census} archives population'
     if k=='filiation' and 1850<=y<=1906:
         yield f'"{surname(n)}" "{p}" {y+20} matricule recrutement militaire Deux-Sèvres'
     if surname(n).casefold()=='bouchaud' and y<1800:
@@ -188,7 +194,7 @@ def links_from_html(raw,url,c):
         if not (binary or manifest or record):continue
         hit={'url':u,'title':label or 'Lien documentaire','excerpt':context}
         # A link inherits the register context, not arbitrary unrelated image tags.
-        if (binary or manifest) and (a.has_attr('download') or re.search(r'telecharg|pdf|registre|acte|image|fac.simile',norm(label+' '+p.path))):
+        if (binary or manifest) and (a.has_attr('download') or re.search(r'telecharg|pdf|registre|acte|fac.simile',norm(label+' '+p.path))) and rank({'url':url,'title':soup.title.get_text(' ',strip=True) if soup.title else '', 'excerpt':context},c):
             hit['excerpt']+=' '+c['commune']+' '+str(c['year'])+' registre'
         score=rank(hit,c)
         if score:found[u]={**hit,'score':score,'via':url}
@@ -240,7 +246,7 @@ def save_asset(root,state,old_hashes,raw,url,hit,c):
 def read_page(root,asset,page,use_vision):
     base=root/'preuves/investigation/lectures';cache=base/(asset['id']+'-'+str(page)+'.json')
     cached=read_json(cache)
-    if cached and (not use_vision or cached.get('vision_attempted')):return cached
+    if cached and cached.get('units') and (not use_vision or cached.get('vision_attempted')):return cached
     path=inside(root,asset['path'])
     if sha(path.read_bytes())!=asset['sha256']:raise ValueError('Empreinte modifiée')
     units,errors=extract(path,max_pages=1,selected_pages=[page],timeout=60)
@@ -280,7 +286,7 @@ def qualify(c,u):
         nearby='\n'.join(words[max(0,i-3):i+5])
         if name_match(c['names'][0],nearby) and all(name_match(x,nearby) for x in c['names']) and re.search(event,norm(nearby)):
             if str(c['year']) in norm(nearby).split() or exact_dates(c['date']) & exact_dates(nearby):
-                return {'status':'candidat_a_verifier','excerpt':nearby[:1500],'date_exacte':date_ok,'method':u['method'],'page':u['page']}
+                return {'status':'candidat_a_verifier','excerpt':nearby[:1500],'date_exacte':bool(exact_dates(c['date']) & exact_dates(nearby)),'method':u['method'],'page':u['page']}
     return None
 
 def report(root,state):
