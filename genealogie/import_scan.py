@@ -35,8 +35,9 @@ def import_scan(root, path, url, title, cote, claims):
         a.setdefault('imports',[]).append({'url':url,'titre':title,'cote':cote,'at':now(),'status':'provenance_declaree_non_verifiee'})
         a['kind']='import_declare_non_verifie'
         for cid in claims:
-            ident=enqueue(state,{'url':url,'title':title,'score':100},by[cid],0)
-            t=state['links'][ident]
+            # Several legitimate scans can share one register URL.
+            ident=sha(('import|'+cid+'|'+h).encode())[:24]
+            t=state['links'].setdefault(ident,{'url':url,'title':title,'score':100,'claim':cid,'depth':0,'status':'pending','next_page':1})
             if t.get('asset')!=h:
                 t.update({'asset':h,'status':'pending','next_page':1})
             elif t.get('status')!='analyse':

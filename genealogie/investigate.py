@@ -601,7 +601,7 @@ def campaign(root,rounds,budget,offline,vision,retry_blocked,max_pages=64,target
         c=by.get(t['claim'])
         if not c:return
         if secondary_document(t):t['status']='contexte_non_prioritaire';return
-        if t['url'] in state['old_duplicates']:
+        if not t.get('asset') and t['url'] in state['old_duplicates']:
             t['status']='doublon_ancien';return
         if not t.get('asset') and t['url'] in state['url_assets']:
             t['asset']=state['url_assets'][t['url']]

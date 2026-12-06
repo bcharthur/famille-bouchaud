@@ -155,3 +155,21 @@ Le scan est conservé par empreinte, la provenance est déclarée et non vérifi
 et aucune conclusion n'est automatiquement intégrée à l'arbre. Ne pas lancer
 deux campagnes en même temps. Le mode ciblé ne recherche que la cible initiale
 et les éventuelles pistes parentales dérivées de cette cible.
+
+### Pistes publiques contrôlées le 6 décembre 2026
+
+- https://www.relevesdu79.fr/php/affipat2.php?let=B : le répertoire affiche 69
+  occurrences BOUCHAUD et 59 BOUCHAULT. Ce sont des occurrences de patronymes,
+  pas 128 personnes, ni des preuves de rattachement. Le formulaire de recherche
+  par patronyme permet d'affiner les résultats, y compris les parents des
+  conjoints. La couverture précise des communes reste à vérifier.
+- https://www.relevesdu79.fr/php/affiactv3.php?limite=250902 : contrat de mariage
+  René Quintard / Madeleine Bouchault, 1 octobre 1809, notaire Pelisson Pierre
+  Joseph. Relevé public seulement ; aucun lien familial avec l'arbre établi.
+  Ne pas ajouter comme ancêtre.
+- https://www.filae.com/archives-Deux-S%C3%A8vres/etat-civil-genealogie-M%C3%A9nigoute-v2994561.html :
+  catalogue de 7 283 actes indexés à Ménigoute selon Filae. Accès aux actes et
+  droits de téléchargement non vérifiés ; consultation manuelle uniquement.
+
+Les trois liens ne sont pas des documents originaux ni des résultats de
+qualification. Ne pas contourner les restrictions des portails.
