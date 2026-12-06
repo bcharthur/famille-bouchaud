@@ -1,6 +1,6 @@
 # Famille Bouchaud
 
-Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **12 dossiers avec reproductions conservées**. Les liens ne sont pas tous prouvés.
+Dépôt privé de recherche généalogique — **106 personnes**, **112 filiations déclarées**, **20 unions**, **13 dossiers référencés, dont 12 avec reproductions conservées**. Les liens ne sont pas tous prouvés.
 
 [Arbre principal](#arbre-principal) · [Ascendance complète](#ascendance-complète) · [Branches collatérales et personnes à relier](#branches-collatérales-et-personnes-à-relier) · [Bibliothèque des preuves](preuves/README.md) · [Justificatifs](#justificatifs) · [Unions](#unions-déclarées) · [Interface interactive](#lancer-larbre)
 
@@ -74,7 +74,7 @@ Les liens cliquables sont dans le tableau ci-dessous (le diagramme GitHub ne ser
 | Jean BOUCHAUD (vers 1779–1856) | [N1819-0215](#piece-n1819-0215) · [N1821-0115](#piece-n1821-0115) · [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | Jean BOUCHAUD : documenté — [acte de décès](#piece-d1856-21) · [contrat relevé](#piece-cm1809-14419)<br>Jeanne SAIVET : documenté — mêmes pièces |
 | Jean BOUCHAUD (vers 1742/1743–1815) | [D1856-21](#piece-d1856-21) · [CM1809-14419](#piece-cm1809-14419) | François BOUCHAUD / BOUCHAULT : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean)<br>Louise-Anne ROULEAU : collaboratif — [Arbre Pascal Chargelegue](https://gw.geneanet.org/pchargelegue) · [Jean : baptême de 1743](https://gw.geneanet.org/akrepla?lang=es&n=bouchault&p=jean) |
 | François BOUCHAUD / BOUCHAULT (1706–1777) | [Baptême 1706](#piece-b1706-0420) | Charles BOUCHAULT : documenté — [Baptême 1706](#piece-b1706-0420)<br>Marie ROULLEAU : documentée — [Baptême 1706](#piece-b1706-0420) |
-| Charles BOUCHAULT (vers 1675–1751) | [Baptême 1706](#piece-b1706-0420) | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
+| Charles BOUCHAULT (vers 1675–1751) | [Baptême 1706](#piece-b1706-0420) · [Sépulture 1751](#piece-s1751-0511) | Michel BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles)<br>Louise RAFFIN : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) · [Charles : sépulture du 11 mai 1751](https://gw.geneanet.org/akrepla?lang=es&n=bouchaud&p=charles) |
 | Michel BOUCHAULT (vers 1640–?) | — | Jacques BOUCHAULT : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault)<br>Renée DELAISTRE : hypothèse — [Arbre Robert Sabourault](https://gw.geneanet.org/rsabourault) |
 | Jacques BOUCHAULT | — | Non établie |
 
@@ -202,6 +202,18 @@ Arbre de bas en haut : chaque sous-niveau indique les parents de la personne du 
 | Radegonde [SEMETÉ ?] | Non établis | François BOUCHAUD | [N1832-13](#piece-n1832-13) |
 
 ## Justificatifs
+
+<a id="piece-s1751-0511"></a>
+
+### BOUCHAUD Charles, vers 1675 - 11/05/1751 - Sépulture
+
+AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103 · [Dossier](preuves/BOUCHAUD%20Charles%2C%20vers%201675%20-%2011-05-1751%20-%20S%C3%A9pulture/README.md)
+
+- Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière.
+- Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675.
+- Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).
+
+**Limites :** Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.
 
 <a id="piece-b1706-0420"></a>
 

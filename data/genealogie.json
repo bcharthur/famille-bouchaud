@@ -329,7 +329,7 @@
       "n": "Charles BOUCHAULT",
       "b": "vers 1675",
       "d": "1751-05-11",
-      "job": "",
+      "job": "Métayer (acte de sépulture attribué, 1751)",
       "place": "Sanxay",
       "src": [
         "pcharge",
@@ -338,9 +338,10 @@
         "preuveP15",
         "preuveP17",
         "preuveP18",
-        "ad86-b1706-0420"
+        "ad86-b1706-0420",
+        "ad86-s1751-0511"
       ],
-      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage.",
+      "note": "Sépulture référencée BMS 1745–1751, vue 102/103. Krepla : sépulture 11/05/1751, âge 76 ans ; pas de parents cités et acte de mariage/naissance absent. Etienne2 propose 1675–1680. P17. Le baptême de leur fils François en avril 1706 les dit époux ; résidence probablement à Prailles, paroisse [Nesdes ?], lecture non définitive. Ne pas en déduire le lieu de leur mariage. Manuscrit de sépulture retrouvé, 11/05/1751, vue 102/103 : Charles Bouchaud, métayer, environ 76 ans ; naissance vers 1675. Capture lue, fichier à importer. Identité avec le père de François à recouper ; ni parents ni épouse nommés.",
       "gen": 10,
       "living": false
     },
@@ -3805,6 +3806,16 @@
         ],
         "note": "Transcription proposée et non définitive ; crochets signalent lacunes, développements ou lectures incertaines."
       }
+    },
+    {
+      "id": "ad86-s1751-0511",
+      "t": "Charles Bouchaud — décès et sépulture du 11 mai 1751",
+      "type": "capture de registre lue ; fichier à importer",
+      "ref": "AD86 · Sanxay, Saint-Pierre · 9 E 305 2 1 · BMS 1745–1751 · vue 102/103",
+      "url": "",
+      "files": [],
+      "note": "Capture du manuscrit lue ; fichiers binaires à importer. Le lieu-dit et le nom du curé restent à relire. Aucun parent ni conjoint n'est nommé : l'identification avec le père de François reste à recouper. La naissance exacte n'est pas établie.",
+      "document_id": "S1751-0511"
     }
   ],
   "events": [
@@ -4232,6 +4243,21 @@
       "proofs": [
         "T1832-JP"
       ]
+    },
+    {
+      "date": "1751-05-11",
+      "t": "Décès et sépulture de Charles Bouchaud (identité à recouper)",
+      "detail": "Charles Bouchaud, métayer, décédé le 11 mai 1751 et inhumé dans le cimetière. Âge déclaré : soixante et seize ans ou environ ; naissance estimée vers 1675. Signature du curé de Sanxay, nom possiblement Roudet (lecture à confirmer).",
+      "persons": [
+        "charles"
+      ],
+      "src": [
+        "ad86-s1751-0511"
+      ],
+      "status": "corrobore",
+      "proofs": [
+        "S1751-0511"
+      ]
     }
   ],
   "tasks": [
@@ -4345,7 +4371,7 @@
       "date": "1751-05-11",
       "t": "Sépulture Charles",
       "place": "Sanxay",
-      "detail": "BMS 1745–1751 vue 102/103."
+      "detail": "Premier exemplaire retrouvé (9 E 305 2 1, vue 102/103). Comparer collection communale 4338, BMS 1748–1760, vue 43/136 pour le lieu-dit et le curé. Rapprocher l'identité avec le père de François."
     },
     {
       "id": "T17",
@@ -4669,9 +4695,14 @@
     {
       "person": "charles",
       "kind": "deces",
-      "value": "Sépulture 11 mai 1751",
-      "status": "collaboratif",
-      "proofs": []
+      "value": "Décès et sépulture le 11 mai 1751, environ 76 ans (identité à recouper)",
+      "status": "corrobore",
+      "proofs": [
+        "S1751-0511"
+      ],
+      "src": [
+        "ad86-s1751-0511"
+      ]
     },
     {
       "person": "mic1640",
@@ -5031,6 +5062,18 @@
         "ad79-t1832-jp"
       ],
       "note": "Ne confirme pas le jour de naissance ni la filiation."
+    },
+    {
+      "person": "charles",
+      "kind": "profession",
+      "value": "Métayer, d'après le manuscrit de sépulture attribué",
+      "status": "corrobore",
+      "proofs": [
+        "S1751-0511"
+      ],
+      "src": [
+        "ad86-s1751-0511"
+      ]
     }
   ]
 }

@@ -139,5 +139,17 @@
     "views": 108,
     "source": "ad86-b1706-0420",
     "note": "Collection communale 4332 ; acte lu, naissance 19 avril et baptême 20 avril."
+  },
+  {
+    "person": "charles",
+    "kind": "deces",
+    "date": "1751-05-11",
+    "commune": "Sanxay",
+    "department": "86",
+    "register": "BMS 1745–1751",
+    "view": 102,
+    "views": 103,
+    "source": "ad86-s1751-0511",
+    "note": "Cote 9 E 305 2 1, capture lue ; identité du père de François à recouper."
   }
 ]
