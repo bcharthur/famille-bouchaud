@@ -51,7 +51,7 @@ La transmission change donc de forme : les générations précédentes ont trans
 
 - **Naissance :** 30 décembre 1972 — donnée familiale.
 - **Décès :** Vivant.
-- **Épouse :** Madame SAINVET — prénom et année de naissance non renseignés ; vivante.
+- **Épouse :** Cathy Maryline BOUCHAUD, née SAINVET le 18 octobre 1977 — donnée familiale ; vivante.
 - **Mariage :** 12 août 2000 — donnée familiale, acte non conservé.
 
 *Filiation :* Lien avec Michel : témoignage familial.
@@ -62,7 +62,7 @@ Olivier grandit, d'après les renseignements familiaux, au Marchais, à Fomperro
 
 Né en 1972, il appartient à la génération qui grandit pendant la crise économique ouverte par les chocs pétroliers de 1973 et de 1979. Les décennies suivantes voient évoluer les campagnes : motorisation, amélioration des réseaux routiers, concentration d'exploitations et diversification des emplois. Une étude publiée en 1975 sur l'agriculture des Deux-Sèvres souligne déjà le vieillissement des agriculteurs et le départ de jeunes actifs des campagnes.
 
-Lorsqu'il se marie en 2000, selon la mémoire familiale, la France est à la veille du passage aux pièces et billets en euros en 2002. Le sud du département se développe également autour des services niortais. Ces transformations donnent son cadre à cette génération, sans permettre de décrire les chantiers, les revenus ou les conditions de travail personnels d'Olivier.
+Lorsqu'Olivier et Cathy Maryline se marient en 2000, selon la mémoire familiale, la France est à la veille du passage aux pièces et billets en euros en 2002. Le sud du département se développe également autour des services niortais. Ces transformations donnent son cadre à cette génération, sans permettre de décrire les chantiers, les revenus ou les conditions de travail personnels d'Olivier.
 
 *Repères :* [Quelques réflexions sur l'agriculture des Deux-Sèvres, Norois (1975)](https://www.persee.fr/doc/noroi_0029-182x_1975_num_88_1_3492) ; [Insee, L'aire urbaine de Niort, une réelle attractivité à cultiver](https://www.insee.fr/fr/statistiques/1378703).
 

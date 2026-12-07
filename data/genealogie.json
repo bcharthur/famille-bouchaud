@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "root": "arthur",
   "statuses": {
     "documente": "Original vérifié et reproduction conservée",
@@ -41,15 +41,15 @@
     },
     {
       "id": "sainvet",
-      "n": "Mère d’Arthur, née SAINVET",
-      "b": "",
+      "n": "Cathy Maryline BOUCHAUD, née SAINVET",
+      "b": "1977-10-18",
       "d": "",
       "job": "",
       "place": "Exireuil, Grands Ajoncs",
       "src": [
         "fam"
       ],
-      "note": "Prénom non fourni.",
+      "note": "Nom complet, nom de naissance et date de naissance communiqués par Arthur le 07/12/2026 ; donnée familiale, acte non conservé.",
       "gen": 2,
       "living": true
     },
